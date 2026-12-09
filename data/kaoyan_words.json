@@ -1,0 +1,2948 @@
+[
+{
+"w": "answer",
+"phon": "'ɑ:nsә",
+"mean": "n 答案, 回答, 回报, 答辩；vt 回答, 反驳, 适应, 响应, 符合",
+"freq": "280"
+},
+{
+"w": "people",
+"phon": "'pi:pl",
+"mean": "n 人, 人民, 民族, 平民；vt 使住满人, 居住于",
+"freq": "249"
+},
+{
+"w": "which",
+"phon": "hwitʃ",
+"mean": "pron 哪一个, 那一个",
+"freq": "239"
+},
+{
+"w": "following",
+"phon": "'fɒlәuiŋ",
+"mean": "n 下列各项, 部下, 追随者；a 下列的, 其次的",
+"freq": "229"
+},
+{
+"w": "one",
+"phon": "wʌn",
+"mean": "n 一(个)；pron 一, 任何人",
+"freq": "222"
+},
+{
+"w": "points",
+"phon": "",
+"mean": "n 转轨器, 道岔；计 磅",
+"freq": "220"
+},
+{
+"w": "what",
+"phon": "hwɒt",
+"mean": "pron 什么；interj. 怎么, 多么",
+"freq": "210"
+},
+{
+"w": "sheet",
+"phon": "ʃi:t",
+"mean": "n 床单, 张, 纸张, 印刷品, 裹尸布, 薄片；vt 盖上被单, 遍布",
+"freq": "203"
+},
+{
+"w": "who",
+"phon": "hu:",
+"mean": "pron 谁",
+"freq": "195"
+},
+{
+"w": "text",
+"phon": "tekst",
+"mean": "n 文本, 正文, 课文, 主题, 圣经文句, 乐谱；计 电文; 文本; 正文",
+"freq": "189"
+},
+{
+"w": "new",
+"phon": "nju:",
+"mean": "a 新的, 陌生的, 最近的, 不熟悉的；法 新发现的, 新的, 重新开始的",
+"freq": "188"
+},
+{
+"w": "write",
+"phon": "rait",
+"mean": "vt 书写, 著述, 写, 写满, 写信给；vi 写, 写字, 写信, 写作, 作曲",
+"freq": "187"
+},
+{
+"w": "paragraph",
+"phon": "'pærәgrɑ:f",
+"mean": "n 段落, 短评；vt 将...分段, 分段落",
+"freq": "165"
+},
+{
+"w": "time",
+"phon": "taim",
+"mean": "n 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间；vt 测定...的时间, 记录...的时间, 计时, 定时",
+"freq": "155"
+},
+{
+"w": "use",
+"phon": "ju:s",
+"mean": "n 使用, 习惯, 使用价值, 用法, 使用权；vt 使用, 利用, 运用, 耗费",
+"freq": "155"
+},
+{
+"w": "according",
+"phon": "ә'kɒ:diŋ",
+"mean": "a 相符的, 根据...而定的；adv 相应地",
+"freq": "154"
+},
+{
+"w": "work",
+"phon": "wә:k",
+"mean": "n 工作, 劳动, 职业, 行为, 功, 作品, 成果, 产品, 工程；vi 工作, 劳动, 做, 运转, 起作用, 被加工",
+"freq": "149"
+},
+{
+"w": "many",
+"phon": "'meni",
+"mean": "n 多数, 多数人；a 许多的",
+"freq": "140"
+},
+{
+"w": "need",
+"phon": "ni:d",
+"mean": "n 需要, 必须, 缺乏；vt 需要, 必需",
+"freq": "131"
+},
+{
+"w": "even",
+"phon": "'i:vәn",
+"mean": "a 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的；vt 使平坦, 使相等",
+"freq": "129"
+},
+{
+"w": "read",
+"phon": "ri:d",
+"mean": "v 读, 阅读, 理解；a 有学问的",
+"freq": "126"
+},
+{
+"w": "because",
+"phon": "bi'kɒ:z",
+"mean": "conj 因为",
+"freq": "125"
+},
+{
+"w": "social",
+"phon": "'sәuʃәl",
+"mean": "a 社会的, 群居的, 社交的；n 联欢会",
+"freq": "124"
+},
+{
+"w": "make",
+"phon": "meik",
+"mean": "vt 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行；vi 开始, 前进, 增大, 被制造, 被处理",
+"freq": "119"
+},
+{
+"w": "much",
+"phon": "mʌtʃ",
+"mean": "n 大量, 许多, 重要的事；a 很多的, 重要的",
+"freq": "111"
+},
+{
+"w": "mark",
+"phon": "mɑ:k",
+"mean": "n 标志, 分数, 马克, 痕迹, 斑点, 靶子, 刻度, 记号, 符号, 戳记, 标准, 起跑线；vt 做标记于, 留意, 打分数, 表明, 标志, 记录",
+"freq": "110"
+},
+{
+"w": "help",
+"phon": "help",
+"mean": "n 帮忙, 帮助者, 补救办法, 有益的东西；vt 帮助, 帮忙, 接济, 治疗, 款待",
+"freq": "107"
+},
+{
+"w": "students",
+"phon": "",
+"mean": "n （尤指大专院校的）学生（student的复数）",
+"freq": "105"
+},
+{
+"w": "said",
+"phon": "sed",
+"mean": "a 上述的；say的过去式和过去分词",
+"freq": "102"
+},
+{
+"w": "says",
+"phon": "sez",
+"mean": "v 说（第三人称单数）",
+"freq": "102"
+},
+{
+"w": "year",
+"phon": "jiә",
+"mean": "n 年, 年度, 年龄；经 年度",
+"freq": "102"
+},
+{
+"w": "like",
+"phon": "laik",
+"mean": "a 相似的, 同样的；vt 喜欢, 愿意, 想",
+"freq": "101"
+},
+{
+"w": "less",
+"phon": "les",
+"mean": "n 较少, 较小；a 少的, 小的",
+"freq": "101"
+},
+{
+"w": "best",
+"phon": "best",
+"mean": "a 最好的；adv 最好地",
+"freq": "98"
+},
+{
+"w": "way",
+"phon": "wei",
+"mean": "n 路, 路线, 路途, 方法, 道路, 情形, 规模, 习惯, 行业, 方面；adv 远远地, 非常",
+"freq": "97"
+},
+{
+"w": "state",
+"phon": "steit",
+"mean": "n 州, 状态, 情形, 国家, 政府, 领土, 国务, 社会地位；a 国家的, 正式的, 礼仪用的, 州的",
+"freq": "95"
+},
+{
+"w": "author",
+"phon": "'ɒ:θә",
+"mean": "n 作家, 作家的著作, 创始人；法 作者, 著作人, 本人",
+"freq": "94"
+},
+{
+"w": "two",
+"phon": "tu:",
+"mean": "num 二, 二个",
+"freq": "93"
+},
+{
+"w": "world",
+"phon": "wә:ld",
+"mean": "n 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量；法 世界, 地球, 世人",
+"freq": "92"
+},
+{
+"w": "public",
+"phon": "'pʌblik",
+"mean": "n 公众, 民众；a 公众的, 公共的, 公立的, 公用的",
+"freq": "92"
+},
+{
+"w": "study",
+"phon": "'stʌdi",
+"mean": "n 学习, 研究, 学科, 论文, 求学, 书房, 试作；vt 学习, 读书, 研究, 考虑, 计划",
+"freq": "92"
+},
+{
+"w": "change",
+"phon": "tʃeindʒ",
+"mean": "n 变化, 找回的零钱, 找头, 更换；vt 改变, 更换, 兑换",
+"freq": "91"
+},
+{
+"w": "words",
+"phon": "",
+"mean": "n 言语；话语；字（word的复数）",
+"freq": "91"
+},
+{
+"w": "research",
+"phon": "ri'sә:tʃ",
+"mean": "n 研究, 调查, 考察；vi 研究, 调查",
+"freq": "90"
+},
+{
+"w": "years",
+"phon": "",
+"mean": "n 年代；岁月；年；年龄",
+"freq": "88"
+},
+{
+"w": "health",
+"phon": "'helθ",
+"mean": "n 健康, 卫生, 蓬勃, 健康状态；医 健康",
+"freq": "88"
+},
+{
+"w": "last",
+"phon": "lɑ:st",
+"mean": "a 最后的, 末尾的, 最近的；vi 持续, 支持, 维持",
+"freq": "83"
+},
+{
+"w": "while",
+"phon": "hwail",
+"mean": "n 一会儿, (一段)时间；conj 当...的时候, 虽然",
+"freq": "83"
+},
+{
+"w": "often",
+"phon": "'ɒ:fn",
+"mean": "adv 时常, 常常",
+"freq": "81"
+},
+{
+"w": "companies",
+"phon": "",
+"mean": "n 公司, 企业；公司财产；伙伴（company的复数形式）",
+"freq": "80"
+},
+{
+"w": "questions",
+"phon": "",
+"mean": "n 问题（question的复数）",
+"freq": "79"
+},
+{
+"w": "get",
+"phon": "get",
+"mean": "vt 得到, 获得, 变成, 使得, 收获, 接通, 抓住, 染上；vi 到达, 成为, 变得",
+"freq": "78"
+},
+{
+"w": "answers",
+"phon": "",
+"mean": "n 答案, 回答（answer的复数）",
+"freq": "76"
+},
+{
+"w": "life",
+"phon": "laif",
+"mean": "n 生活, 生命, 人生, 世事, 生物, 寿命, 一生, 生命力, 灵魂, 无期徒刑；医 生活, 生存, 生命, 寿命",
+"freq": "76"
+},
+{
+"w": "good",
+"phon": "gud",
+"mean": "n 善行, 好处, 利益；a 好的, 优良的, 上等的, 愉快的, 有益的, 好心的, 慈善的, 虔诚的",
+"freq": "75"
+},
+{
+"w": "first",
+"phon": "fә:st",
+"mean": "adv 首先, 第一, 优先；a 第一的",
+"freq": "74"
+},
+{
+"w": "jobs",
+"phon": "dʒɔbs",
+"mean": "n 工作（job的复数形式）",
+"freq": "74"
+},
+{
+"w": "future",
+"phon": "'fju:tʃә",
+"mean": "n 未来, 将来；a 将来的, 未来的",
+"freq": "74"
+},
+{
+"w": "information",
+"phon": ".infә'meiʃәn",
+"mean": "n 消息, 知识, 通知, 情报, 信息, 问讯处, 起诉；计 信息",
+"freq": "73"
+},
+{
+"w": "states",
+"phon": "",
+"mean": "n 美国",
+"freq": "73"
+},
+{
+"w": "business",
+"phon": "'biznis",
+"mean": "n 生意, 事情, 业务, 商业, 商行, 职责；经 企业, 商业, 营业",
+"freq": "72"
+},
+{
+"w": "still",
+"phon": "stil",
+"mean": "n 蒸馏室, 寂静, 剧照；v 蒸馏, (使)平静, (使)静止",
+"freq": "72"
+},
+{
+"w": "researchers",
+"phon": "'rɪsɜ:tʃəz",
+"mean": "n 研究员, 调查者( researcher的复数形式 )",
+"freq": "71"
+},
+{
+"w": "give",
+"phon": "giv",
+"mean": "n 弹性, 适应性；vt 给, 授予, 供给, 产生, 发表, 付出, 献出, 让出",
+"freq": "71"
+},
+{
+"w": "children",
+"phon": "'tʃildrәn",
+"mean": "pl 孩子, 孩子们",
+"freq": "71"
+},
+{
+"w": "federal",
+"phon": "'fedәrәl",
+"mean": "a 联邦的, 联合的, 同盟的；法 联邦的, 联邦制的, 联盟的",
+"freq": "68"
+},
+{
+"w": "well",
+"phon": "wel",
+"mean": "n 井, 泉水, 源泉, 好；v 涌出",
+"freq": "68"
+},
+{
+"w": "found",
+"phon": "faund",
+"mean": "vt 建立, 创立, 铸造；find的过去式和过去分词",
+"freq": "67"
+},
+{
+"w": "against",
+"phon": "ә'geinst",
+"mean": "prep 反对, 对着, 倚靠",
+"freq": "67"
+},
+{
+"w": "workers",
+"phon": "",
+"mean": "n 工人, 人员；角色（worker复数形式）",
+"freq": "66"
+},
+{
+"w": "digital",
+"phon": "'didʒitәl",
+"mean": "a 数字显示的, 数字的；n 数字仪表, 数字式电子表(或时钟)",
+"freq": "66"
+},
+{
+"w": "example",
+"phon": "ig'zæmpl",
+"mean": "n 例子, 样本, 实例；化 实例",
+"freq": "65"
+},
+{
+"w": "university",
+"phon": ".ju:ni'vә:siti",
+"mean": "n 大学",
+"freq": "65"
+},
+{
+"w": "instead",
+"phon": "in'sted",
+"mean": "adv 作为替代, 反而",
+"freq": "64"
+},
+{
+"w": "likely",
+"phon": "'laikli",
+"mean": "a 有可能的, 合适的, 前途有望的；adv 或许, 可能",
+"freq": "64"
+},
+{
+"w": "government",
+"phon": "'gʌvәnmәnt",
+"mean": "n 政府, 内阁；经 政府, 政治, 政体",
+"freq": "64"
+},
+{
+"w": "among",
+"phon": "ә'mʌŋ",
+"mean": "prep 在...之中",
+"freq": "62"
+},
+{
+"w": "become",
+"phon": "bi'kʌm",
+"mean": "vi 变成, 变得；vt 适合",
+"freq": "62"
+},
+{
+"w": "education",
+"phon": ".edju'keiʃәn",
+"mean": "n 教育, 训练, 教育学；医 教育, 训练",
+"freq": "62"
+},
+{
+"w": "yet",
+"phon": "jet",
+"mean": "adv 还, 尚, 仍然, 已经, 然而；conj 然而",
+"freq": "61"
+},
+{
+"w": "take",
+"phon": "teik",
+"mean": "vt 拿, 取, 抓, 带领, 获得, 就座, 接受, 吃, 吸引, 采取, 乘, 需要, 花费；vi 吃掉对方棋子, 抓住, 起作用, 依法获得财产",
+"freq": "61"
+},
+{
+"w": "american",
+"phon": "ә'merikәn",
+"mean": "n 美国人；a 美国的, 美洲的",
+"freq": "61"
+},
+{
+"w": "choosing",
+"phon": "",
+"mean": "v 选择；决定（choose的ing形式）",
+"freq": "60"
+},
+{
+"w": "without",
+"phon": "wi'ðaut",
+"mean": "prep 没有, 不, 在...之外；adv 在外面, 户外",
+"freq": "60"
+},
+{
+"w": "different",
+"phon": "'difәrәnt",
+"mean": "a 不同的；机 差动, 微分的, 差速器",
+"freq": "60"
+},
+{
+"w": "better",
+"phon": "'betә",
+"mean": "a 较好的；adv 比较好",
+"freq": "60"
+},
+{
+"w": "paragraphs",
+"phon": "",
+"mean": "n 段落（paragraph的复数形式）",
+"freq": "58"
+},
+{
+"w": "system",
+"phon": "'sistәm",
+"mean": "n 系统, 体系, 制度, 方式, 秩序, 分类原则；计 系统; 体制; 体系",
+"freq": "58"
+},
+{
+"w": "find",
+"phon": "faind",
+"mean": "vt 发现, 感到, 找到, 认为, 得到；vi 裁决",
+"freq": "58"
+},
+{
+"w": "around",
+"phon": "ә'raund",
+"mean": "prep 包围, 在...周围, 四处；adv 兜着圈子, 在附近, 到处",
+"freq": "58"
+},
+{
+"w": "data",
+"phon": "'deitә",
+"mean": "pl 资料, 数据；计 数据; DOS内部命令:用于显示或设定系统的日期",
+"freq": "57"
+},
+{
+"w": "rather",
+"phon": "'ræðә",
+"mean": "adv 宁可, 稍微, 相当",
+"freq": "57"
+},
+{
+"w": "technology",
+"phon": "tek'nɒlәdʒi",
+"mean": "n 技术, 工业技术, 术语；医 技术学, 工艺学",
+"freq": "57"
+},
+{
+"w": "women",
+"phon": "'wimin",
+"mean": "pl 女人",
+"freq": "56"
+},
+{
+"w": "another",
+"phon": "ә'nʌðә",
+"mean": "a 另外的, 再一的, 不同的；pron 又一个, 另一个, 类似的另一个",
+"freq": "56"
+},
+{
+"w": "long",
+"phon": "lɒŋ",
+"mean": "a 长的, 长久的, 冗长的, 做多头的；vi 渴望, 热望, 极想",
+"freq": "56"
+},
+{
+"w": "used",
+"phon": "'ju:st",
+"mean": "a 使用过的, 二手的, 习惯的",
+"freq": "56"
+},
+{
+"w": "since",
+"phon": "sins",
+"mean": "prep 自...以后, 自...以来；adv 自那时以后",
+"freq": "56"
+},
+{
+"w": "based",
+"phon": "beist",
+"mean": "v 立基于, 以…为基础（base的过去式和过去分词）",
+"freq": "56"
+},
+{
+"w": "job",
+"phon": "dʒɒb",
+"mean": "n 工作, 零活, 职业, 事情；vi 做零工, 打杂, 做股票经纪, 假公济私",
+"freq": "56"
+},
+{
+"w": "big",
+"phon": "big",
+"mean": "a 大的, 重要的；adv 大量地",
+"freq": "55"
+},
+{
+"w": "essay",
+"phon": "'esei. e'sei",
+"mean": "n 随笔, 短文, 评论, 企图；vt 试图",
+"freq": "55"
+},
+{
+"w": "high",
+"phon": "hai",
+"mean": "n 高度, 高处；a 高的, 高级的, 主要的, 高尚的, 高原的, 高音的, 昂贵的, 傲慢的",
+"freq": "55"
+},
+{
+"w": "economic",
+"phon": ".i:kә'nɒmik",
+"mean": "a 经济上的, 实用的, 节省的；经 经济的",
+"freq": "55"
+},
+{
+"w": "name",
+"phon": "neim",
+"mean": "n 名字, 名称, 姓名, 名义, 名誉, 文件名；vt 命名, 称呼, 任命, 提名, 列举",
+"freq": "54"
+},
+{
+"w": "today",
+"phon": "tә'dei",
+"mean": "n 今天, 当今, 现在；adv 今天, 当今",
+"freq": "54"
+},
+{
+"w": "media",
+"phon": "'mi:diә",
+"mean": "n 媒体；计 媒质",
+"freq": "54"
+},
+{
+"w": "think",
+"phon": "θiŋk",
+"mean": "vt 想, 考虑, 想起, 想像, 打算, 认为；vi 思考, 料想",
+"freq": "54"
+},
+{
+"w": "home",
+"phon": "hәum",
+"mean": "n 家, 避难所, 故乡；a 家庭的, 国内的, 打中目标的",
+"freq": "54"
+},
+{
+"w": "law",
+"phon": "lɒ:",
+"mean": "n 法律, 法则, 定律, 法律的制约, 法学, 司法界, 诉讼；v 起诉",
+"freq": "53"
+},
+{
+"w": "power",
+"phon": "'pauә",
+"mean": "n 力, 体力, 力量, 势力, 动力, 权力, 强国, 乘方, 强度, 幂, 功率；vt 使...有力量, 供以动力, 激励",
+"freq": "53"
+},
+{
+"w": "it's",
+"phon": "its",
+"mean": "it is的缩写, it has的缩写",
+"freq": "53"
+},
+{
+"w": "industry",
+"phon": "'indәstri",
+"mean": "n 勤劳, 工业, 企业, 产业, 有组织的劳动；经 工业, 实业",
+"freq": "53"
+},
+{
+"w": "science",
+"phon": "'saiәns",
+"mean": "n 科学, 学科, 学问, 自然科学；医 科学",
+"freq": "53"
+},
+{
+"w": "human",
+"phon": "'hju:mәn",
+"mean": "n 人, 人类；a 人类的, 似人类的, 人性的, 有同情心的",
+"freq": "53"
+},
+{
+"w": "choose",
+"phon": "tʃu:z",
+"mean": "vt 选择, 宁愿, 欲；vi 作出选择, 愿意",
+"freq": "52"
+},
+{
+"w": "part",
+"phon": "pɑ:t",
+"mean": "n 部分, 局部, 零件, 要素, 等分, 职责, 角色, 部位；vt 分开, 分离, 断绝, 区别, 分配",
+"freq": "52"
+},
+{
+"w": "pay",
+"phon": "pei",
+"mean": "n 薪资, 付款, 补偿；vt 支付, 付清, 补偿, 偿还, 对...有利, 为...涂防水物",
+"freq": "52"
+},
+{
+"w": "making",
+"phon": "'meikiŋ",
+"mean": "n 制造, (手工)制造业, 制作, 形成, 发展, 要素, 内在因素, 赚头, 制造物",
+"freq": "52"
+},
+{
+"w": "word",
+"phon": "wә:d",
+"mean": "n 话, 消息, 词, 诺言, 命令；vt 用言辞表达",
+"freq": "51"
+},
+{
+"w": "national",
+"phon": "'næʃәnәl",
+"mean": "a 国家的, 国立的, 全国性的, 民族的；经 全国性的, 国家的, 国民的",
+"freq": "51"
+},
+{
+"w": "others",
+"phon": "",
+"mean": "pron 其他人",
+"freq": "51"
+},
+{
+"w": "support",
+"phon": "sә'pɒ:t",
+"mean": "n 支持, 支撑, 援助, 供养, 支撑物；vt 支援, 支撑, 帮助, 支持, 忍受, 供养, 证实",
+"freq": "51"
+},
+{
+"w": "four",
+"phon": "fɒ:",
+"mean": "num 四, 四个；机 四冲程循环",
+"freq": "50"
+},
+{
+"w": "court",
+"phon": "kɒ:t",
+"mean": "n 法院, 庭院, 奉承；vt 献殷勤, 追求, 招致",
+"freq": "50"
+},
+{
+"w": "though",
+"phon": "ðәu",
+"mean": "adv 然而, 可是；conj 虽然, 纵然",
+"freq": "49"
+},
+{
+"w": "local",
+"phon": "'lәukәl",
+"mean": "a 地方性的, 当地的, 局部的, 乡土的, 本地的；n 当地居民, 本地新闻, 局部",
+"freq": "49"
+},
+{
+"w": "back",
+"phon": "bæk",
+"mean": "a 后面的；vt 使后退, 支持",
+"freq": "48"
+},
+{
+"w": "influence",
+"phon": "'influәns",
+"mean": "n 影响力, 权力, 势力；vt 影响, 改变",
+"freq": "48"
+},
+{
+"w": "made",
+"phon": "meid",
+"mean": "a 人工制成的, 成功的, 创造的；make的过去式和过去分词",
+"freq": "48"
+},
+{
+"w": "scientists",
+"phon": "'saɪəntɪsts",
+"mean": "n 科学家( scientist的名词复数 )",
+"freq": "48"
+},
+{
+"w": "money",
+"phon": "'mʌni",
+"mean": "n 金钱, 一笔款, 财富, 货币, 金额；经 货币, 金钱, 财产",
+"freq": "48"
+},
+{
+"w": "services",
+"phon": "",
+"mean": "n 服务；服务项目（service复数形式）",
+"freq": "48"
+},
+{
+"w": "number",
+"phon": "'nʌmbә",
+"mean": "n 数, 数字, 数目, 号码；vt 数, 计算, 共计",
+"freq": "47"
+},
+{
+"w": "school",
+"phon": "sku:l",
+"mean": "n 学校, 鱼群, 门派, 学派；vt 教育, 训练, 培养",
+"freq": "47"
+},
+{
+"w": "market",
+"phon": "'mɑ:kit",
+"mean": "n 市场, 交易, 集市, 推销地区, 行情, 市面, 销路；vt 在市场上交易, 使上市, 销售",
+"freq": "47"
+},
+{
+"w": "problem",
+"phon": "'prɒblәm",
+"mean": "n 问题, 难题；a 成问题的, 难处理的",
+"freq": "47"
+},
+{
+"w": "parents",
+"phon": "",
+"mean": "n 父母；双亲（parent的复数）",
+"freq": "47"
+},
+{
+"w": "needs",
+"phon": "ni:dz",
+"mean": "adv （只与must连用）必须地",
+"freq": "47"
+},
+{
+"w": "average",
+"phon": "'ævәridʒ",
+"mean": "n 平均, 平均数, 一般水平, 海损；a 平均的, 中等的, 平常的",
+"freq": "46"
+},
+{
+"w": "means",
+"phon": "mi:nz",
+"mean": "n 方法, 手段, 工具, 财产, 收入；经 方法, 手段, 工具; 意谓",
+"freq": "46"
+},
+{
+"w": "say",
+"phon": "sei",
+"mean": "vt 说, 讲, 念, 说明, 指明；vi 说, 讲",
+"freq": "46"
+},
+{
+"w": "come",
+"phon": "kʌm",
+"mean": "vi 过来, 来, 到达, 出现, 开始；interj. 喂",
+"freq": "45"
+},
+{
+"w": "tax",
+"phon": "tæks",
+"mean": "n 税, 税款, 重负, 会费；vt 课以税, 使负重荷, 斥责",
+"freq": "45"
+},
+{
+"w": "enough",
+"phon": "i'nʌf",
+"mean": "n 充足, 够, 很多；a 充足的, 足够",
+"freq": "44"
+},
+{
+"w": "financial",
+"phon": "fai'nænʃәl",
+"mean": "a 财政的, 金融的；经 财政的, 金融的, 财务的",
+"freq": "44"
+},
+{
+"w": "products",
+"phon": "",
+"mean": "n 产品；商品（product的复数）",
+"freq": "44"
+},
+{
+"w": "right",
+"phon": "rait",
+"mean": "n 权利, 右边, 正义, 右派, 公正；a 正确的, 对的, 恰当的, 正常的, 正直的, 正面的, 右方的",
+"freq": "44"
+},
+{
+"w": "least",
+"phon": "li:st",
+"mean": "n 最少, 最小, 最小限度；a 最少的, 最小的",
+"freq": "44"
+},
+{
+"w": "college",
+"phon": "'kɒlidʒ",
+"mean": "n 学院, 大学, 学会",
+"freq": "44"
+},
+{
+"w": "feel",
+"phon": "fi:l",
+"mean": "vt 感觉, 觉得, 触摸, 以为；vi 有知觉, 摸索, 同情",
+"freq": "44"
+},
+{
+"w": "however",
+"phon": "hau'evә",
+"mean": "adv 然而, 无论如何, 究竟怎样；conj 然而, 可是",
+"freq": "43"
+},
+{
+"w": "learned",
+"phon": "'lә:nid",
+"mean": "a 有学问的, 学术上的；learn的过去式和过去分词",
+"freq": "43"
+},
+{
+"w": "little",
+"phon": "'litl",
+"mean": "n 一点点, 少许, 一会儿, 短时间；a 小的, 很少的, 幼小的, 琐碎的, 短暂的, 矮小的",
+"freq": "43"
+},
+{
+"w": "percent",
+"phon": "pә'sent",
+"mean": "n 百分比, 百分数, 部分；机 百分率",
+"freq": "43"
+},
+{
+"w": "times",
+"phon": "taimz",
+"mean": "n 时代, 境遇, 时报",
+"freq": "43"
+},
+{
+"w": "past",
+"phon": "pɑ:st",
+"mean": "n 过去, 昔时, 往事, 早年经历, 过去时；a 过去的, 结束的, 卸任的, 过去时的",
+"freq": "42"
+},
+{
+"w": "online",
+"phon": "ˌɒnˈlaɪn",
+"mean": "a 在线的，联网的，网上的；adv 在线地，联机地",
+"freq": "42"
+},
+{
+"w": "energy",
+"phon": "'enәdʒi",
+"mean": "n 精力, 精神, 活力, 能量；化 能; 能量",
+"freq": "42"
+},
+{
+"w": "true",
+"phon": "tru:",
+"mean": "a 真实的, 正确的, 忠诚的, 可靠的, 纯粹的, 正式的；n 真实, 准确",
+"freq": "42"
+},
+{
+"w": "increase",
+"phon": "in'kri:s",
+"mean": "n 增加, 增进, 利益；vt 增加, 加大",
+"freq": "42"
+},
+{
+"w": "attention",
+"phon": "ә'tenʃәn",
+"mean": "n 注意, 注意力；计 引起注意信号",
+"freq": "42"
+},
+{
+"w": "shows",
+"phon": "",
+"mean": "n 秀场, 表演（show的复数）",
+"freq": "42"
+},
+{
+"w": "day",
+"phon": "dei",
+"mean": "n 天, 日子, 白天, 工作日；医 日(一昼夜), 昼, 白天",
+"freq": "42"
+},
+{
+"w": "show",
+"phon": "ʃәu",
+"mean": "n 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相；vt 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领",
+"freq": "42"
+},
+{
+"w": "put",
+"phon": "put",
+"mean": "vt 放, 摆, 安置, 移动, 发射, 投掷, 写上, 表达, 使从事, 使受到, 驱使, 赋予；vi 出发, 航行, 发芽",
+"freq": "42"
+},
+{
+"w": "suggests",
+"phon": "",
+"mean": "v 暗示, 建议（suggest的单数）",
+"freq": "41"
+},
+{
+"w": "keep",
+"phon": "ki:p",
+"mean": "n 生计, 维持, 保持；vt 保持, 保存, 遵守, 看守, 整理, 维持, 履行, 经营, 拘留, 记帐",
+"freq": "41"
+},
+{
+"w": "focus",
+"phon": "'fәukәs",
+"mean": "n 焦点, 焦距；vi 聚焦, 注视",
+"freq": "41"
+},
+{
+"w": "consumers",
+"phon": "",
+"mean": "n 消费者, 消耗者；用户, 顾客（consumer的复数）",
+"freq": "41"
+},
+{
+"w": "service",
+"phon": "'sә:vis",
+"mean": "n 服务, 贡献, 雇佣, 公职, 服役, 功劳, 仪式, 送达, 行政部门；vt 保养, 维修",
+"freq": "41"
+},
+{
+"w": "hard",
+"phon": "hɑ:d",
+"mean": "a 坚硬的, 硬的, 难的, 艰苦的, 困难的, 坚固的, 猛烈的, 艰难的, 结实的, 确实的；adv 坚硬地, 努力地, 辛苦地, 接近地, 猛烈地, 牢固地",
+"freq": "40"
+},
+{
+"w": "point",
+"phon": "pɒint",
+"mean": "n 点, 小数点, 标点, 地点, 要点, 特点, 尖端, 分数, 得分, 穴位；vt 弄尖, 强调, 指出, 加标点于, 瞄准",
+"freq": "40"
+},
+{
+"w": "young",
+"phon": "jʌŋ",
+"mean": "a 年轻的, 无经验的, 朝气蓬勃的；n 青年们, 幼小动物, 崽",
+"freq": "40"
+},
+{
+"w": "writing",
+"phon": "'raitiŋ",
+"mean": "n 书写, 著作, 笔迹, 作品；医 书写",
+"freq": "40"
+},
+{
+"w": "working",
+"phon": "'wә:kiŋ",
+"mean": "n 工作, 运转, 劳动；a 工作的, 劳动的, 经营的, 抽搐的, 运转的",
+"freq": "40"
+},
+{
+"w": "role",
+"phon": "rәul",
+"mean": "n 角色, 职责, 任务；医 作用, 功用",
+"freq": "40"
+},
+{
+"w": "list",
+"phon": "list",
+"mean": "n 目录, 名单, 明细表, 布条, 条纹, 列表, 序列, 数据清单；vt 列出, 列于表上, 记入名单内, 装布条",
+"freq": "40"
+},
+{
+"w": "look",
+"phon": "luk",
+"mean": "n 一看, 神色, 样子, 面容；vi 看, 注意, 朝着, 显得",
+"freq": "40"
+},
+{
+"w": "growth",
+"phon": "grәuθ",
+"mean": "n 生长, 栽培, 增长；计 等比级数",
+"freq": "40"
+},
+{
+"w": "end",
+"phon": "end",
+"mean": "n 结束, 终点, 目标, 末端, 梢, 死亡, 残余；v 结束, 终结, 终止",
+"freq": "39"
+},
+{
+"w": "impact",
+"phon": "'impækt",
+"mean": "n 冲击, 冲突, 影响, 效果；vt 挤入, 撞击, 压紧, 对...发生影响",
+"freq": "39"
+},
+{
+"w": "pressure",
+"phon": "'preʃә",
+"mean": "n 压, 榨, 按, 强制, 压力, 压迫, 压强；vt 迫使, 使增压, 密封",
+"freq": "39"
+},
+{
+"w": "great",
+"phon": "greit",
+"mean": "a 大的, 非常的, 主要的, 重大的, 崇高的, 伟大的；adv 顺利地, 得意地",
+"freq": "39"
+},
+{
+"w": "set",
+"phon": "set",
+"mean": "n 日落, 同伙, 组合, 集合, 装置；vt 放, 安置, 放置, 设定, 使凝结, 点燃, 确定, 点缀, 使就位, 树立, 分配, 调整",
+"freq": "39"
+},
+{
+"w": "things",
+"phon": "",
+"mean": "n 所有物, 财产, 用具, 用品, 局面, 形势, 情况；法 物",
+"freq": "39"
+},
+{
+"w": "see",
+"phon": "si:",
+"mean": "vt 看见, 查看, 参观, 游览, 理解, 知道, 同意；vi 看, 观看, 注意, 知道, 考虑",
+"freq": "39"
+},
+{
+"w": "costs",
+"phon": "",
+"mean": "n 费用；诉讼费；损失（cost的复数）",
+"freq": "39"
+},
+{
+"w": "countries",
+"phon": "",
+"mean": "国家（country的复数）",
+"freq": "39"
+},
+{
+"w": "culture",
+"phon": "'kʌltʃә",
+"mean": "n 文化, 修养, 耕种；vt 耕种, 培养",
+"freq": "39"
+},
+{
+"w": "blank",
+"phon": "blæŋk",
+"mean": "n 空格, 空白；a 空白的, 空虚的, 完全的, 无色的",
+"freq": "38"
+},
+{
+"w": "something",
+"phon": "'sʌmθiŋ",
+"mean": "pron 某事, 某物",
+"freq": "38"
+},
+{
+"w": "always",
+"phon": "'ɒ:lweiz",
+"mean": "adv 总是, 始终",
+"freq": "38"
+},
+{
+"w": "case",
+"phon": "keis",
+"mean": "n 情形, 情况, 箱, 容器, 事实, 病例, 案例, 框子；vt 装箱, 包盖",
+"freq": "38"
+},
+{
+"w": "place",
+"phon": "pleis",
+"mean": "n 地方, 地点, 位置, 住所, 座位, 地位, 处境, 特权, 空间, 余地, 职务, 位；vt 放置, 寄予, 认出, 评定, 任命",
+"freq": "38"
+},
+{
+"w": "value",
+"phon": "'vælju:",
+"mean": "n 价值, 价格, 购买力, 评价, 估价, 计算结果；vt 评价, 估价, 重视",
+"freq": "38"
+},
+{
+"w": "line",
+"phon": "lain",
+"mean": "n 列, 线, 绳, 电线, 线路, 路线, 航线, 作业线, 界线, 战线, 外形, 排, 家系；vt 排成一行, 顺...排列, 划线于, 加衬里, 使有线条, 使起皱纹",
+"freq": "38"
+},
+{
+"w": "chinese",
+"phon": "tʃai'ni:z",
+"mean": "n 中文, 中国话, 中国人；a 中国的, 中国话的",
+"freq": "38"
+},
+{
+"w": "meaning",
+"phon": "'mi:niŋ",
+"mean": "n 意义, 含义, 目的, 意图；a 意味深长的",
+"freq": "38"
+},
+{
+"w": "history",
+"phon": "'histәri",
+"mean": "n 历史, 过去, 经历, 发展过程, 历史学, 过去的事, 历史记录；计 历史记录",
+"freq": "38"
+},
+{
+"w": "art",
+"phon": "ɑ:t",
+"mean": "n 艺术, 人文科学, 技术, 巧妙, 诡计, 美术；计 实际保持时间, 特许权和资源表, 平均检索时间, 平均运行时间",
+"freq": "38"
+},
+{
+"w": "going",
+"phon": "'gәuiŋ",
+"mean": "n 去, 离去, 工作情况, 地面状况, 行为；a 进行中的, 流行的, 成功的, 现存的",
+"freq": "38"
+},
+{
+"w": "housing",
+"phon": "'hausiŋ",
+"mean": "n 遮盖, 住房供给, 居留(处), 房屋, 装饰；化 外壳",
+"freq": "38"
+},
+{
+"w": "fact",
+"phon": "fækt",
+"mean": "n 事实, 真实性, 真相, 细节, 论据",
+"freq": "37"
+},
+{
+"w": "report",
+"phon": "ri'pɒ:t",
+"mean": "n 报告, 报道, 传说, 案情报告, 爆炸声, 成绩单；vt 报告, 汇报, 转述, 报道, 揭发, 使报到",
+"freq": "37"
+},
+{
+"w": "ways",
+"phon": "weiz",
+"mean": "n 方法（way的复数）；滑路",
+"freq": "37"
+},
+{
+"w": "economy",
+"phon": "i'kɒnәmi",
+"mean": "n 经济, 理财, 节约；医 经济, 整体",
+"freq": "37"
+},
+{
+"w": "important",
+"phon": "im'pɒ:tәnt",
+"mean": "a 重要的, 有地位的, 大量的, 显要的, 自负的；计 要点",
+"freq": "37"
+},
+{
+"w": "policy",
+"phon": "'pɒlisi",
+"mean": "n 政策, 方针, 策略, 保险单；医 凭单, 保险单",
+"freq": "37"
+},
+{
+"w": "tech",
+"phon": "tek",
+"mean": "n 技术学院或学校",
+"freq": "37"
+},
+{
+"w": "provide",
+"phon": "prә'vaid",
+"mean": "vt 提供, 供应, 规定, 预备；vi 作准备, 抚养, 规定",
+"freq": "37"
+},
+{
+"w": "climate",
+"phon": "'klaimit",
+"mean": "n 气候, 社会趋势, 气候区；医 气候",
+"freq": "37"
+},
+{
+"w": "learn",
+"phon": "lә:n",
+"mean": "vt 学习；认识到；得知",
+"freq": "36"
+},
+{
+"w": "effect",
+"phon": "i'fekt",
+"mean": "n 结果, 影响, 效果, 印象；vt 实行, 引起, 完成",
+"freq": "36"
+},
+{
+"w": "themselves",
+"phon": "ðәm'selvz",
+"mean": "pron 他们自己, 她们自己, 它们自己",
+"freq": "36"
+},
+{
+"w": "doing",
+"phon": "'du:iŋ",
+"mean": "n 行为, 活动",
+"freq": "36"
+},
+{
+"w": "scientific",
+"phon": ".saiәn'tifik",
+"mean": "a 科学的, 系统的, 符合科学规律的；计 科学记数法",
+"freq": "36"
+},
+{
+"w": "getting",
+"phon": "'^etiŋ",
+"mean": "n 采煤, 采掘；获得",
+"freq": "36"
+},
+{
+"w": "across",
+"phon": "ә'krɒs",
+"mean": "prep 越过, 穿过, 与...相交叉, 在...的对面；adv 交叉, 到另一边, 在对面, 成十字",
+"freq": "36"
+},
+{
+"w": "whether",
+"phon": "'hweðә",
+"mean": "conj 是否, 不论；pron 两个中的哪一个",
+"freq": "35"
+},
+{
+"w": "away",
+"phon": "ә'wei",
+"mean": "adv 离去",
+"freq": "35"
+},
+{
+"w": "directions",
+"phon": "",
+"mean": "n 指示；方向；用法说明书（direction的复数形式）",
+"freq": "35"
+},
+{
+"w": "care",
+"phon": "kєә",
+"mean": "n 小心, 照料, 忧虑；vi 关心, 介意",
+"freq": "35"
+},
+{
+"w": "longer",
+"phon": "'lɔŋɡә. 'lɔ:ŋ-",
+"mean": "adv 比较久",
+"freq": "35"
+},
+{
+"w": "company",
+"phon": "'kʌmpәni",
+"mean": "n 公司, 友伴, 交往, 连队, 朋友, 一群；vt 陪伴",
+"freq": "35"
+},
+{
+"w": "nature",
+"phon": "'neitʃә",
+"mean": "n 自然, 大自然, 本性, 性格, 性质；医 自然, 大自然; 本性, 性能",
+"freq": "35"
+},
+{
+"w": "environment",
+"phon": "in'vairәnmәnt",
+"mean": "n 环境, 外界, 围绕；计 环境",
+"freq": "35"
+},
+{
+"w": "extra",
+"phon": "'ekstrә",
+"mean": "n 额外的事物, 另外的收费；a 额外的, 特别的",
+"freq": "35"
+},
+{
+"w": "labor",
+"phon": "'leibә",
+"mean": "n 劳动, 努力, 工作, 劳工, 分娩；vi 劳动, 努力, 苦干",
+"freq": "35"
+},
+{
+"w": "next",
+"phon": "'nekst",
+"mean": "n 下一个；a 下一个的, 其次的, 贴近的",
+"freq": "34"
+},
+{
+"w": "know",
+"phon": "nәu",
+"mean": "v 知道, 了解, 认识, 确信",
+"freq": "34"
+},
+{
+"w": "recent",
+"phon": "'ri:snt",
+"mean": "a 最近的, 近代的, 最新的；经 最近的, 新进的",
+"freq": "34"
+},
+{
+"w": "seem",
+"phon": "si:m",
+"mean": "vi 象是, 似乎",
+"freq": "34"
+},
+{
+"w": "rules",
+"phon": "",
+"mean": "n 规则；条例（rule的复数形式）",
+"freq": "34"
+},
+{
+"w": "international",
+"phon": ".intә'næʃәnәl",
+"mean": "a 国际的；n 国别设定",
+"freq": "34"
+},
+{
+"w": "measures",
+"phon": "",
+"mean": "n 措施；层组（measure的复数）",
+"freq": "34"
+},
+{
+"w": "translate",
+"phon": "træns'leit",
+"mean": "vt 翻译, 解释, 转化, 转变为, 调动；vi 翻译, 被译",
+"freq": "34"
+},
+{
+"w": "fashion",
+"phon": "'fæʃәn",
+"mean": "n 流行, 风尚, 时样；vt 形成, 造, 作",
+"freq": "34"
+},
+{
+"w": "share",
+"phon": "ʃєә",
+"mean": "n 部分, 参与, 一份, 参股, 份额；vt 均分, 分担, 分享, 分配, 共有",
+"freq": "34"
+},
+{
+"w": "thinking",
+"phon": "'θiŋkiŋ",
+"mean": "n 思考, 思想；a 思考的, 有理性的",
+"freq": "34"
+},
+{
+"w": "interpret",
+"phon": "in'tә:prit",
+"mean": "vt 解释, 演出, 翻译, 理解；vi 翻译, 解释",
+"freq": "34"
+},
+{
+"w": "benefits",
+"phon": "",
+"mean": "n 利益, 收益；福利, 效益（benefit的复数形式）",
+"freq": "34"
+},
+{
+"w": "child",
+"phon": "tʃaild",
+"mean": "n 孩子, 产物, 追随者；医 儿童",
+"freq": "34"
+},
+{
+"w": "studies",
+"phon": "",
+"mean": "n 研究；学习；学业（study的复数）",
+"freq": "33"
+},
+{
+"w": "act",
+"phon": "ækt",
+"mean": "n 行动, 行为, 幕, 法案；vi 行动, 表演, 假装, 见效, 表现, 担当",
+"freq": "33"
+},
+{
+"w": "major",
+"phon": "'meidʒә",
+"mean": "n 主修课, 成年人, 陆军少校；a 主要的, 较多的, 大部分的, 成年的, 严重的",
+"freq": "33"
+},
+{
+"w": "seems",
+"phon": "si:mz",
+"mean": "v 好像, 仿佛（ seem的第三人称单数 ）",
+"freq": "33"
+},
+{
+"w": "legal",
+"phon": "'li:gәl",
+"mean": "a 法律的, 法定的, 合法的；经 法定权利; 法律(上)的, 合法的",
+"freq": "33"
+},
+{
+"w": "firms",
+"phon": "",
+"mean": "n 公司, 厂商（firm的复数）",
+"freq": "33"
+},
+{
+"w": "businesses",
+"phon": "'bɪznəsɪz",
+"mean": "n 事情( business的名词复数 ); 商业; 营业额; 交易",
+"freq": "33"
+},
+{
+"w": "small",
+"phon": "smɒ:l",
+"mean": "a 小的, 少的, 小型的, 低微的, 小气的, 细微的；adv 些微地",
+"freq": "33"
+},
+{
+"w": "toward",
+"phon": "tә'wɒ:d",
+"mean": "prep 向, 对于, 为了；a 即将来临的, 进行中的",
+"freq": "33"
+},
+{
+"w": "family",
+"phon": "'fæmәli",
+"mean": "n 家庭, 家人, 族；a 家庭的",
+"freq": "33"
+},
+{
+"w": "improve",
+"phon": "im'pru:v",
+"mean": "vt 改良, 提高...的价值, 改善, 利用；vi 变得更好, 增加",
+"freq": "33"
+},
+{
+"w": "society",
+"phon": "sә'saiәti",
+"mean": "n 社会；社交界；交往；社团",
+"freq": "33"
+},
+{
+"w": "half",
+"phon": "hɑ:f",
+"mean": "n 一半, 半场, 不完全；a 一半的, 不完全的, 部分的, 半场的",
+"freq": "33"
+},
+{
+"w": "email",
+"phon": "'i:'meil",
+"mean": "n 电子信函",
+"freq": "33"
+},
+{
+"w": "reading",
+"phon": "'ri:diŋ",
+"mean": "n 阅读, 知识, 读物；a 阅读的",
+"freq": "33"
+},
+{
+"w": "age",
+"phon": "eidʒ",
+"mean": "n 年龄, 老年, 成年, 寿命, 时代, 时期；v 变老, 成熟",
+"freq": "32"
+},
+{
+"w": "title",
+"phon": "'taitl",
+"mean": "n 头衔, 名称, 标题, 书名, 扉页, 权利, 资格, 冠军, 字幕；vt 授予头衔, 加标题于",
+"freq": "32"
+},
+{
+"w": "internet",
+"phon": "ˈɪntənet",
+"mean": "n 互联网，因特网",
+"freq": "32"
+},
+{
+"w": "result",
+"phon": "ri'zʌlt",
+"mean": "n 结果, 成绩, 答案；vi 产生, 结果, 致使",
+"freq": "32"
+},
+{
+"w": "neatly",
+"phon": "",
+"mean": "adv 整洁地；干净利落地",
+"freq": "32"
+},
+{
+"w": "lives",
+"phon": "laivz",
+"mean": "n 生活, 生命, 人生, 世事, 生物, 寿命, 一生, 生命力, 灵魂, 无期徒刑；医 生活, 生存, 生命, 寿命",
+"freq": "32"
+},
+{
+"w": "common",
+"phon": "'kɒmәn",
+"mean": "a 通常的, 共同的, 通俗的, 公共的；计 公用块",
+"freq": "32"
+},
+{
+"w": "program",
+"phon": "'prәugræm",
+"mean": "n 节目, 节目单, 程序, 纲要, 大纲, 计划；vt 规划, 拟...计划",
+"freq": "32"
+},
+{
+"w": "quality",
+"phon": "'kwɒlәti",
+"mean": "n 品质, 特性, 才能, 质量；a 优质的",
+"freq": "32"
+},
+{
+"w": "users",
+"phon": "",
+"mean": "n 使用者；受限用户（user的复数）",
+"freq": "32"
+},
+{
+"w": "reduce",
+"phon": "ri'dju:s",
+"mean": "vt 减少, 分解, 降低, 使衰退, 把...分解, 把...归纳；vi 减少, 减肥, 缩小",
+"freq": "32"
+},
+{
+"w": "california",
+"phon": ".kæli'fɒ:njә",
+"mean": "n 加利福尼亚",
+"freq": "32"
+},
+{
+"w": "desire",
+"phon": "di'zaiә",
+"mean": "n 欲望, 要求；vt 想要, 请求",
+"freq": "32"
+},
+{
+"w": "access",
+"phon": "'ækses",
+"mean": "n 通路, 入口, 接近, 进入, 使用权, 发作；vt 访问, 存取, 接近, 使用",
+"freq": "32"
+},
+{
+"w": "easy",
+"phon": "'i:zi",
+"mean": "a 容易的, 缓缓的, 舒适的, 从容的, 宽容的, 流畅的, 随便的, 自在的, 疲软的；adv 容易地, 慢慢地",
+"freq": "32"
+},
+{
+"w": "gap",
+"phon": "gæp",
+"mean": "n 缝隙, 缺口, 间断, 间距, 通用汇编程序；vt 打开缺口, 造成缝隙",
+"freq": "32"
+},
+{
+"w": "changes",
+"phon": "",
+"mean": "n 变化, 改变（change的复数）",
+"freq": "31"
+},
+{
+"w": "decision",
+"phon": "di'siʒәn",
+"mean": "n 决定, 决心, 决断；计 判定",
+"freq": "31"
+},
+{
+"w": "political",
+"phon": "pә'litikl",
+"mean": "a 政治的, 政治上的, 政党的, 从事政治的；法 政治的, 政治上的, 党派政治的",
+"freq": "31"
+},
+{
+"w": "translation",
+"phon": "træns'leiʃәn",
+"mean": "n 翻译, 译文, 转化, 调任, 平移, 转译；计 转换",
+"freq": "31"
+},
+{
+"w": "customers",
+"phon": "",
+"mean": "n 客户；顾客（customer的复数）",
+"freq": "31"
+},
+{
+"w": "development",
+"phon": "di'velәpmәnt",
+"mean": "n 发展；化 展开",
+"freq": "31"
+},
+{
+"w": "address",
+"phon": "ә'dres",
+"mean": "n 住址, 演说, 举止, 灵巧, 求爱；vt 发表(演说或讲话), 对付, 写地址",
+"freq": "31"
+},
+{
+"w": "chart",
+"phon": "tʃɑ:t",
+"mean": "n 图表, 海图；vt 制成图表",
+"freq": "31"
+},
+{
+"w": "news",
+"phon": "nju:z",
+"mean": "n 新闻, 消息, 报导；法 新闻, 消息, 新闻报导",
+"freq": "31"
+},
+{
+"w": "greater",
+"phon": "ɡreɪtə(r)",
+"mean": "a 更大的，更大的（great 的比较级）；更重要的；a （Greater）大…（用于地名，如 Greater London 大伦敦）",
+"freq": "31"
+},
+{
+"w": "far",
+"phon": "fɑ:",
+"mean": "a 远的, 久远的, 遥远的；adv 甚远地, 很, 到很深的程度, 到很远的距离",
+"freq": "30"
+},
+{
+"w": "old",
+"phon": "әuld",
+"mean": "n 以前, 往昔；a 老的, 旧的, 古老的, 年长的, 老练的",
+"freq": "30"
+},
+{
+"w": "book",
+"phon": "buk",
+"mean": "n 书, 书籍, 帐簿, 名册, 工作簿；v 登记, 预订",
+"freq": "30"
+},
+{
+"w": "certain",
+"phon": "'sә:tәn",
+"mean": "a 确定的, 某一个的, 必然的；法 确凿的, 无疑的, 可靠的",
+"freq": "30"
+},
+{
+"w": "group",
+"phon": "gru:p",
+"mean": "n 团体, 组, 团, 群；v 聚合, 成群",
+"freq": "30"
+},
+{
+"w": "want",
+"phon": "wɒnt",
+"mean": "n 需要的东西, 缺乏, 贫困, 需要；vt 要, 希望, 应该, 缺少",
+"freq": "30"
+},
+{
+"w": "real",
+"phon": "'riәl",
+"mean": "a 真的, 真实的, 实际的, 实在的, 不动(产)的, 实数的；n 实数, 现实",
+"freq": "30"
+},
+{
+"w": "plan",
+"phon": "plæn",
+"mean": "n 计划, 方案, 策略, 方法, 进度表, 程序表, 平面图, 设计图, 轮廓, 示意图；vt 计划, 设计, 意欲",
+"freq": "30"
+},
+{
+"w": "already",
+"phon": "ɒ:l'redi",
+"mean": "adv 已经, 早已",
+"freq": "30"
+},
+{
+"w": "demand",
+"phon": "di'mɑ:nd",
+"mean": "n 要求, 需求, 需要；v 要求, 查询",
+"freq": "30"
+},
+{
+"w": "reason",
+"phon": "'ri:zn",
+"mean": "n 理由, 原因, 理智, 道理, 前提, 理性；vt 说服, 推论, 辩论",
+"freq": "30"
+},
+{
+"w": "americans",
+"phon": "",
+"mean": "n 美国人（American的复数形式）",
+"freq": "30"
+},
+{
+"w": "really",
+"phon": "'riәli",
+"mean": "adv 实际上, 真实地, 实在",
+"freq": "30"
+},
+{
+"w": "able",
+"phon": "'eibl",
+"mean": "a 能干的, 能够的",
+"freq": "30"
+},
+{
+"w": "never",
+"phon": "'nevә",
+"mean": "adv 从不, 决不, 不曾；法 永不, 决不, 从来没有",
+"freq": "30"
+},
+{
+"w": "view",
+"phon": "vju:",
+"mean": "n 视野, 风景, 见解, 视力, 观看, 视图, 指望, 意图, 印象；vt 看, 考虑, 视察, 查看, 估量",
+"freq": "30"
+},
+{
+"w": "benefit",
+"phon": "'benifit",
+"mean": "n 利益；vt 有益于",
+"freq": "30"
+},
+{
+"w": "top",
+"phon": "tɒp",
+"mean": "n 顶部, 顶端, 极点, 上面, 上部, 顶篷, 最高地位, 首位, 陀螺；a 最高的, 顶上的, 头等的",
+"freq": "29"
+},
+{
+"w": "risk",
+"phon": "risk",
+"mean": "n 冒险, 危险, 保险额；vt 冒...的危险, 冒险干",
+"freq": "29"
+},
+{
+"w": "order",
+"phon": "'ɒ:dә",
+"mean": "n 次序, 规则, 命令；vi 命令, 定货",
+"freq": "29"
+},
+{
+"w": "three",
+"phon": "θri:",
+"mean": "num 三, 三个",
+"freq": "29"
+},
+{
+"w": "outside",
+"phon": "'aut'said",
+"mean": "n 外面, 外表, 外界；a 外面的, 外表的, 外界的",
+"freq": "29"
+},
+{
+"w": "sign",
+"phon": "sain",
+"mean": "n 符号, 招牌, 征兆, 正负号, 手势；vt 签名, 打手势表达",
+"freq": "29"
+},
+{
+"w": "city",
+"phon": "'siti",
+"mean": "n 城市, 市；法 都市, 城市, 市",
+"freq": "29"
+},
+{
+"w": "united",
+"phon": "ju:'naitid",
+"mean": "a 联合的, 团结的, 一致的, 和睦的；法 联合的, 统一的, 一致的",
+"freq": "29"
+},
+{
+"w": "crisis",
+"phon": "'kraisis",
+"mean": "n 危机, 危险期, 紧要关头；医 危象; 骤退, 临界, 极期",
+"freq": "29"
+},
+{
+"w": "due",
+"phon": "dju:",
+"mean": "n 应得的东西, 应付款；a 到期的, 应得的, 应付的, 约定的",
+"freq": "29"
+},
+{
+"w": "inferred",
+"phon": "inˈfə:d",
+"mean": "v 推断( infer的过去式和过去分词 ); 间接地提出; 暗示; 意指",
+"freq": "29"
+},
+{
+"w": "experience",
+"phon": "ik'spiәriәns",
+"mean": "n 经历, 经验, 体验；vt 经历, 经验, 体验",
+"freq": "29"
+},
+{
+"w": "privacy",
+"phon": "'praivәsi",
+"mean": "n 隐私, 隐居, 秘密；计 个人保密权",
+"freq": "29"
+},
+{
+"w": "control",
+"phon": "kәn'trәul",
+"mean": "n 控制, 管理, 克制, 控制器, 操纵装置；vt 控制, 操纵, 抑制",
+"freq": "29"
+},
+{
+"w": "individual",
+"phon": ".indi'vidʒuәl",
+"mean": "n 人, 个人, 个体；a 个别的, 个人的, 独特的",
+"freq": "29"
+},
+{
+"w": "degree",
+"phon": "di'gri:",
+"mean": "n 程度, 度数, 学位, 度；医 度, 程度",
+"freq": "29"
+},
+{
+"w": "survey",
+"phon": "sә'vei",
+"mean": "n 纵览, 视察, 测量, 俯瞰, 调查；vt 审视, 视察, 俯瞰, 通盘考虑",
+"freq": "29"
+},
+{
+"w": "idea",
+"phon": "ai'diә",
+"mean": "n 主意, 办法, 理想, 思想, 概念, 意见；医 观念, 思想",
+"freq": "28"
+},
+{
+"w": "increased",
+"phon": "in'kri:st",
+"mean": "a 增强的（increase的过去分词）",
+"freq": "28"
+},
+{
+"w": "done",
+"phon": "dʌn",
+"mean": "a 完成了的, 好了的；do的过去分词",
+"freq": "28"
+},
+{
+"w": "compared",
+"phon": "",
+"mean": "a 比较的, 对照的（compare的过去式和过去分词）",
+"freq": "28"
+},
+{
+"w": "newspapers",
+"phon": "",
+"mean": "n 报纸, 报章（newspaper的复数）",
+"freq": "28"
+},
+{
+"w": "large",
+"phon": "lɑ:dʒ",
+"mean": "a 大的, 大量的, 宽大的, 广博的；adv 大大地, 夸大地",
+"freq": "28"
+},
+{
+"w": "until",
+"phon": "әn'til",
+"mean": "prep 直到, 在...以前；conj 直到...时, 在...以前",
+"freq": "28"
+},
+{
+"w": "probably",
+"phon": "'prɒbәbli",
+"mean": "adv 大概, 或许",
+"freq": "28"
+},
+{
+"w": "para",
+"phon": "'pɑ:rә",
+"mean": "经 帕拉",
+"freq": "28"
+},
+{
+"w": "friends",
+"phon": "",
+"mean": "n 老友记（剧集）",
+"freq": "28"
+},
+{
+"w": "ability",
+"phon": "ә'biliti",
+"mean": "n 能力, 才干；经 能力, 才能",
+"freq": "28"
+},
+{
+"w": "unless",
+"phon": ".ʌn'les",
+"mean": "conj 除非；prep 除...之外",
+"freq": "28"
+},
+{
+"w": "within",
+"phon": "wi'ðin",
+"mean": "n 内部, 里头；adv 在内部, 在内心里",
+"freq": "28"
+},
+{
+"w": "makes",
+"phon": "",
+"mean": "v 做, 制作（make的第三人称单数）",
+"freq": "28"
+},
+{
+"w": "lack",
+"phon": "læk",
+"mean": "n 缺乏, 无, 不足；vt 缺乏, 短少, 不足, 需要",
+"freq": "28"
+},
+{
+"w": "given",
+"phon": "'givәn",
+"mean": "a 赠予的, 沉溺的, 约定的；give的过去分词",
+"freq": "28"
+},
+{
+"w": "having",
+"phon": "'hæviŋ",
+"mean": "n 财产, 所有物",
+"freq": "28"
+},
+{
+"w": "create",
+"phon": "kri:'eit",
+"mean": "vt 创造, 建造, 引起, 任命",
+"freq": "28"
+},
+{
+"w": "laws",
+"phon": "",
+"mean": "n 法律；规章（law的复数）",
+"freq": "28"
+},
+{
+"w": "course",
+"phon": "kɒ:s",
+"mean": "n 课程, 路线, 过程, 一道菜, 道路；v 追, (使)跑",
+"freq": "28"
+},
+{
+"w": "humans",
+"phon": "",
+"mean": "n 人类（human的复数形式）",
+"freq": "28"
+},
+{
+"w": "success",
+"phon": "sәk'ses",
+"mean": "n 成功, 成就, 胜利",
+"freq": "28"
+},
+{
+"w": "process",
+"phon": "'prɒses",
+"mean": "n 程序, 进行, 过程；vt 加工, 使...接受处理, 对...处置, 对...起诉",
+"freq": "28"
+},
+{
+"w": "efforts",
+"phon": "",
+"mean": "n 努力；转向力（effort的复数）",
+"freq": "28"
+},
+{
+"w": "kids",
+"phon": "",
+"mean": "n 小山羊；儿童（kid的复数）",
+"freq": "28"
+},
+{
+"w": "country",
+"phon": "'kʌntri",
+"mean": "n 国家, 乡村, 地区, 故乡；a 乡下的, 农村的",
+"freq": "28"
+},
+{
+"w": "days",
+"phon": "deiz",
+"mean": "n 一生, 时期；adv 每天, 在白天",
+"freq": "27"
+},
+{
+"w": "suitable",
+"phon": "'sju:tәbl",
+"mean": "a 适当的, 相配的；法 合适的, 适宜的, 适当的",
+"freq": "27"
+},
+{
+"w": "decline",
+"phon": "di'klain",
+"mean": "n 衰退, 跌落, 下降；vt 使降低, 婉谢",
+"freq": "27"
+},
+{
+"w": "patents",
+"phon": "",
+"mean": "n 专利权；专利（patent的复数形式）",
+"freq": "27"
+},
+{
+"w": "ago",
+"phon": "ә'gәu",
+"mean": "adv 以前",
+"freq": "27"
+},
+{
+"w": "members",
+"phon": "",
+"mean": "n 成员；会员（member的复数）",
+"freq": "27"
+},
+{
+"w": "taking",
+"phon": "'teikiŋ",
+"mean": "n 取得, 捕获, 进款；a 迷人的, 可爱的, 会传染的",
+"freq": "27"
+},
+{
+"w": "trade",
+"phon": "treid",
+"mean": "n 贸易, 商业, 交易, 生意, 职业, 顾客, 信风；vi 进行交易, 做买卖, 经商, 对换, 购物",
+"freq": "27"
+},
+{
+"w": "groups",
+"phon": "",
+"mean": "n 群组, 组；用户组；团体（group的复数形式）",
+"freq": "27"
+},
+{
+"w": "beyond",
+"phon": "bi'jɒnd",
+"mean": "prep 超过, 在那一边, 迟于；adv 在远处",
+"freq": "27"
+},
+{
+"w": "sales",
+"phon": "",
+"mean": "a 销售的；计 销售",
+"freq": "27"
+},
+{
+"w": "community",
+"phon": "kә'mju:niti",
+"mean": "n 社区, 公众, 共有, 共同体；经 公众, 共有, 社会",
+"freq": "27"
+},
+{
+"w": "clear",
+"phon": "kliә",
+"mean": "a 清楚的, 明确的, 澄清的；adv 清晰地",
+"freq": "27"
+},
+{
+"w": "emotional",
+"phon": "i'mәuʃәnәl",
+"mean": "a 情绪的, 情感的；医 情绪的",
+"freq": "27"
+},
+{
+"w": "ceo",
+"phon": "",
+"mean": "abbr 首席执行官；执行总裁（chief executive officer）",
+"freq": "27"
+},
+{
+"w": "bring",
+"phon": "briŋ",
+"mean": "vt 带来, 产生, 促使, 提出；vi 生产",
+"freq": "27"
+},
+{
+"w": "sometimes",
+"phon": "'sʌmtaimz",
+"mean": "adv 有时, 时常, 往往",
+"freq": "27"
+},
+{
+"w": "increasingly",
+"phon": "in'kri:siŋli",
+"mean": "adv 逐渐地, 渐增地",
+"freq": "27"
+},
+{
+"w": "poor",
+"phon": "puә. pɒ:",
+"mean": "a 贫穷的, 贫乏的, 不幸的, 可怜的, 拙劣的, 卑鄙的；经 低劣的, 不良的",
+"freq": "27"
+},
+{
+"w": "food",
+"phon": "fu:d",
+"mean": "n 食物, 养料；医 食物, 食品",
+"freq": "27"
+},
+{
+"w": "homework",
+"phon": "'hәumwә:k",
+"mean": "n 家庭作业, 家里做的工作；经 家庭作业",
+"freq": "27"
+},
+{
+"w": "generation",
+"phon": ".dʒenә'reiʃәn",
+"mean": "n 一代, 一世, 产生；医 生殖, 世代",
+"freq": "27"
+},
+{
+"w": "per",
+"phon": "pә:",
+"mean": "prep 每一, 通过, 经, 按照；经 每, 按照",
+"freq": "27"
+},
+{
+"w": "behavior",
+"phon": "bi'heivjә",
+"mean": "n 行为, 举止；医 行为",
+"freq": "26"
+},
+{
+"w": "evidence",
+"phon": "'evidәns",
+"mean": "n 根据, 证据, 迹象；经 证据, 凭证",
+"freq": "26"
+},
+{
+"w": "recently",
+"phon": "'ri:sntli",
+"mean": "adv 最近",
+"freq": "26"
+},
+{
+"w": "attitude",
+"phon": "'ætitju:d",
+"mean": "n 态度, 看法, 姿势；医 体态, 姿势, 态度",
+"freq": "26"
+},
+{
+"w": "kind",
+"phon": "kaind",
+"mean": "n 种类, 性质, 方式；a 亲切的, 仁慈的, 和蔼的",
+"freq": "26"
+},
+{
+"w": "management",
+"phon": "'mænidʒmәnt",
+"mean": "n 经营, 支配, 管理；化 管理处",
+"freq": "26"
+},
+{
+"w": "issues",
+"phon": "",
+"mean": "n 议题, 问题；争点；债券（issue的复数）",
+"freq": "26"
+},
+{
+"w": "nearly",
+"phon": "'niәli",
+"mean": "adv 几乎, 密切地",
+"freq": "26"
+},
+{
+"w": "current",
+"phon": "'kʌrәnt",
+"mean": "n 涌流, 趋势, 流；a 流通的, 现在的, 当前的, 流行的",
+"freq": "26"
+},
+{
+"w": "personal",
+"phon": "'pә:snl",
+"mean": "a 私人的, 涉及隐私的, 有人性的, 人称的, 亲自的, 身体的；医 人的; 个人的, 自身的",
+"freq": "26"
+},
+{
+"w": "skills",
+"phon": "",
+"mean": "n 技术；技能；技巧（skill的复数形式）",
+"freq": "26"
+},
+{
+"w": "corporate",
+"phon": "'kɒ:pәrit",
+"mean": "a 社团的, 合伙的, 公司的；经 团体的, 法人的, 社团的",
+"freq": "26"
+},
+{
+"w": "significant",
+"phon": "sig'nifikәnt",
+"mean": "a 重要的, 有效的, 有含义的, 暗示的, 值得注意的",
+"freq": "25"
+},
+{
+"w": "turn",
+"phon": "tә:n",
+"mean": "n 转弯, 转动, 旋转, 翻转, 一圈, 顺次, 改动, 变化, 性格, 特色, 形状, 转折；vt 使旋转, 转弯, 转动, 使转向, 驱赶, 阻挡, 兑换, 改写, 使作对, 绕过, 使流通",
+"freq": "25"
+},
+{
+"w": "authors",
+"phon": "ˈɔ:θəz",
+"mean": "n 著作家( author的名词复数 ); 作者; 创造者; 发起人",
+"freq": "25"
+},
+{
+"w": "supreme",
+"phon": "sju'pri:m",
+"mean": "n 至高, 霸权；a 至高的, 终极的, 极端的, 最大的",
+"freq": "25"
+},
+{
+"w": "generally",
+"phon": "'dʒenәrәli",
+"mean": "adv 通常, 逐渐地, 普遍地",
+"freq": "25"
+},
+{
+"w": "simply",
+"phon": "'simpli",
+"mean": "adv 简单地, 只是, 简直, 简朴地, 坦白地",
+"freq": "25"
+},
+{
+"w": "global",
+"phon": "'glәubl",
+"mean": "a 通用的, 全球的, 球形的, 综合的, 普遍的；计 共用",
+"freq": "25"
+},
+{
+"w": "describe",
+"phon": "di'skraib",
+"mean": "vt 描述, 描绘, 画",
+"freq": "25"
+},
+{
+"w": "problems",
+"phon": "",
+"mean": "n 问题；难题（problem的复数）",
+"freq": "25"
+},
+{
+"w": "income",
+"phon": "'inkʌm",
+"mean": "n 收入, 收益, 流入；经 收益",
+"freq": "25"
+},
+{
+"w": "quickly",
+"phon": "'kwikli",
+"mean": "adv 很快地",
+"freq": "25"
+},
+{
+"w": "tend",
+"phon": "tend",
+"mean": "vi 走向, 有某种的倾向, 易于, 照顾, 注意；vt 照料, 护理",
+"freq": "25"
+},
+{
+"w": "production",
+"phon": "prә'dʌkʃәn",
+"mean": "n 制造, 生产, 产物；医 产生, 生成",
+"freq": "25"
+},
+{
+"w": "asked",
+"phon": "",
+"mean": "n 卖方要价",
+"freq": "25"
+},
+{
+"w": "looking",
+"phon": "'lukiŋ",
+"mean": "a 有…相貌的；有…样子的",
+"freq": "25"
+},
+{
+"w": "competition",
+"phon": ".kɒmpi'tiʃәn",
+"mean": "n 竞争, 竞赛；经 竞争, 竞销, 比赛",
+"freq": "25"
+},
+{
+"w": "picture",
+"phon": "'piktʃә",
+"mean": "n 图画, 照片, 景色, 美丽如画的人(或物), 化身, 生动的描述, 想像, 形象思维；vt 画, 拍摄, 用图说明, 描写, 想像",
+"freq": "25"
+},
+{
+"w": "avoid",
+"phon": "ә'vɒid",
+"mean": "vt 避免, 防止, 撤消；法 避免, 回避, 躲开",
+"freq": "25"
+},
+{
+"w": "libraries",
+"phon": "",
+"mean": "n 图书馆查询系统；函数库；图书馆（library的复数）",
+"freq": "25"
+},
+{
+"w": "decades",
+"phon": "ˈdekeidz",
+"mean": "n 十年, 十年间( decade的复数形式 )",
+"freq": "24"
+},
+{
+"w": "century",
+"phon": "'sentʃuri",
+"mean": "n 世纪, 百年",
+"freq": "24"
+},
+{
+"w": "body",
+"phon": "'bɒdi",
+"mean": "n 身体, 人, 尸体, 主要部分, 团体；vt 赋以形体",
+"freq": "24"
+},
+{
+"w": "later",
+"phon": "'leitә",
+"mean": "adv 以后, 随后",
+"freq": "24"
+},
+{
+"w": "issue",
+"phon": "'isju",
+"mean": "n 发行, 问题, 后果, 流出, 出口, 争端；vi 发行, 流出, 造成...结果, 传下",
+"freq": "24"
+},
+{
+"w": "decisions",
+"phon": "",
+"mean": "n 决断；决策；決定（decision的复数）",
+"freq": "24"
+},
+{
+"w": "professor",
+"phon": "prә'fesә",
+"mean": "n 教授",
+"freq": "24"
+},
+{
+"w": "concern",
+"phon": "kәn'sә:n",
+"mean": "n 关心, 忧虑；vt 与...有关, 使担心, 使挂念",
+"freq": "24"
+},
+{
+"w": "actually",
+"phon": "'æktʃuәli",
+"mean": "adv 事实上, 竟然, 如今, 现在",
+"freq": "24"
+},
+{
+"w": "don't",
+"phon": "dәunt",
+"mean": "(= do not)不要；n 禁忌",
+"freq": "24"
+},
+{
+"w": "stay",
+"phon": "stei",
+"mean": "n 停留, 逗留, 制止, 延缓, 停止, 支柱, 支撑物, 支索；vt 制止, 延缓, 坚持, 支持, 支撑, 用支索固定",
+"freq": "24"
+},
+{
+"w": "board",
+"phon": "bɒ:d",
+"mean": "n 木板, 甲板, 膳食, 会议桌；vt 乘船, 供膳食, 用板覆盖",
+"freq": "24"
+},
+{
+"w": "carefully",
+"phon": "'kєәfuli",
+"mean": "adv 小心地, 谨慎地",
+"freq": "24"
+},
+{
+"w": "million",
+"phon": "'miljәn",
+"mean": "n 百万, 无数；num 百万",
+"freq": "24"
+},
+{
+"w": "factors",
+"phon": "",
+"mean": "n 因素（factor的复数）",
+"freq": "24"
+},
+{
+"w": "living",
+"phon": "'liviŋ",
+"mean": "n 生活, 生计, 生存；a 活的, 逼真的, 现存的",
+"freq": "24"
+},
+{
+"w": "although",
+"phon": "ɒ:l'ðou",
+"mean": "conj 虽然, 尽管",
+"freq": "24"
+},
+{
+"w": "negative",
+"phon": "'negәtiv",
+"mean": "n 否定, 否定语, 负数, 底片；a 否定的, 消极的, 负的, 阴性的",
+"freq": "24"
+},
+{
+"w": "including",
+"phon": "",
+"mean": "prep 包含, 包括；经 包括, 算入",
+"freq": "24"
+},
+{
+"w": "level",
+"phon": "'levl",
+"mean": "n 水平, 水准, 平地；a 同高的, 平坦的, 齐平的, 水平的",
+"freq": "24"
+},
+{
+"w": "physical",
+"phon": "'fizikl",
+"mean": "a 身体的, 物质的, 自然的, 物理学的, 好色的；n 体格检查",
+"freq": "24"
+},
+{
+"w": "higher",
+"phon": "ˈhaɪə(r)",
+"mean": "a 更高的，较高的（high 的比较级）；adv 更高地",
+"freq": "24"
+},
+{
+"w": "approach",
+"phon": "ә'prәutʃ",
+"mean": "n 接近, 入门；vt 接近, 近似, 找...商量",
+"freq": "24"
+},
+{
+"w": "sense",
+"phon": "sens",
+"mean": "n 感应, 感觉, 感官, 意识, 观念, 情理, 知觉, 理智；vt 感觉, 觉察, 检测",
+"freq": "24"
+},
+{
+"w": "growing",
+"phon": "'grәuiŋ",
+"mean": "a 成长的",
+"freq": "24"
+},
+{
+"w": "employment",
+"phon": "im'plɒimәnt",
+"mean": "n 雇用, 职业, 工作；经 职业, 雇用, 职工招请",
+"freq": "24"
+},
+{
+"w": "changed",
+"phon": "",
+"mean": "a 变化的；改变的",
+"freq": "23"
+},
+{
+"w": "perhaps",
+"phon": "pә'hæps",
+"mean": "adv 也许, 大概",
+"freq": "23"
+},
+{
+"w": "difficult",
+"phon": "'difikәlt",
+"mean": "a 困难的",
+"freq": "23"
+},
+{
+"w": "published",
+"phon": "",
+"mean": "a 已发布的",
+"freq": "23"
+},
+{
+"w": "explain",
+"phon": "ik'splein",
+"mean": "v 解释, 说明",
+"freq": "23"
+},
+{
+"w": "required",
+"phon": "ri'kwaiәd",
+"mean": "a 必需的",
+"freq": "23"
+},
+{
+"w": "standards",
+"phon": "",
+"mean": "n 标准；规格（standard的复数）",
+"freq": "23"
+},
+{
+"w": "european",
+"phon": ".juәrә'pi:әn",
+"mean": "n 欧洲人；a 欧洲的, 欧洲人的",
+"freq": "23"
+},
+{
+"w": "overall",
+"phon": "'әuvәrɒ:l",
+"mean": "a 全部的, 全体的, 从头至尾的, 一切在内的；adv 从头到尾, 总的说来",
+"freq": "23"
+},
+{
+"w": "live",
+"phon": "liv.laiv",
+"mean": "a 活的, 生动的, 精力充沛的, 实况转播的；vi 活, 生存, 居住",
+"freq": "23"
+},
+{
+"w": "spending",
+"phon": "'spendiŋ",
+"mean": "n 经费, 开销；经 开支, 开销, 经费",
+"freq": "23"
+},
+{
+"w": "private",
+"phon": "'praivit",
+"mean": "a 私人的, 秘密的, 私立的, 隐蔽的；n 士兵, 隐士, 阴部",
+"freq": "23"
+},
+{
+"w": "popular",
+"phon": "'pɒpjulә",
+"mean": "a 通俗的, 流行的, 受欢迎的, 大众的, 人民的, 普及的；经 大众的, 通俗的, 普及的",
+"freq": "23"
+},
+{
+"w": "product",
+"phon": "'prɒdʌkt",
+"mean": "n 产品, 结果, 乘积；化 生产物",
+"freq": "23"
+},
+{
+"w": "believe",
+"phon": "bi'li:v",
+"mean": "v 相信",
+"freq": "23"
+},
+{
+"w": "choices",
+"phon": "",
+"mean": "n 选择（choice的复数）",
+"freq": "23"
+},
+{
+"w": "security",
+"phon": "si'kjuriti",
+"mean": "n 安全, 安全性, 防护物, 保安, 可靠性, 担保人, 抵押品, 保证金；计 安全性, 保密性, 安全检查程序",
+"freq": "23"
+},
+{
+"w": "lot",
+"phon": "lɒt",
+"mean": "n 运气, 签, 抽签, 份额, 许多, 一堆；vt 划分",
+"freq": "23"
+},
+{
+"w": "ensure",
+"phon": "in'ʃuә",
+"mean": "vt 确定, 保证, 担保, 保护；经 确保, 确定",
+"freq": "23"
+},
+{
+"w": "cent",
+"phon": "sent",
+"mean": "n 分；经 美分",
+"freq": "23"
+},
+{
+"w": "gdp",
+"phon": "ˌdʒiː diː ˈpiː",
+"mean": "abbr 国内生产总值（Gross Domestic Product）",
+"freq": "23"
+},
+{
+"w": "plastic",
+"phon": "'plæstik",
+"mean": "n 塑料, 可塑体, 可塑性物质；a 塑料的, 塑造的, 有可塑性的, 造型的, 易受影响的, 有创造力的",
+"freq": "23"
+},
+{
+"w": "criticism",
+"phon": "'kritisizm",
+"mean": "n 批评, 评论, 非难；法 批判, 批评, 评论",
+"freq": "22"
+},
+{
+"w": "music",
+"phon": "'mju:zik",
+"mean": "n 音乐, 乐曲",
+"freq": "22"
+},
+{
+"w": "free",
+"phon": "fri:",
+"mean": "a 自由的, 享受政治权力的, 允许的, 免费的, 丰富的；vt 释放, 解放, 使自由",
+"freq": "22"
+},
+{
+"w": "goals",
+"phon": "",
+"mean": "n 目标, 目的；进球, 射中次数",
+"freq": "22"
+},
+{
+"w": "move",
+"phon": "mu:v",
+"mean": "n 移动, 迁居, 步骤；vt 移动, 开动, 感动, 搬(家)",
+"freq": "22"
+},
+{
+"w": "potential",
+"phon": "pә'tenʃәl",
+"mean": "n 潜在性, 可能性, 潜力, 潜能, 势, 位；a 有潜力的, 可能的, 潜在的",
+"freq": "22"
+},
+{
+"w": "action",
+"phon": "'ækʃәn",
+"mean": "n 行动, 活动, 动作, 作用, 战斗, 行为, 诉讼；vt 对...起诉",
+"freq": "22"
+},
+{
+"w": "limited",
+"phon": "'limitid",
+"mean": "a 有限制的, 有限的, 有限责任的；n 特别快车",
+"freq": "22"
+},
+{
+"w": "practices",
+"phon": "ˈpræktisiz",
+"mean": "n 练习( practice的名词复数 ); 实践; （医生或律师的）业务; 惯例",
+"freq": "22"
+},
+{
+"w": "everyone",
+"phon": "'evriwʌn",
+"mean": "pron 每个人, 人人；计 系统中的一个组名",
+"freq": "22"
+},
+{
+"w": "network",
+"phon": "'netwә:k",
+"mean": "n 网络, 广播网, 网状物；计 网络",
+"freq": "22"
+},
+{
+"w": "critical",
+"phon": "'kritikәl",
+"mean": "a 批评的, 决定性的, 危险的, 临界的；医 危象的; 临界的, 极期的",
+"freq": "22"
+},
+{
+"w": "requires",
+"phon": "",
+"mean": "n 需要；要求；需求（require的复数）",
+"freq": "22"
+},
+{
+"w": "price",
+"phon": "prais",
+"mean": "n 价格, 代价, 价值；vt 定...的价格",
+"freq": "22"
+},
+{
+"w": "include",
+"phon": "in'klu:d",
+"mean": "vt 包括, 把...算入, 包住；计 DOS内部命令:在CONFIG.SYS文件的一个配置块中包含另一配置块的内容",
+"freq": "22"
+},
+{
+"w": "britain",
+"phon": "'britәn",
+"mean": "n 英国",
+"freq": "22"
+},
+{
+"w": "almost",
+"phon": "'ɒ:lmәust",
+"mean": "adv 几乎, 差不多",
+"freq": "22"
+},
+{
+"w": "early",
+"phon": "'ә:li",
+"mean": "a 早的, 早熟的；adv 很早, 初",
+"freq": "22"
+},
+{
+"w": "face",
+"phon": "feis",
+"mean": "n 脸, 面容, 正面, 外观；vt 面对, 朝, 正视, 面临",
+"freq": "22"
+},
+{
+"w": "designed",
+"phon": "di'zaind",
+"mean": "a 故意的, 有计划的, 特意的",
+"freq": "22"
+},
+{
+"w": "results",
+"phon": "",
+"mean": "n 结果；成绩（result的复数）",
+"freq": "22"
+},
+{
+"w": "beauty",
+"phon": "'bju:ti",
+"mean": "n 美, 美人",
+"freq": "22"
+},
+{
+"w": "produce",
+"phon": "prә'dju:s",
+"mean": "n 生产品, 物产, 后代；vt 产生, 生产, 提出, 出示",
+"freq": "22"
+},
+{
+"w": "believes",
+"phon": "",
+"mean": "v 信仰；相信；认为（believe的三单形式）",
+"freq": "22"
+},
+{
+"w": "left",
+"phon": "left",
+"mean": "a 左边的, 左倾的, 左侧的, 左派的；adv 在左面",
+"freq": "22"
+},
+{
+"w": "try",
+"phon": "trai",
+"mean": "n 尝试, 试验, 审理, 审判；vt 试, 尝试, 试验, 考验, 审问, 提炼",
+"freq": "22"
+},
+{
+"w": "thing",
+"phon": "θiŋ",
+"mean": "n 事物, 东西, 物, 用品, 事, 事件, 情况, 行为, 特征",
+"freq": "22"
+},
+{
+"w": "funding",
+"phon": "ˈfʌndɪŋ",
+"mean": "n 资金，经费，拨款；提供资金",
+"freq": "22"
+},
+{
+"w": "cost",
+"phon": "kɒst",
+"mean": "n 代价, 价值, 费用；vi 花费",
+"freq": "22"
+},
+{
+"w": "policies",
+"phon": "",
+"mean": "n 政策；保险单（policy的复数）",
+"freq": "22"
+},
+{
+"w": "lead",
+"phon": "li:d. led",
+"mean": "n 铅, 铅条, 领导, 超前量, 领引, 榜样, 主角, 导线；vt 引导, 带领, 领导, 指挥, 致使, 加铅于, 用铅包",
+"freq": "22"
+},
+{
+"w": "protect",
+"phon": "prә'tekt",
+"mean": "vt 防卫, 保护, 警戒；法 庇护, 保护, 警戒",
+"freq": "22"
+},
+{
+"w": "conditions",
+"phon": "",
+"mean": "n 形势, 情况, 环境",
+"freq": "22"
+},
+{
+"w": "changing",
+"phon": "'tʃeindʒiŋ",
+"mean": "v 交换；兑换；改变（change的ing形式）",
+"freq": "22"
+},
+{
+"w": "journals",
+"phon": "",
+"mean": "n 日记账；日记；学术期刊（journal的复数）",
+"freq": "22"
+},
+{
+"w": "train",
+"phon": "trein",
+"mean": "n 火车, 列车, 行列, 长队, 一连串的后果, 顺序；vt 训练, 教育, 对准",
+"freq": "22"
+},
+{
+"w": "artists",
+"phon": "",
+"mean": "n 艺术家, 设计师（artist的复数）",
+"freq": "22"
+},
+{
+"w": "grass",
+"phon": "græs",
+"mean": "n 草, 草原, 牧场；医 草, 禾本",
+"freq": "22"
+},
+{
+"w": "several",
+"phon": "'sevәrәl",
+"mean": "a 几个的, 一些的, 各自的；pron 几个",
+"freq": "21"
+},
+{
+"w": "rise",
+"phon": "raiz",
+"mean": "n 上升, 增加, 上涨, 高地, 升高, 出现；vi 升起, 起身, 起立, 上升, 上涨, 增长, 高耸, 起义, 浮现",
+"freq": "21"
+},
+{
+"w": "week",
+"phon": "wi:k",
+"mean": "n 星期, 周",
+"freq": "21"
+},
+{
+"w": "intended",
+"phon": "in'tendid",
+"mean": "a 有意的, 故意的；n 未婚夫(妻)",
+"freq": "21"
+},
+{
+"w": "books",
+"phon": "",
+"mean": "n 书评；书籍（book的复数）",
+"freq": "21"
+},
+{
+"w": "papers",
+"phon": "",
+"mean": "n 文件, 官方文件；法 票证, 证券, 纸币",
+"freq": "21"
+},
+{
+"w": "daily",
+"phon": "'deili",
+"mean": "a 每日的, 日常的；adv 每日地, 日常地",
+"freq": "21"
+}
+]

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>词巢 WordNest · 英语单词学习系统</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css', v=asset_v) }}">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232f6fe0'/><text x='16' y='22' font-size='16' font-family='Arial' fill='white' text-anchor='middle'>W</text></svg>">
+</head>
+<body data-user="{{ username }}">
+
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.8 12 4l8 6.8V20a1 1 0 0 1-1 1h-4.6v-6.2H9.6V21H5a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4.5h8.6a3 3 0 0 1 3 3V20H6.6A1.6 1.6 0 0 1 5 18.4z"/><path d="M8.2 4.5V20"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3.5" y="7" width="12" height="12.5" rx="2"/><path d="M7.5 4.2h10a2.5 2.5 0 0 1 2.5 2.5v10"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13.4 3 6 13.4h4.6L10 21l7.6-10.6h-4.7z"/></symbol>
+  <symbol id="i-tree" viewBox="0 0 24 24"><path d="M12 3v18"/><path d="M12 8.5 17 5M12 13.5 7 10M12 18.5l5-3"/></symbol>
+  <symbol id="i-similar" viewBox="0 0 24 24"><circle cx="9" cy="12" r="5.2"/><circle cx="15.4" cy="12" r="5.2"/></symbol>
+  <symbol id="i-read" viewBox="0 0 24 24"><path d="M12 6.5C10.2 5 7.6 4.3 4 4.4v13.2c3.6-.1 6.2.6 8 2.1 1.8-1.5 4.4-2.2 8-2.1V4.4c-3.6-.1-6.2.6-8 2.1z"/><path d="M12 6.5v13.2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.4" r="3.2"/><path d="M3.4 19.6c.5-3 2.8-4.8 5.6-4.8s5.1 1.8 5.6 4.8"/><path d="M16 5.5a3 3 0 0 1 0 5.8M17.4 14.9c1.8.5 3 2 3.4 4.2"/></symbol>
+  <symbol id="i-atlas" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.6"/><circle cx="12" cy="4.2" r="1.8"/><circle cx="12" cy="19.8" r="1.8"/><circle cx="4.2" cy="12" r="1.8"/><circle cx="19.8" cy="12" r="1.8"/><path d="M12 6v3.4M12 14.6V18M6 12h3.4M14.6 12H18"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M4 5h2l2.2 9.6h9.4L20 7.6H6.6"/><circle cx="9.5" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.4 4.4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 4 2.4 5 5.6.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.6-.8z"/></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L20 8l-4-4L4 16z"/><path d="m14 6 4 4"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3s4.5 4.2 4.5 8.2A4.5 4.5 0 0 1 12 16a4.5 4.5 0 0 1-4.5-4.8C7.5 7.2 12 3 12 3z"/><path d="M9.5 20.5h5"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 4h11v16.5L12 16.6l-5.5 3.9z"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+</svg>
+
+<div class="app">
+  <aside class="rail">
+    <div class="brand">
+      <span class="logo">W</span>
+      <div class="brand-txt"><b>词巢 WordNest</b><em>考研词汇 · 词群学习系统</em></div>
+    </div>
+
+    <div class="rail-section">学习</div>
+    <nav class="nav" id="nav">
+      <a href="#/home" data-nav="home"><svg class="ico"><use href="#i-home"/></svg><span>学习概览</span></a>
+      <a href="#/study" data-nav="study"><svg class="ico"><use href="#i-cards"/></svg><span>学习卡片</span></a>
+      <a href="#/quiz" data-nav="quiz"><svg class="ico"><use href="#i-bolt"/></svg><span>训练场</span><i class="dot"></i></a>
+      <a href="#/book" data-nav="book"><svg class="ico"><use href="#i-book"/></svg><span>单词本</span></a>
+    </nav>
+
+    <div class="rail-section">词库</div>
+    <nav class="nav">
+      <a href="#/affix" data-nav="affix"><svg class="ico"><use href="#i-tree"/></svg><span>词根词缀</span></a>
+      <a href="#/similar" data-nav="similar"><svg class="ico"><use href="#i-similar"/></svg><span>形近词</span></a>
+      <a href="#/read" data-nav="read"><svg class="ico"><use href="#i-read"/></svg><span>阅读点词</span></a>
+      <a href="#/together" data-nav="together"><svg class="ico"><use href="#i-users"/></svg><span>一起背</span></a>
+      <a href="#/atlas" data-nav="atlas"><svg class="ico"><use href="#i-atlas"/></svg><span>词群图</span></a>
+      <a href="#/themes" data-nav="themes"><svg class="ico"><use href="#i-similar"/></svg><span>话题网络</span></a>
+    </nav>
+
+    <div class="rail-foot">
+      <div class="user">
+        <div class="ava">{{ username[:1] }}</div>
+        <div class="user-txt"><b>{{ username }}</b><em id="railSub">佳木斯大学 · 计算机科学与技术</em></div>
+      </div>
+      <div class="rail-actions">
+        <a href="/logout">退出登录</a>
+        <span class="latency" id="latency">-- ms</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumb">
+        <h1 id="pageTitle">学习概览</h1>
+        <span id="pageSub">词库、学习与关联关系</span>
+      </div>
+      <div class="searchbox" id="searchbox">
+        <svg class="ico"><use href="#i-search"/></svg>
+        <input id="globalSearch" autocomplete="off" placeholder="搜索单词或中文释义，回车查看全部">
+        <kbd>Enter</kbd>
+        <div class="suggest" id="suggest"></div>
+      </div>
+      <div class="topchips">
+        <span class="tchip"><svg class="ico"><use href="#i-flame"/></svg>今日 <b id="topToday">0</b></span>
+        <span class="tchip"><svg class="ico"><use href="#i-chart"/></svg>连续 <b id="topStreak">0</b> 天</span>
+      </div>
+    </header>
+
+    <div class="page" id="page">
+      <div class="skeleton">
+        <div class="sk-line w40"></div>
+        <div class="sk-block"></div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-head">
+    <span>单词详情</span>
+    <button class="icon-btn" onclick="closeDrawer()"><svg class="ico"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+<div class="scrim" id="scrim" onclick="closeDrawer()"></div>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="modalTitle">编辑单词</h3>
+      <button class="icon-btn" onclick="closeModal()"><svg class="ico"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="{{ url_for('static', filename='app.js', v=asset_v) }}"></script>
+</body>
+</html>

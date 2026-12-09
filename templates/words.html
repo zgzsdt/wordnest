@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}单词管理 · 英语单词学习系统{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h2>我的单词库</h2>
+    <p class="sub">共 {{ total }} 个单词{% if q %}，搜索“{{ q }}”命中 {{ rows|length }} 条{% endif %}</p>
+  </div>
+  <form class="search" method="get" action="{{ url_for('list_words') }}">
+    <input type="text" name="q" value="{{ q }}" placeholder="搜单词 / 释义…">
+    <button class="btn btn-primary" type="submit">搜索</button>
+    {% if q %}<a class="btn btn-ghost" href="{{ url_for('list_words') }}">清空</a>{% endif %}
+  </form>
+</div>
+
+{% if rows %}
+<table class="word-table">
+  <thead>
+    <tr><th>ID</th><th>单词</th><th>音标</th><th>词性</th><th>释义</th><th>例句</th><th class="ops">操作</th></tr>
+  </thead>
+  <tbody>
+    {% for w in rows %}
+    <tr>
+      <td>{{ w['id'] }}</td>
+      <td class="w">{{ w['word'] }}</td>
+      <td>{{ w['phonetic'] }}</td>
+      <td><span class="pos-tag">{{ w['pos'] }}</span></td>
+      <td>{{ w['meaning'] }}</td>
+      <td class="ex">{{ w['example'] }}</td>
+      <td class="ops">
+        <a class="btn btn-mini" href="{{ url_for('edit_word', wid=w['id']) }}">编辑</a>
+        <form method="post" action="{{ url_for('delete_word', wid=w['id']) }}"
+              onsubmit="return confirm('确定删除单词 {{ w['word'] }} 吗？');">
+          <button class="btn btn-mini btn-danger" type="submit">删除</button>
+        </form>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<div class="empty">
+  <p>📭 {% if q %}没有匹配的单词{% else %}词库还是空的{% endif %}</p>
+  <a class="btn btn-primary" href="{{ url_for('add_word') }}">添加第一个单词</a>
+</div>
+{% endif %}
+{% endblock %}

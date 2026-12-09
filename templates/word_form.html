@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}{{ '添加单词' if mode == 'add' else '编辑单词' }} · 英语单词学习系统{% endblock %}
+{% block content %}
+<div class="form-card">
+  <h2>{{ '添加新单词' if mode == 'add' else '编辑单词：' ~ w['word'] }}</h2>
+  <form method="post"
+        action="{{ url_for('add_word') if mode == 'add' else url_for('edit_word', wid=w['id']) }}">
+    <label>单词 *</label>
+    <input type="text" name="word" value="{{ w['word'] if w else '' }}" placeholder="如 beneficial" required>
+
+    <label>音标</label>
+    <input type="text" name="phonetic" value="{{ w['phonetic'] if w else '' }}" placeholder="如 /ˌbenɪˈfɪʃl/">
+
+    <label>词性</label>
+    <input type="text" name="pos" value="{{ w['pos'] if w else '' }}" placeholder="如 adj. / n. / v.">
+
+    <label>释义 *</label>
+    <input type="text" name="meaning" value="{{ w['meaning'] if w else '' }}" placeholder="如 有益的，有利的" required>
+
+    <label>例句</label>
+    <textarea name="example" rows="2" placeholder="如 Exercise is beneficial to your health.">{{ w['example'] if w else '' }}</textarea>
+
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary">{{ '保存单词' if mode == 'add' else '保存修改' }}</button>
+      <a class="btn btn-ghost" href="{{ url_for('list_words') }}">返回列表</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

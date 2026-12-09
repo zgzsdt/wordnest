@@ -1,0 +1,5196 @@
+{
+ "groups": [
+  [
+   {
+    "w": "cheek",
+    "phon": "[tʃiːk]",
+    "pos": "n. 面颊，脸颊；臀部vt. 无礼地向…讲话，对…大胆无礼n. (Cheek)人名；(英)奇克",
+    "mean": "vt. 检查，核对；制止，抑制；在…上打勾；托运vi. 核实，查核；"
+   },
+   {
+    "w": "check",
+    "phon": "[tʃek]",
+    "pos": "",
+    "mean": "中止；打勾；[象棋]将一军n. 美支票；制止，抑制；检验，核对n.\n（英）切克（人名）"
+   },
+   {
+    "w": "cheer",
+    "phon": "[tʃɪr]",
+    "pos": "n.愉快,欢呼v.(使)快活,(对)欢呼",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "while",
+    "phon": "[waɪl]",
+    "pos": "n.一会儿,时间 conj.当...的时候,虽然vt.消磨 prep.古方直到",
+    "mean": ""
+   },
+   {
+    "w": "whirl",
+    "phon": "[wɜːrl]",
+    "pos": "v.(使)旋转,急动,急走n.旋转,—连串快速的活动",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "ensure",
+    "phon": "[ɪnˈʃʊr]",
+    "pos": "vt.",
+    "mean": "保证，确保；使安全"
+   },
+   {
+    "w": "insure",
+    "phon": "[ɪnˈʃʊr]",
+    "pos": "vt.",
+    "mean": "给……保险；北美确保，保证vi. 投保；北美确保"
+   },
+   {
+    "w": "assure",
+    "phon": "[əˈʃʊr]",
+    "pos": "vt.",
+    "mean": "保证；担保；使确信；弄清楚"
+   },
+   {
+    "w": "endure",
+    "phon": "[ɪnˈdʊr]",
+    "pos": "vt.",
+    "mean": "忍耐；容忍vi. 忍耐；持续"
+   }
+  ],
+  [
+   {
+    "w": "major",
+    "phon": "[ˈmeɪdʒər]",
+    "pos": "n.美[教]主修课,[律]成年人,[乐]大调adj.主修的,成年的,大调的vi.主修",
+    "mean": ""
+   },
+   {
+    "w": "mayor",
+    "phon": "[ˈmeɪər]",
+    "pos": "n. 市长n. (Mayor)人名；(英)梅厄；(法、西、俄)马约尔",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "sceptical",
+    "phon": "[ˈskeptɪkl]",
+    "pos": "adj. 怀疑的；怀疑论的；习惯怀疑的",
+    "mean": ""
+   },
+   {
+    "w": "skeptical",
+    "phon": "[ˈskeptɪkl]",
+    "pos": "adj. 怀疑的；（哲学）怀疑论的，不可知论的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "nation",
+    "phon": "[ˈneɪʃn]",
+    "pos": "n.",
+    "mean": "国家；民族；国民n. (Nation)人名；(英)内申"
+   },
+   {
+    "w": "notion",
+    "phon": "[ˈnoʊʃn]",
+    "pos": "n.",
+    "mean": "概念；见解；打算"
+   }
+  ],
+  [
+   {
+    "w": "imitation",
+    "phon": "[ˌɪmɪˈteɪʃn]",
+    "pos": "n.",
+    "mean": "模仿，仿造；仿制品adj. 人造的，仿制的"
+   },
+   {
+    "w": "limitation",
+    "phon": "[ˌlɪmɪˈteɪʃn]",
+    "pos": "n.",
+    "mean": "限制；限度；极限；追诉时效；有效期限；缺陷"
+   }
+  ],
+  [
+   {
+    "w": "matter",
+    "phon": "[ˈmætər]",
+    "pos": "n. 物质；事件vi. 有关系；要紧n. (Matter)人名；(英、法)马特；\n(西)马特尔",
+    "mean": "vi. 咕哝；喃喃自语vt. 咕哝；抱怨地说；低声含糊地说n. 咕哝；喃"
+   },
+   {
+    "w": "mutter",
+    "phon": "[ˈmʌtər]",
+    "pos": "",
+    "mean": "喃低语n. （Mutter）（法）米泰；（德、匈、西）穆特；（英）马特\n（人名）"
+   }
+  ],
+  [
+   {
+    "w": "appeal",
+    "phon": "[əˈpiːl]",
+    "pos": "n.请求,呼吁,上诉,吸引力,要求;vi.求助,诉请,要求;vt.控诉",
+    "mean": ""
+   },
+   {
+    "w": "appear",
+    "phon": "[əˈpɪr]",
+    "pos": "v. 出现；显得；似乎vi. 出庭；登场",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "blade",
+    "phon": "[bleɪd]",
+    "pos": "n. 叶片；刀片，刀锋；剑",
+    "mean": ""
+   },
+   {
+    "w": "blame",
+    "phon": "[bleɪm]",
+    "pos": "vt. 责备；归咎于n. 责备；责任；过失",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "infect",
+    "phon": "[ɪnˈfekt]",
+    "pos": "vt.",
+    "mean": "感染，传染"
+   },
+   {
+    "w": "inject",
+    "phon": "[ɪnˈdʒekt]",
+    "pos": "vt.",
+    "mean": "注入；注射"
+   },
+   {
+    "w": "insect",
+    "phon": "[ˈɪnsekt]",
+    "pos": "n. 昆虫；卑鄙的人",
+    "mean": "n. 昆虫；卑鄙的人"
+   },
+   {
+    "w": "inspect",
+    "phon": "[ɪnˈspekt]",
+    "pos": "vt. 检查；视察；检阅vi. 进行检查；进行视察",
+    "mean": "vt. 检查；视察；检阅vi. 进行检查；进行视察"
+   }
+  ],
+  [
+   {
+    "w": "stable",
+    "phon": "[ˈsteɪbl]\tadj.稳定的",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "stake",
+    "phon": "[steɪk]\tn. 桩，棍子；赌注；火刑；奖金vt. 资助，支持；系…于桩上；把…押下打赌vi. 打赌n. (Stake)人名；(瑞典)斯塔克",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "stale",
+    "phon": "[steɪl]\tadj. 陈腐的；不新鲜的vi. 变陈旧；撒尿；变得不新鲜vt. 使变旧；变得不新鲜n. 尿n. (Stale)人名；(塞)斯塔莱",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "stall",
+    "phon": "[stɔːl]\tn.货摊,畜栏,厩,出售摊v.(使)停转,(使)停止,迟延",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "metal",
+    "phon": "[ˈmetl]",
+    "pos": "n. 金属；合金vt. 以金属覆盖adj. 金属制的n. （Metal）（捷、瑞典）梅塔尔（人名）",
+    "mean": ""
+   },
+   {
+    "w": "mental",
+    "phon": "[ˈmentl]",
+    "pos": "adj. 精神的；脑力的；疯的n. 精神病患者",
+    "mean": "n. 模型；典型；模范；模特儿；样式vt. 模拟；塑造；模仿vi. 做模"
+   },
+   {
+    "w": "model",
+    "phon": "[ˈmɑːdl]",
+    "pos": "",
+    "mean": "型；做模特儿adj. 模范的；作模型用的n. (Model)人名；(德、俄、英)莫德尔"
+   }
+  ],
+  [
+   {
+    "w": "conquest",
+    "phon": "[ˈkɑːŋkwest]",
+    "pos": "n. 征服，战胜；战利品n. (Conquest)人名；(英)康奎斯特",
+    "mean": ""
+   },
+   {
+    "w": "contest",
+    "phon": "[ˈkɑːntest]",
+    "pos": "n.论争,竞v.,争论,争辩,竞,争夺",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "radio",
+    "phon": "[ˈreɪdioʊ]",
+    "pos": "n.\nn.",
+    "mean": "收音机；无线电广播设备vi. 用无线电进行通信vt. 用无线电发送\n(Radio)人名；(西)拉迪奥"
+   },
+   {
+    "w": "ratio",
+    "phon": "[ˈreɪʃioʊ]",
+    "pos": "n.",
+    "mean": "比率，比例"
+   }
+  ],
+  [
+   {
+    "w": "booth",
+    "phon": "[buːθ]",
+    "pos": "n. 货摊；公用电话亭n. (Booth)人名；(英)布思；(德、瑞典)博特",
+    "mean": ""
+   },
+   {
+    "w": "tooth",
+    "phon": "[tuːθ]",
+    "pos": "n. 牙齿vt. 给……装齿vi. 啮合n. (Tooth)人名；(英)图思",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "ecology",
+    "phon": "[iˈkɑːlədʒi]",
+    "pos": "n. 生态学；社会生态学",
+    "mean": ""
+   },
+   {
+    "w": "geology",
+    "phon": "[dʒiˈɑːlədʒi]",
+    "pos": "n. 地质学；地质情况",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "chess",
+    "phon": "[tʃes]",
+    "pos": "n.",
+    "mean": "国际象棋，西洋棋n. (Chess)人名；(英)切斯"
+   },
+   {
+    "w": "chest",
+    "phon": "[tʃest]",
+    "pos": "n.",
+    "mean": "胸，胸部；衣柜；箱子；金库"
+   }
+  ],
+  [
+   {
+    "w": "loyalty",
+    "phon": "[ˈlɔɪəlti]",
+    "pos": "n.",
+    "mean": "忠诚；忠心；忠实；忠于…感情"
+   },
+   {
+    "w": "royalty",
+    "phon": "[ˈrɔɪəlti]",
+    "pos": "n.",
+    "mean": "皇室；版税；王权；专利税"
+   }
+  ],
+  [
+   {
+    "w": "fiction",
+    "phon": "[ˈfɪkʃn]",
+    "pos": "n.",
+    "mean": "小说；虚构，编造；谎言"
+   },
+   {
+    "w": "fraction",
+    "phon": "[ˈfrækʃn]",
+    "pos": "n.",
+    "mean": "分数；部分；小部分；稍微"
+   },
+   {
+    "w": "friction",
+    "phon": "[ˈfrɪkʃn]",
+    "pos": "n.",
+    "mean": "摩擦，[力] 摩擦力"
+   },
+   {
+    "w": "function",
+    "phon": "[ˈfʌŋkʃn]",
+    "pos": "n.",
+    "mean": "功能；[数] 函数；职责；盛大的集会vi. 运行；活动；行使职责"
+   }
+  ],
+  [
+   {
+    "w": "approach",
+    "phon": "[əˈproʊtʃ]",
+    "pos": "n.接近,逼近,走进,方法,步骤,途径,通路vt.接近,动手处理vi.靠近",
+    "mean": ""
+   },
+   {
+    "w": "reproach",
+    "phon": "[rɪˈproʊtʃ]",
+    "pos": "n. 责备；耻辱vt. 责备；申斥",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "ambiguous",
+    "phon": "[æmˈbɪɡjuəs]",
+    "pos": "adj. 模糊不清的，模棱两可的；不明确的，不明朗的；引起歧义的",
+    "mean": ""
+   },
+   {
+    "w": "ambitious",
+    "phon": "[æmˈbɪʃəs]",
+    "pos": "adj. 野心勃勃的；有雄心的；热望的；炫耀的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "expensive",
+    "phon": "[ɪkˈspensɪv]",
+    "pos": "adj.",
+    "mean": "昂贵的；花钱的"
+   },
+   {
+    "w": "extensive",
+    "phon": "[ɪkˈstensɪv]",
+    "pos": "adj.",
+    "mean": "广泛的；大量的；广阔的"
+   },
+   {
+    "w": "intensive",
+    "phon": "[ɪnˈtensɪv]",
+    "pos": "adj.",
+    "mean": "加强的；集中的；透彻的；加强语气的n. 加强器"
+   }
+  ],
+  [
+   {
+    "w": "distract",
+    "phon": "[dɪˈstrækt]",
+    "pos": "vt. 转移；分心",
+    "mean": ""
+   },
+   {
+    "w": "district",
+    "phon": "[ˈdɪstrɪkt]",
+    "pos": "n. 区域；地方；行政区",
+    "mean": ""
+   },
+   {
+    "w": "restrict",
+    "phon": "[rɪˈstrɪkt]",
+    "pos": "vt. 限制；约束；限定",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "remain",
+    "phon": "[rɪˈmeɪn]",
+    "pos": "vi.",
+    "mean": "保持；依然；留下；剩余；逗留；残存n. 废语留待；余留"
+   },
+   {
+    "w": "retain",
+    "phon": "[rɪˈteɪn]",
+    "pos": "vt.",
+    "mean": "保持；雇；记住"
+   }
+  ],
+  [
+   {
+    "w": "easter",
+    "phon": "[ˈiːstər]",
+    "pos": "n. 复活节",
+    "mean": ""
+   },
+   {
+    "w": "eastern",
+    "phon": "[ˈiːstərn]",
+    "pos": "adj. 东方的；朝东的；东洋的n. 东方人；（美国）东部地区的人",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "afflict",
+    "phon": "[əˈflɪkt]",
+    "pos": "vt. 折磨；使痛苦；使苦恼",
+    "mean": ""
+   },
+   {
+    "w": "inflict",
+    "phon": "[ɪnˈflɪkt]",
+    "pos": "vt. 造成；使遭受（损伤、痛苦等）；给予（打击等）",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "assist",
+    "phon": "[əˈsɪst]",
+    "pos": "v.援助,帮助",
+    "mean": ""
+   },
+   {
+    "w": "insist",
+    "phon": "[ɪnˈsɪst]",
+    "pos": "vt. 坚持，强调vi. 坚持，强调",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "bruise",
+    "phon": "[bruːz]",
+    "pos": "n. 擦伤；挫伤；青肿vt. 使受瘀伤；使受挫伤vi. 擦伤；受伤",
+    "mean": ""
+   },
+   {
+    "w": "cruise",
+    "phon": "[kruːz]",
+    "pos": "vi.巡游,巡航n.巡游,巡航",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "faculty",
+    "phon": "[ˈfæklti]",
+    "pos": "n. 科，系；能力，官能；全体教员",
+    "mean": ""
+   },
+   {
+    "w": "faulty",
+    "phon": "[ˈfɔːlti]",
+    "pos": "adj. 有错误的；有缺点的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "grand",
+    "phon": "[ɡrænd]\tadj. 宏伟的；豪华的；极重要的n. 大钢琴；一千美元n. (Grand)人名；(法)格朗；(英、瑞典)格兰德",
+    "pos": "",
+    "mean": "[ɡrænd]\tadj. 宏伟的；豪华的；极重要的n. 大钢琴；一千美元n. (Grand)人名；(法)格朗；(英、瑞典)格兰德"
+   },
+   {
+    "w": "grant",
+    "phon": "",
+    "pos": "v. （合法地）授予，允许；（勉强）承认，同意n. （政府）拨款， [ɡrænt]\t补助金；授予，给予；合法转让，正式授予n. （Grant）（美）格朗\n（人名）",
+    "mean": "v. （合法地）授予，允许；（勉强）承认，同意n. （政府）拨款， [ɡrænt]\t补助金；授予，给予；合法转让，正式授予n. （Grant）（美）格朗\n（人名）"
+   },
+   {
+    "w": "grind",
+    "phon": "[ɡraɪnd]\tvt. 磨碎；磨快vi. 磨碎；折磨n. 磨；苦工作n. (Grind)人名；(法\n、德)格林德",
+    "pos": "",
+    "mean": "[ɡraɪnd]\tvt. 磨碎；磨快vi. 磨碎；折磨n. 磨；苦工作n. (Grind)人名；(法\n、德)格林德"
+   },
+   {
+    "w": "grain",
+    "phon": "[ɡreɪn]\tn. 粮食；颗粒；谷物；纹理；晶粒；旧格令（质量单位，等于0.0648克）vi. 成谷粒vt. 使成谷粒n. （Grain）（法）格兰（人名）",
+    "pos": "",
+    "mean": "[ɡreɪn]\tn. 粮食；颗粒；谷物；纹理；晶粒；旧格令（质量单位，等于0.0648克）vi. 成谷粒vt. 使成谷粒n. （Grain）（法）格兰（人名） 99. conversion/convention 99. conversion/convention 99. conversion/convention 99. conversion/convention"
+   },
+   {
+    "w": "conversion",
+    "phon": "",
+    "pos": "",
+    "mean": "※ conversion [kənˈvɜːrʒn] n. 转换；变换；[金融] 兑换；改变信仰"
+   },
+   {
+    "w": "convention",
+    "phon": "",
+    "pos": "",
+    "mean": "※ convention [kənˈvenʃn] n. 大会；[法] 惯例；[计] 约定；[法] 协定；习俗"
+   }
+  ],
+  [
+   {
+    "w": "curse",
+    "phon": "[kɜːrs]",
+    "pos": "n. 诅咒；咒骂vt. 诅咒；咒骂vi. 诅咒；咒骂",
+    "mean": ""
+   },
+   {
+    "w": "nurse",
+    "phon": "[nɜːrs]",
+    "pos": "n.护士,保姆vt.护理,看护v.照料",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "altitude",
+    "phon": "[ˈæltɪtuːd]",
+    "pos": "n.",
+    "mean": "高地；高度；[数] 顶垂线；（等级和地位等的）高级；海拔"
+   },
+   {
+    "w": "attitude",
+    "phon": "[ˈætɪtuːd]",
+    "pos": "n.",
+    "mean": "态度；看法；意见；姿势"
+   },
+   {
+    "w": "latitude",
+    "phon": "[ˈlætɪtuːd]",
+    "pos": "n.",
+    "mean": "纬度；界限；活动范围"
+   }
+  ],
+  [
+   {
+    "w": "nerve",
+    "phon": "[nɜːrv]",
+    "pos": "n. 神经；勇气；[植] 叶脉vt. 鼓起勇气",
+    "mean": "vt. 招待，供应；为…服务；对…有用；可作…用vi. 服役，服务；"
+   },
+   {
+    "w": "serve",
+    "phon": "[sɜːrv]",
+    "pos": "",
+    "mean": "适合，足够；发球；招待，侍候n. 发球，轮到发球n. (Serve)人名； (法)塞尔夫"
+   },
+   {
+    "w": "never",
+    "phon": "[ˈnevər]",
+    "pos": "adv. 从未；决不",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "hostage",
+    "phon": "[ˈhɑːstɪdʒ]",
+    "pos": "n.",
+    "mean": "人质；抵押品"
+   },
+   {
+    "w": "postage",
+    "phon": "[ˈpoʊstɪdʒ]",
+    "pos": "n.",
+    "mean": "邮资，邮费"
+   }
+  ],
+  [
+   {
+    "w": "commence",
+    "phon": "[kəˈmens]",
+    "pos": "v.",
+    "mean": "开始；着手；英获得学位"
+   },
+   {
+    "w": "commerce",
+    "phon": "[ˈkɑːmɜːrs]",
+    "pos": "n.",
+    "mean": "贸易；商业；商务"
+   }
+  ],
+  [
+   {
+    "w": "announce",
+    "phon": "[əˈnaʊns]",
+    "pos": "vt. 宣布；述说；预示；播报vi. 宣布参加竞选；当播音员",
+    "mean": ""
+   },
+   {
+    "w": "denounce",
+    "phon": "[dɪˈnaʊns]",
+    "pos": "vt. 谴责；告发；公然抨击；通告废除",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "chief",
+    "phon": "[tʃiːf]",
+    "pos": "n. 首领；酋长；主要部分adj. 首席的；主要的；主任的adv. 主要\n地；首要地",
+    "mean": ""
+   },
+   {
+    "w": "thief",
+    "phon": "[θiːf]",
+    "pos": "n. 小偷，贼",
+    "mean": "115. crime/prime"
+   },
+   {
+    "w": "crime",
+    "phon": "[kraɪm]",
+    "pos": "n. 罪行，犯罪；罪恶；犯罪活动vt. 控告……违反纪律",
+    "mean": "adj. 主要的；最好的；基本的adv. 极好地n. 初期；青年；精华；全"
+   },
+   {
+    "w": "prime",
+    "phon": "[praɪm]",
+    "pos": "",
+    "mean": "盛时期vt. 使准备好；填装vi. 作准备n. (Prime)人名；(英)普赖姆；(德)普里梅"
+   }
+  ],
+  [
+   {
+    "w": "believe",
+    "phon": "[bɪˈliːv]",
+    "pos": "vi. 信任；料想；笃信宗教vt. 相信；认为；信任",
+    "mean": ""
+   },
+   {
+    "w": "relieve",
+    "phon": "[rɪˈliːv]",
+    "pos": "vt. 解除，减轻；使不单调乏味；换……的班；解围；使放心",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "analogy",
+    "phon": "[əˈnælədʒi]",
+    "pos": "n. 类比；类推；类似",
+    "mean": ""
+   },
+   {
+    "w": "apology",
+    "phon": "[əˈpɑːlədʒi]",
+    "pos": "n. 道歉；谢罪；辩护；勉强的替代物",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "estimate",
+    "phon": "[ˈestɪmeɪt]",
+    "pos": "n. 估计，估价；判断，看法v. 估计，估量；判断，评价",
+    "mean": ""
+   },
+   {
+    "w": "estate",
+    "phon": "[ɪˈsteɪt]",
+    "pos": "n. 房地产；财产；身份",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "cease",
+    "phon": "[siːs]",
+    "pos": "vi. 停止；终了vt. 停止；结束n. 停止",
+    "mean": ""
+   },
+   {
+    "w": "lease",
+    "phon": "[liːs]",
+    "pos": "n. 租约；租期；租赁物；租赁权vt. 出租；租得vi. 出租",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "refuge",
+    "phon": "[ˈrefjuːdʒ]",
+    "pos": "n. 避难；避难所；庇护vt. 给予…庇护；接纳…避难vi. 避难；逃避",
+    "mean": ""
+   },
+   {
+    "w": "refugee",
+    "phon": "[ˌrefjuˈdʒiː]",
+    "pos": "n. 难民，避难者；流亡者，逃亡者",
+    "mean": ""
+   },
+   {
+    "w": "refute",
+    "phon": "[rɪˈfjuːt]",
+    "pos": "vt. 反驳，驳斥；驳倒",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "spare",
+    "phon": "[sper]\tadj.多余的,剩下的,高而瘦的人的,少量的,贫乏的,备用的v.节约,节省,不伤害,宽恕,分让,提供给某人",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "spear",
+    "phon": "[spɪr]\tn. 矛，枪vt. 用矛刺n. (Spear)人名；(英)斯皮尔",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "stare",
+    "phon": "[ster]\tvi. 凝视，盯着看；显眼vt. 凝视，盯着看n. 凝视；注视n. (Stare)人名；(瑞典)斯塔勒",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "swear",
+    "phon": "[swer]\tvt. 发誓；咒骂vi. 发誓，宣誓；诅咒n. 宣誓；诅咒",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "charity",
+    "phon": "[ˈtʃærəti]",
+    "pos": "n. 慈善；施舍；慈善团体；宽容；施舍物",
+    "mean": ""
+   },
+   {
+    "w": "clarity",
+    "phon": "[ˈklærəti]",
+    "pos": "n. 清楚，明晰；透明n. (Clarity)人名；(英)克拉里蒂",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "intend",
+    "phon": "[ɪnˈtend]",
+    "pos": "vt. 打算；想要；意指vi. 有打算",
+    "mean": ""
+   },
+   {
+    "w": "intent",
+    "phon": "[ɪnˈtent]",
+    "pos": "n. 意图；目的；含义adj. 专心的；急切的；坚决的",
+    "mean": ""
+   },
+   {
+    "w": "invent",
+    "phon": "[ɪnˈvent]",
+    "pos": "vt. 发明；创造；虚构",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "distance",
+    "phon": "[ˈdɪstəns]",
+    "pos": "n.",
+    "mean": "距离；远方；疏远；间隔vt. 疏远；把…远远甩在后面"
+   },
+   {
+    "w": "instance",
+    "phon": "[ˈɪnstəns]",
+    "pos": "n.",
+    "mean": "实例；情况；建议vt. 举...为例"
+   }
+  ],
+  [
+   {
+    "w": "quiet",
+    "phon": "[ˈkwaɪət]",
+    "pos": "adj. 安静的；安定的；不动的；温顺的n. 安静；和平vt. 使平息；\n安慰vi. 平静下来",
+    "mean": ""
+   },
+   {
+    "w": "quite",
+    "phon": "[kwaɪt]",
+    "pos": "adv. 很；相当；完全",
+    "mean": ""
+   },
+   {
+    "w": "quote",
+    "phon": "[kwoʊt]",
+    "pos": "vt.引用,引证,提供,提出,报(价)",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "mission",
+    "phon": "[ˈmɪʃn]",
+    "pos": "n. 使命，任务；代表团；布道vt. 派遣；向……传教",
+    "mean": ""
+   },
+   {
+    "w": "session",
+    "phon": "[ˈseʃn]",
+    "pos": "n. 会议；（法庭的）开庭；（议会等的）开会；学期；讲习会",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "grace",
+    "phon": "[ɡreɪs]\tn. 优雅；恩惠；魅力；慈悲vt. 使优美n. (Grace)人名；(英)格雷斯，格雷丝 (女名)；(法)格拉斯",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "grade",
+    "phon": "",
+    "pos": "n. 年级；等级；成绩；级别；阶段vt. 评分；把…分等级vi. 分等 [ɡreɪd]\t级；逐渐变化n. (Grade)人名；(英)格雷德；(法、德、西、葡、塞、\n瑞典)格拉德",
+    "mean": ""
+   },
+   {
+    "w": "grape",
+    "phon": "[ɡreɪp]\tn. 葡萄；葡萄酒；葡萄树；葡萄色n. (Grape)人名；(法)格拉普； (德、瑞典)格拉佩",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "grave",
+    "phon": "[ɡreɪv;ɡrɑːv]\tn.墓穴,坟墓adj.严重的,(颜色)黯淡的,(声音)低沉的v.雕刻,铭记",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "graze",
+    "phon": "[ɡreɪz]\tvt. 放牧；擦伤vi. 吃草；擦伤n. 放牧；轻擦",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "phase",
+    "phon": "[feɪz]",
+    "pos": "n. 月相；时期，阶段vt. 分阶段进行；使定相",
+    "mean": ""
+   },
+   {
+    "w": "phrase",
+    "phon": "[freɪz]",
+    "pos": "n. 短语，习语，措辞，乐句v. 措词，将（乐曲）分成乐句",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "intention",
+    "phon": "[ɪnˈtenʃn]",
+    "pos": "n.",
+    "mean": "意图；目的；意向；愈合"
+   },
+   {
+    "w": "intuition",
+    "phon": "[ˌɪntuˈɪʃn]",
+    "pos": "n.",
+    "mean": "直觉；直觉力；直觉的知识"
+   },
+   {
+    "w": "invention",
+    "phon": "[ɪnˈvenʃn]",
+    "pos": "n.",
+    "mean": "发明；发明物；虚构；发明才能"
+   }
+  ],
+  [
+   {
+    "w": "national",
+    "phon": "[ˈnæʃnəl]",
+    "pos": "adj. 国家的；国民的；民族的；国立的n. 国民",
+    "mean": ""
+   },
+   {
+    "w": "rational",
+    "phon": "[ˈræʃnəl]",
+    "pos": "adj. 合理的；理性的n. 有理数",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "evolution",
+    "phon": "[ˌevəˈluːʃn]",
+    "pos": "n.",
+    "mean": "演变；进化论；进展"
+   },
+   {
+    "w": "revolution",
+    "phon": "[ˌrevəˈluːʃn]",
+    "pos": "n.",
+    "mean": "革命；旋转；运行；循环"
+   }
+  ],
+  [
+   {
+    "w": "content",
+    "phon": "[kɑntent]",
+    "pos": "n. 内容，目录；满足；容量adj. 满意的vt. 使满意n. （Content）\n（法）孔唐（人名）",
+    "mean": ""
+   },
+   {
+    "w": "contest",
+    "phon": "[ˈkɑːntest]",
+    "pos": "n.论争,竞v.,争论,争辩,竞,争夺",
+    "mean": ""
+   },
+   {
+    "w": "context",
+    "phon": "[ˈkɑːntekst]",
+    "pos": "n. 环境；上下文；来龙去脉",
+    "mean": ""
+   },
+   {
+    "w": "continent",
+    "phon": "[ˈkɑːntɪnənt]",
+    "pos": "n. 大陆，洲，陆地adj. 自制的，克制的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "alliance",
+    "phon": "[əˈlaɪəns]",
+    "pos": "n. 联盟，联合；联姻",
+    "mean": ""
+   },
+   {
+    "w": "reliance",
+    "phon": "[rɪˈlaɪəns]",
+    "pos": "n. 信赖；信心；受信赖的人或物",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "endure",
+    "phon": "[ɪnˈdʊr]",
+    "pos": "vt. 忍耐；容忍vi. 忍耐；持续",
+    "mean": ""
+   },
+   {
+    "w": "ensue",
+    "phon": "[ɪnˈsuː]",
+    "pos": "v. 接着发生，因而发生；追求",
+    "mean": ""
+   },
+   {
+    "w": "ensure",
+    "phon": "[ɪnˈʃʊr]",
+    "pos": "vt. 保证，确保；使安全",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "diversion",
+    "phon": "[daɪˈvɜːrʒn]",
+    "pos": "n.",
+    "mean": "转移；消遣；分散注意力"
+   },
+   {
+    "w": "division",
+    "phon": "[dɪˈvɪʒn]",
+    "pos": "n.",
+    "mean": "[数] 除法；部门；分配；分割；师（军队）；区"
+   }
+  ],
+  [
+   {
+    "w": "wealth",
+    "phon": "[welθ]",
+    "pos": "n.",
+    "mean": "财富；大量；富有"
+   },
+   {
+    "w": "health",
+    "phon": "[helθ]",
+    "pos": "n.",
+    "mean": "健康；卫生；保健；兴旺"
+   },
+   {
+    "w": "wreath",
+    "phon": "[riːθ]",
+    "pos": "n.",
+    "mean": "花冠；圈状物vt. 环绕（等于wreathe）vi. 盘旋（等于wreathe）"
+   }
+  ],
+  [
+   {
+    "w": "clarify",
+    "phon": "[ˈklærəfaɪ]",
+    "pos": "vt. 澄清；阐明vi. 得到澄清；变得明晰；得到净化",
+    "mean": ""
+   },
+   {
+    "w": "classify",
+    "phon": "[ˈklæsɪfaɪ]",
+    "pos": "vt. 分类；分等",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "aural",
+    "phon": "[ˈɔːrəl]",
+    "pos": "adj.",
+    "mean": "听觉的；耳的；气味的；先兆的n. (Aural)人名；(西)奥拉尔"
+   },
+   {
+    "w": "rural",
+    "phon": "[ˈrʊrəl]",
+    "pos": "adj.",
+    "mean": "农村的，乡下的；田园的，有乡村风味的"
+   },
+   {
+    "w": "oral",
+    "phon": "[ˈɔːrəl]",
+    "pos": "adj.",
+    "mean": "口头的，口述的n. 口试n. (Oral)人名；(土)奥拉尔"
+   }
+  ],
+  [
+   {
+    "w": "accord",
+    "phon": "[əˈkɔːrd]",
+    "pos": "n. 符合；一致；协议；自愿vt. 使一致；给予vi. 符合；一致",
+    "mean": ""
+   },
+   {
+    "w": "afford",
+    "phon": "[əˈfɔːrd]",
+    "pos": "vt. 买得起；给予，提供n. (Afford) （英、美）阿福德（人名）",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "dramatic",
+    "phon": "[drəˈmætɪk]",
+    "pos": "adj. 巨大的；急剧的；引人注目的；令人激动的；戏剧的",
+    "mean": ""
+   },
+   {
+    "w": "drastic",
+    "phon": "[ˈdræstɪk]",
+    "pos": "adj. 激烈的；猛烈的n. 烈性泻药",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "surpass",
+    "phon": "[sərˈpæs]",
+    "pos": "vt. 超越；胜过，优于；非…所能办到或理解",
+    "mean": ""
+   },
+   {
+    "w": "surplus",
+    "phon": "[ˈsɜːrplʌs]",
+    "pos": "n. 剩余；[贸易] 顺差；盈余；过剩adj. 剩余的；过剩的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "expose",
+    "phon": "[ɪkˈspoʊz]",
+    "pos": "vt. 揭露，揭发；使曝光；显示",
+    "mean": ""
+   },
+   {
+    "w": "oppose",
+    "phon": "[əˈpoʊz]",
+    "pos": "vt. 反对；对抗，抗争vi. 反对",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "sacred",
+    "phon": "[ˈseɪkrɪd]",
+    "pos": "adj. 神的；神圣的；宗教的；庄严的",
+    "mean": ""
+   },
+   {
+    "w": "scared",
+    "phon": "[skerd]",
+    "pos": "adj. 害怕的v. 使害怕（scare的过去分词）",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "access",
+    "phon": "[ˈækses]",
+    "pos": "n.通路,访问,入门vt.存取,接近",
+    "mean": ""
+   },
+   {
+    "w": "assess",
+    "phon": "[əˈses]",
+    "pos": "vt. 评定；估价；对…征税",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "competition",
+    "phon": "[ˌkɑːmpəˈtɪʃn]",
+    "pos": "n. 竞争；比，竞",
+    "mean": ""
+   },
+   {
+    "w": "composition",
+    "phon": "[ˌkɑːmpəˈzɪʃn]",
+    "pos": "n. 作文，作曲，作品；[材] 构成；合成物；成分",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "elegant",
+    "phon": "[ˈelɪɡənt]",
+    "pos": "adj. 高雅的，优雅的；讲究的；简炼的；简洁的",
+    "mean": ""
+   },
+   {
+    "w": "elephant",
+    "phon": "[ˈelɪfənt]",
+    "pos": "n. 象；大号图画纸",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "simulate",
+    "phon": "[ˈsɪmjuleɪt]",
+    "pos": "vt.",
+    "mean": "模仿；假装；冒充adj. 模仿的；假装的"
+   },
+   {
+    "w": "stimulate",
+    "phon": "[ˈstɪmjuleɪt]",
+    "pos": "vt.",
+    "mean": "刺激；鼓舞，激励vi. 起刺激作用；起促进作用"
+   }
+  ],
+  [
+   {
+    "w": "plate",
+    "phon": "[pleɪt]",
+    "pos": "n. 碟；金属板；金属牌；感光底片vt. 电镀；给…装甲n. (Plate)人\n名；(英、德、俄、西、意、瑞典)普拉特",
+    "mean": ""
+   },
+   {
+    "w": "plant",
+    "phon": "[plænt]",
+    "pos": "n. 工厂，车间；植物；设备；庄稼vt. 种植；培养；栽培；安置vi.种植n. （Plant）（英、西、意）普兰特（人名）；（法）普朗（人",
+    "mean": "名）"
+   },
+   {
+    "w": "planet",
+    "phon": "[ˈplænɪt]",
+    "pos": "n. 行星n. (Planet)人名；(法)普拉内；(西、葡)普拉内特",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "preposition",
+    "phon": "[ˌprepəˈzɪʃn]",
+    "pos": "n.",
+    "mean": "介词；前置词"
+   },
+   {
+    "w": "proposition",
+    "phon": "[ˌprɑːpəˈzɪʃn]",
+    "pos": "n.",
+    "mean": "命题；提议；主题；议题vt. 向……提议；向……求欢"
+   },
+   {
+    "w": "proportion",
+    "phon": "[prəˈpɔːrʃn]",
+    "pos": "n.",
+    "mean": "比例，占比；部分；面积；均衡vt. 使成比例；使均衡；分摊"
+   }
+  ],
+  [
+   {
+    "w": "eject",
+    "phon": "[ɪˈdʒekt]",
+    "pos": "vt. 喷射；驱逐，逐出",
+    "mean": ""
+   },
+   {
+    "w": "elect",
+    "phon": "[ɪˈlekt]",
+    "pos": "vt.选举,推选v.选择,作出选择,选举,选举,选举",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "cheese",
+    "phon": "[tʃiːz]",
+    "pos": "n. [食品] 奶；干；要人vt. 停止adj. 叛变的；胆小的",
+    "mean": ""
+   },
+   {
+    "w": "choose",
+    "phon": "[tʃuːz]",
+    "pos": "vt. 选择，决定vi. 选择，挑选",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "literacy",
+    "phon": "[ˈlɪtərəsi]",
+    "pos": "n. 读写能力；精通文学",
+    "mean": ""
+   },
+   {
+    "w": "literary",
+    "phon": "[ˈlɪtəreri]",
+    "pos": "adj. 文学的；书面的；精通文学的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "command",
+    "phon": "[kəˈmænd]",
+    "pos": "n.命令,掌握,司令部v.命令,指挥,克制,支配,博得,俯临",
+    "mean": ""
+   },
+   {
+    "w": "commend",
+    "phon": "[kəˈmend]",
+    "pos": "vt. 推荐；称赞；把…委托vi. 称赞；表扬",
+    "mean": ""
+   },
+   {
+    "w": "comment",
+    "phon": "[ˈkɑːment]",
+    "pos": "n.注释,评论,意见vi.注释,评论",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "midst",
+    "phon": "[mɪdst]",
+    "pos": "n. 当中，中间prep. 在…中间（等于amidst）",
+    "mean": ""
+   },
+   {
+    "w": "moist",
+    "phon": "[mɔɪst]",
+    "pos": "adj. 潮湿的；湿润的；多雨的；含泪的n. 潮湿",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "consume",
+    "phon": "[kənˈsuːm]",
+    "pos": "vt. 消耗，消费；使…着迷；挥霍vi. 耗尽，毁灭；耗尽生命",
+    "mean": ""
+   },
+   {
+    "w": "costume",
+    "phon": "[ˈkɑːstuːm]",
+    "pos": "n. 服装，装束；戏装，剧装vt. 给…穿上服装",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "function",
+    "phon": "[ˈfʌŋkʃn]",
+    "pos": "n.",
+    "mean": "功能；[数] 函数；职责；盛大的集会vi. 运行；活动；行使职责"
+   },
+   {
+    "w": "junction",
+    "phon": "[ˈdʒʌŋkʃn]",
+    "pos": "n.",
+    "mean": "连接，接合；交叉点；接合点"
+   }
+  ],
+  [
+   {
+    "w": "lessen",
+    "phon": "[ˈlesn]",
+    "pos": "vt. 使…变小；使…减轻；使…变少vi. 减少；减轻；变小n.\n(Lessen)人名；(德、罗)莱森",
+    "mean": ""
+   },
+   {
+    "w": "lesson",
+    "phon": "[ˈlesn]",
+    "pos": "n. 教训；课vt. 教训；上课",
+    "mean": ""
+   },
+   {
+    "w": "loosen",
+    "phon": "[ˈluːsn]",
+    "pos": "vt. 放松；松开vi. 放松；松开n. (Loosen)人名；(德)洛森",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "relatively",
+    "phon": "[ˈrelətɪvli]",
+    "pos": "adv. 相当地；相对地，比较地",
+    "mean": ""
+   },
+   {
+    "w": "relativity",
+    "phon": "[ˌreləˈtɪvəti]",
+    "pos": "n. 相对论；相关性；相对性",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "president",
+    "phon": "[ˈprezɪdənt]",
+    "pos": "n. 总统；董事长；校长；主席；总裁",
+    "mean": ""
+   },
+   {
+    "w": "resident",
+    "phon": "[ˈrezɪdənt]",
+    "pos": "n.居民adj.居住的,常驻的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "attention",
+    "phon": "[əˈtenʃn]",
+    "pos": "n.",
+    "mean": "注意力；关心；立正！（口令）"
+   },
+   {
+    "w": "retention",
+    "phon": "[rɪˈtenʃn]",
+    "pos": "n.",
+    "mean": "保留；扣留，滞留；记忆力；闭尿"
+   },
+   {
+    "w": "intention",
+    "phon": "[ɪnˈtenʃn]",
+    "pos": "n.",
+    "mean": "意图；目的；意向；愈合"
+   }
+  ],
+  [
+   {
+    "w": "jealous",
+    "phon": "[ˈdʒeləs]",
+    "pos": "adj. 妒忌的；猜疑的；唯恐失去的；戒备的",
+    "mean": ""
+   },
+   {
+    "w": "zealous",
+    "phon": "[ˈzeləs]",
+    "pos": "adj. 热心的，热情的，积极的n. (Zealous)人名；(英)泽勒斯",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "waken",
+    "phon": "[ˈweɪkən]",
+    "pos": "vt.",
+    "mean": "唤醒；使觉醒vi. 醒来；觉醒"
+   },
+   {
+    "w": "weaken",
+    "phon": "[ˈwiːkən]",
+    "pos": "vt.",
+    "mean": "减少；使变弱；使变淡vi. 变弱；畏缩；变软弱"
+   }
+  ],
+  [
+   {
+    "w": "decisive",
+    "phon": "[dɪˈsaɪsɪv]",
+    "pos": "adj. 决定性的；果断的，坚定的",
+    "mean": ""
+   },
+   {
+    "w": "deceive",
+    "phon": "[dɪˈsiːv]",
+    "pos": "v. 欺骗；行骗",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "deduce",
+    "phon": "[dɪˈduːs]",
+    "pos": "vt. 推论，推断；演绎出",
+    "mean": ""
+   },
+   {
+    "w": "reduce",
+    "phon": "[rɪˈduːs]",
+    "pos": "vt. 减少；降低；使处于；把…分解vi. 减少；缩小；归纳为",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "assume",
+    "phon": "[əˈsuːm]",
+    "pos": "vi. 设想；承担；采取vt. 假定；僭取；篡夺；夺取；擅用；侵占",
+    "mean": ""
+   },
+   {
+    "w": "presume",
+    "phon": "[prɪˈzuːm]",
+    "pos": "vt. 假定；推测；擅自；意味着vi. 相信；擅自行为",
+    "mean": ""
+   },
+   {
+    "w": "resume",
+    "phon": "[rɪˈzuːm]",
+    "pos": "n.摘要,概略,美 履历vt.再继续,重新开始,重新占用,再用,恢复",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "cause",
+    "phon": "[kɔːz]",
+    "pos": "n.",
+    "mean": "原因；事业；目标vt. 引起；使遭受"
+   },
+   {
+    "w": "clause",
+    "phon": "[klɔːz]",
+    "pos": "n.",
+    "mean": "条款；[计] 子句n. (Clause)人名；(法)克洛斯"
+   }
+  ],
+  [
+   {
+    "w": "inquire",
+    "phon": "[ɪnˈkwaɪər]",
+    "pos": "vt.",
+    "mean": "询问；查究；问明vi. 询问；查究；询价"
+   },
+   {
+    "w": "require",
+    "phon": "[rɪˈkwaɪər]",
+    "pos": "vt.",
+    "mean": "需要；要求；命令"
+   },
+   {
+    "w": "acquire",
+    "phon": "[əˈkwaɪər]",
+    "pos": "vt.",
+    "mean": "获得；取得；学到；捕获"
+   }
+  ],
+  [
+   {
+    "w": "injure",
+    "phon": "[ˈɪndʒər]",
+    "pos": "vt. 伤害，损害",
+    "mean": ""
+   },
+   {
+    "w": "injury",
+    "phon": "[ˈɪndʒəri]",
+    "pos": "n. 伤害，损害；受伤处",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "ascertain",
+    "phon": "[ˌæsərˈteɪn]",
+    "pos": "vt. 确定；查明；探知",
+    "mean": ""
+   },
+   {
+    "w": "uncertain",
+    "phon": "[ʌnˈsɜːrtn]",
+    "pos": "adj. 无把握的；多变的；不确定的；信心不足的；靠不住的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "fountain",
+    "phon": "[ˈfaʊntn]",
+    "pos": "n. 喷泉，泉水；源泉n. (Fountain)人名；(英)方丹",
+    "mean": ""
+   },
+   {
+    "w": "mountain",
+    "phon": "[ˈmaʊntn]",
+    "pos": "n. 山；山脉n. (Mountain)人名；(英)芒廷",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "stitch",
+    "phon": "[stɪtʃ]",
+    "pos": "n. 针脚，线迹；一针vt. 缝，缝合vi. 缝，缝合",
+    "mean": ""
+   },
+   {
+    "w": "switch",
+    "phon": "[swɪtʃ]",
+    "pos": "n.开关,电闸,转换vt.转换,转变",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "middle",
+    "phon": "[ˈmɪdl]",
+    "pos": "adj. 中间的，中部的；中级的，中等的n. 中间，中央；腰部",
+    "mean": ""
+   },
+   {
+    "w": "riddle",
+    "phon": "[ˈrɪdl]",
+    "pos": "n.谜,谜语,神秘人物v.解谜,出谜,迷惑",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "denote",
+    "phon": "[dɪˈnoʊt]",
+    "pos": "vt. 表示，指示",
+    "mean": ""
+   },
+   {
+    "w": "devote",
+    "phon": "[dɪˈvoʊt]",
+    "pos": "v. 致力于，奉献于；把……用于，作……专用；降祸于，诅咒",
+    "mean": ""
+   },
+   {
+    "w": "donate",
+    "phon": "[ˈdoʊneɪt]",
+    "pos": "vt. 捐赠；捐献vi. 捐赠；捐献",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "widow",
+    "phon": "[ˈwɪdoʊ]",
+    "pos": "n.",
+    "mean": "寡妇；未排足的行；寡妇鸟v. 使丧偶"
+   },
+   {
+    "w": "window",
+    "phon": "[ˈwɪndoʊ]",
+    "pos": "n.",
+    "mean": "窗；窗口；窗户"
+   }
+  ],
+  [
+   {
+    "w": "warfare",
+    "phon": "[ˈwɔːrfer]",
+    "pos": "n.",
+    "mean": "战争；冲突"
+   },
+   {
+    "w": "welfare",
+    "phon": "[ˈwelfer]",
+    "pos": "n.",
+    "mean": "福利；幸福；福利事业；安宁adj. 福利的；接受社会救济的"
+   }
+  ],
+  [
+   {
+    "w": "thereby",
+    "phon": "[ˌðerˈbaɪ]",
+    "pos": "adv. 从而，因此；在那附近；在那方面",
+    "mean": ""
+   },
+   {
+    "w": "whereby",
+    "phon": "[werˈbaɪ]",
+    "pos": "conj. 凭借；通过…；借以；与…一致adv. 凭此；借以",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "preside",
+    "phon": "[prɪˈzaɪd]",
+    "pos": "vi. 主持，担任会议主席vt. 管理",
+    "mean": ""
+   },
+   {
+    "w": "precise",
+    "phon": "[prɪˈsaɪs]",
+    "pos": "adj. 精确的；明确的；严格的",
+    "mean": ""
+   },
+   {
+    "w": "reside",
+    "phon": "[rɪˈzaɪd]",
+    "pos": "vi. 住，居住；属于",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "intensify",
+    "phon": "[ɪnˈtensɪfaɪ]",
+    "pos": "vi. 增强，强化；变激烈vt. 使加强，使强化；使变激烈",
+    "mean": ""
+   },
+   {
+    "w": "intensity",
+    "phon": "[ɪnˈtensəti]",
+    "pos": "n. 强度；强烈；[电子] 亮度；紧张",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "comparable",
+    "phon": "[ˈkɑːmpərəbl]",
+    "pos": "adj.",
+    "mean": "类似的，可比较的；同等的，相当的"
+   },
+   {
+    "w": "compatible",
+    "phon": "[kəmˈpætəbl]",
+    "pos": "adj.",
+    "mean": "兼容的；能共处的；可并立的"
+   }
+  ],
+  [
+   {
+    "w": "strive",
+    "phon": "[straɪv]",
+    "pos": "vi.",
+    "mean": "努力；奋斗；抗争"
+   },
+   {
+    "w": "starve",
+    "phon": "[stɑːrv]",
+    "pos": "vi.",
+    "mean": "饿死；挨饿；渴望vt. 使饿死；使挨饿"
+   },
+   {
+    "w": "thrive",
+    "phon": "[θraɪv]",
+    "pos": "vi.",
+    "mean": "繁荣，兴旺；茁壮成长"
+   }
+  ],
+  [
+   {
+    "w": "compress",
+    "phon": "[kəmˈpres]",
+    "pos": "vi. 受压缩小vt. 压缩，压紧；精简",
+    "mean": ""
+   },
+   {
+    "w": "comprise",
+    "phon": "[kəmˈpraɪz]",
+    "pos": "vt. 包含；由…组成",
+    "mean": "n. 妥协，和解；妥协（或折中）方案；达成妥协v. 妥协，折中；违"
+   }
+  ],
+  [
+   {
+    "w": "terrify",
+    "phon": "[ˈterɪfaɪ]",
+    "pos": "vt. 恐吓；使恐怖；使害怕",
+    "mean": ""
+   },
+   {
+    "w": "testify",
+    "phon": "[ˈtestɪfaɪ]",
+    "pos": "vt. 证明，证实；作证vi. 作证；证明",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "distant",
+    "phon": "[ˈdɪstənt]",
+    "pos": "adj. 遥远的；冷漠的；远隔的；不友好的，冷淡的",
+    "mean": ""
+   },
+   {
+    "w": "instant",
+    "phon": "[ˈɪnstənt]",
+    "pos": "adj. 立即的；紧急的；紧迫的n. 瞬间；立即；片刻",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "rigorous",
+    "phon": "[ˈrɪɡərəs]",
+    "pos": "adj. 严格的，严厉的；严密的；严酷的",
+    "mean": ""
+   },
+   {
+    "w": "vigorous",
+    "phon": "[ˈvɪɡərəs]",
+    "pos": "adj. 有力的；精力充沛的",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "exception",
+    "phon": "[ɪkˈsepʃn]",
+    "pos": "n.",
+    "mean": "例外；异议"
+   },
+   {
+    "w": "reception",
+    "phon": "[rɪˈsepʃn]",
+    "pos": "n.",
+    "mean": "接待；接收；招待会；感受；反应"
+   },
+   {
+    "w": "recession",
+    "phon": "[rɪˈseʃn]",
+    "pos": "n.",
+    "mean": "衰退；不景气；后退；凹处"
+   }
+  ],
+  [
+   {
+    "w": "healthy",
+    "phon": "[ˈhelθi]",
+    "pos": "adj. 健康的，健全的；有益于健康的",
+    "mean": ""
+   },
+   {
+    "w": "wealthy",
+    "phon": "[ˈwelθi]",
+    "pos": "adj. 富有的；充分的；丰裕的n. 富人",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "issue",
+    "phon": "[ˈɪʃuː]",
+    "pos": "n. 问题；流出；期号；发行物vt. 发行，发布；发给；放出，排出\nvi. 发行；流出；造成……结果；传下",
+    "mean": ""
+   },
+   {
+    "w": "tissue",
+    "phon": "[ˈtɪʃuː]",
+    "pos": "n. 组织；纸巾；薄纱；一套vt. 饰以薄纱；用化妆纸揩去",
+    "mean": ""
+   },
+   {
+    "w": "insure",
+    "phon": "[ɪnˈʃʊr]",
+    "pos": "vt. 给……保险；北美确保，保证vi. 投保；北美确保",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "dedicate",
+    "phon": "[ˈdedɪkeɪt]\tvt. 致力；献身；题献",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "delicate",
+    "phon": "[ˈdelɪkət]\tadj. 微妙的；精美的，雅致的；柔和的；易碎的；纤弱的；清淡可口的",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "delegate",
+    "phon": "[ˈdelɪɡət]\tn. 代表，会议代表；委员会成员v. 授（权），把……委托给他人；委派……为代表，任命",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "indicate",
+    "phon": "[ˈɪndɪkeɪt]\tvt. 表明；指出；预示；象征",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "graceful",
+    "phon": "[ˈɡreɪsfl]",
+    "pos": "adj.",
+    "mean": "优雅的；优美的"
+   },
+   {
+    "w": "grateful",
+    "phon": "[ˈɡreɪtfl]",
+    "pos": "adj.",
+    "mean": "感谢的；令人愉快的，宜人的"
+   }
+  ],
+  [
+   {
+    "w": "depend",
+    "phon": "[dɪˈpend]",
+    "pos": "vi.",
+    "mean": "依赖，依靠；取决于；相信，信赖"
+   },
+   {
+    "w": "defend",
+    "phon": "[dɪˈfend]",
+    "pos": "vt.",
+    "mean": "辩护；防护vi. 保卫；防守"
+   },
+   {
+    "w": "offend",
+    "phon": "[əˈfend]",
+    "pos": "vt.",
+    "mean": "冒犯；使…不愉快vi. 违反；进攻；引起不舒服"
+   }
+  ],
+  [
+   {
+    "w": "stride",
+    "phon": "[straɪd]\tn. 大步；步幅；进展vt. 跨过；大踏步走过；跨坐在…vi. 跨；跨过；大步行走",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "strike",
+    "phon": "[straɪk]\tn.罢工,打击,殴打vt.打,撞击,冲击,罢工,打动,划燃,到达,侵袭vi.打,打击,罢工,抓,敲,搏动,打动,穿透",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "strive",
+    "phon": "[straɪv]\tvi. 努力；奋斗；抗争",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "stripe",
+    "phon": "[straɪp]\tn. 条纹，斑纹；种类vt. 加条纹于…",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "distress",
+    "phon": "[dɪˈstres]",
+    "pos": "n.",
+    "mean": "危难，不幸；贫困；悲痛vt. 使悲痛；使贫困"
+   },
+   {
+    "w": "mistress",
+    "phon": "[ˈmɪstrəs]",
+    "pos": "n.",
+    "mean": "情妇；女主人；主妇；女教师；女能人"
+   }
+  ],
+  [
+   {
+    "w": "beast",
+    "phon": "[biːst]",
+    "pos": "n.",
+    "mean": "野兽；畜生，人面兽心的人"
+   },
+   {
+    "w": "breast",
+    "phon": "[brest]",
+    "pos": "n.",
+    "mean": "乳房，胸部；胸怀；心情vt. 以胸对着；与…搏斗"
+   }
+  ],
+  [
+   {
+    "w": "canal",
+    "phon": "[kəˈnæl]\tn. 运河；[地理] 水道；[建] 管道；灌溉水渠vt. 在…开凿运河n. (Canal)人名；(英、法、西、意、葡)卡纳尔；(土)贾纳尔",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "cannon",
+    "phon": "[ˈkænən]\tn. 大炮；加农炮；榴弹炮；机关炮vi. 炮轰；开炮vt. 炮轰n. (Cannon)人名；(英、葡)坎农",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "canoe",
+    "phon": "[kəˈnuː]\tn. 独木舟；轻舟vi. 乘独木舟vt. 用独木舟运",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "canon",
+    "phon": "[ˈkænən]\tn. 标准；教规；正典圣经；教士",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "favor",
+    "phon": "",
+    "pos": "",
+    "mean": ""
+   },
+   {
+    "w": "flavor",
+    "phon": "",
+    "pos": "",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "immense",
+    "phon": "[ɪˈmens]",
+    "pos": "adj. 巨大的，广大的；无边无际的；非常好的",
+    "mean": ""
+   },
+   {
+    "w": "immerse",
+    "phon": "[ɪˈmɜːrs]",
+    "pos": "vt. 沉浸；使陷入",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "sweat",
+    "phon": "[swet]",
+    "pos": "n.汗v.(使)出汗",
+    "mean": ""
+   },
+   {
+    "w": "sweep",
+    "phon": "[swiːp]",
+    "pos": "v.扫,打扫,清扫,席卷,冲光,扫过,掠过",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "transaction",
+    "phon": "[trænˈzækʃn]",
+    "pos": "n.",
+    "mean": "交易；事务；办理；会报，学报"
+   },
+   {
+    "w": "transition",
+    "phon": "[trænˈsɪʃn]",
+    "pos": "n.",
+    "mean": "过渡；转变；[分子生物] 转换；变调"
+   }
+  ],
+  [
+   {
+    "w": "barely",
+    "phon": "[ˈberli]",
+    "pos": "adv.",
+    "mean": "仅仅，勉强；几乎不；公开地；贫乏地"
+   },
+   {
+    "w": "merely",
+    "phon": "[ˈmɪrli]",
+    "pos": "adv.",
+    "mean": "仅仅，只不过；只是"
+   },
+   {
+    "w": "rarely",
+    "phon": "[ˈrerli]",
+    "pos": "adv.",
+    "mean": "很少地；难得；罕有地"
+   }
+  ],
+  [
+   {
+    "w": "flatter",
+    "phon": "[ˈflætər]",
+    "pos": "vt. 奉承；谄媚；使高兴",
+    "mean": ""
+   },
+   {
+    "w": "flutter",
+    "phon": "[ˈflʌtər]",
+    "pos": "n.摆动,鼓翼,烦扰vi.鼓翼,飘动,悸动,乱跳,烦扰vt.拍(翅),使焦急",
+    "mean": ""
+   }
+  ],
+  [
+   {
+    "w": "curious",
+    "phon": "[ˈkjʊriəs]",
+    "pos": "adj.",
+    "mean": "好奇的，有求知欲的；古怪的；爱挑剔的"
+   },
+   {
+    "w": "furious",
+    "phon": "[ˈfjʊriəs]",
+    "pos": "adj.",
+    "mean": "激烈的；狂怒的；热烈兴奋的；喧闹的"
+   },
+   {
+    "w": "serious",
+    "phon": "[ˈsɪriəs]",
+    "pos": "adj.",
+    "mean": "严肃的，严重的；认真的；庄重的；危急的"
+   }
+  ]
+ ],
+ "extra": [
+  {
+   "w": "cheat",
+   "mean": "欺骗；骗取vi. 欺骗；作弊n. 欺骗，作弊；骗子"
+  },
+  {
+   "w": "principal",
+   "mean": "主要的；资本的n. 首长；校长；资本；当事人"
+  },
+  {
+   "w": "principle",
+   "mean": "原理，原则；主义，道义；本质，本义；根源，源泉"
+  },
+  {
+   "w": "latent",
+   "mean": "潜在的；潜伏的；隐藏的"
+  },
+  {
+   "w": "talent",
+   "mean": "才能；天才；天资"
+  },
+  {
+   "w": "patent",
+   "mean": "专利权；专利证；专利品adj. 专利的；特许生产或销售的；显著 的；公开的；（脉管等）开放的v. 取得……的专利权；授予专利"
+  },
+  {
+   "w": "confess",
+   "mean": "承认；坦白；忏悔；供认vi. 承认；坦白；忏悔；供认"
+  },
+  {
+   "w": "confuse",
+   "mean": "使混乱；使困惑"
+  },
+  {
+   "w": "advice",
+   "mean": "建议；忠告；劝告；通知"
+  },
+  {
+   "w": "advise",
+   "mean": "建议；劝告，忠告；通知；警告vi. 建议；与…商量"
+  },
+  {
+   "w": "descend",
+   "mean": "下降；下去；下来；遗传；屈尊vt. 下去；沿…向下"
+  },
+  {
+   "w": "descent",
+   "mean": "下降；血统；袭击vt. 除去…的气味；使…失去香味"
+  },
+  {
+   "w": "decent",
+   "mean": "正派的；得体的；相当好的"
+  },
+  {
+   "w": "trace",
+   "mean": "vi.上溯,沿路走"
+  },
+  {
+   "w": "track",
+   "mean": "轨道；足迹，踪迹；小道vt. 追踪；通过；循路而行；用纤拉vi. 追踪；走；留下足迹"
+  },
+  {
+   "w": "tract",
+   "mean": "束；大片土地，地带；小册子n. (Tract)人名；(英)特拉克特"
+  },
+  {
+   "w": "tractor",
+   "mean": "拖拉机；牵引机"
+  },
+  {
+   "w": "traitor",
+   "mean": "叛徒；卖国贼；背信弃义的人"
+  },
+  {
+   "w": "blood",
+   "mean": "血，血液；血统vt. 从…抽血；使先取得经验n. (Blood)人名； (英、西)布拉德"
+  },
+  {
+   "w": "flood",
+   "mean": "淹,溢出,涌进,喷出,涌出"
+  },
+  {
+   "w": "accuse",
+   "mean": "控告，指控；谴责；归咎于vi. 指责；控告"
+  },
+  {
+   "w": "excuse",
+   "mean": "借口；理由；拙劣样品；假条v. 原谅；为……申辩；准许……离 开；给……免去；作为借口；请求宽恕"
+  },
+  {
+   "w": "feather",
+   "mean": "羽毛vt. 用羽毛装饰vi. 长羽毛n. (Feather)人名；(英)费瑟"
+  },
+  {
+   "w": "leather",
+   "mean": "皮革；皮革制品vt. 用皮革包盖；抽打adj. 皮的；皮革制的n. (Leather)人名；(英)莱瑟"
+  },
+  {
+   "w": "arrow",
+   "mean": "箭，箭头；箭状物；箭头记号vt. 以箭头指示；箭一般地飞向n. (Arrow)人名；(英)阿罗"
+  },
+  {
+   "w": "narrow",
+   "mean": "狭窄的，有限的；勉强的；精密的；度量小的n. 海峡；狭窄部分，隘路vt. 使变狭窄vi. 变窄"
+  },
+  {
+   "w": "leave",
+   "mean": "离开；留下；遗忘；委托vi. 离开，出发；留下n. 许可，同意； 休假"
+  },
+  {
+   "w": "level",
+   "mean": "水平；标准；水平面adj. 水平的；平坦的；同高的vi. 瞄准；拉 平；变得平坦vt. 使同等；对准；弄平n. (Level)人名；(法)勒韦尔"
+  },
+  {
+   "w": "lever",
+   "mean": "杠杆；控制杆vt. 用杠杆撬动；把…作为杠杆vi. 用杠杆撬n. (Lever)人名；(法)勒韦；(英)利弗；(德)莱韦尔"
+  },
+  {
+   "w": "liver",
+   "mean": "肝脏；生活者，居民"
+  },
+  {
+   "w": "exceed",
+   "mean": "超过；胜过vi. 超过其他"
+  },
+  {
+   "w": "excess",
+   "mean": "超过，超额；过度，过量；无节制adj. 额外的，过量的；附加的"
+  },
+  {
+   "w": "internal",
+   "mean": "内部的；体内的；（机构）内部的；国内的；本身的；内心的； （大学生）本校生的n. 内脏；内部特征"
+  },
+  {
+   "w": "interval",
+   "mean": "间隔；间距；幕间休息"
+  },
+  {
+   "w": "integral",
+   "mean": "积分的；完整的，整体的；构成整体所必须的n. 积分；部分； 完整"
+  },
+  {
+   "w": "device",
+   "mean": "装置；策略；图案；设备；终端"
+  },
+  {
+   "w": "devise",
+   "mean": "设计；想出；发明；图谋；遗赠给n. 遗赠n. (Devise) （美、 法）德维兹（人名）"
+  },
+  {
+   "w": "craft",
+   "mean": "工艺；手艺；太空船vt. 精巧地制作n. (Craft)人名；(英、德、 罗)克拉夫特"
+  },
+  {
+   "w": "draft",
+   "mean": ""
+  },
+  {
+   "w": "drift",
+   "mean": "漂流，漂移；趋势；漂流物vi. 漂流，漂移；漂泊vt. 使…漂流； 使…受风吹积"
+  },
+  {
+   "w": "affect",
+   "mean": "影响；感染；感动；假装vi. 倾向；喜欢n. 情感；引起感情的因 素"
+  },
+  {
+   "w": "effect",
+   "mean": "影响；效果；作用vt. 产生；达到目的"
+  },
+  {
+   "w": "bridge",
+   "mean": "桥；桥牌；桥接器；船桥vt. 架桥；渡过n. (Bridge)人名；(英) 布里奇"
+  },
+  {
+   "w": "fridge",
+   "mean": "电冰箱n. (Fridge)人名；(英)弗里奇"
+  },
+  {
+   "w": "ridge",
+   "mean": "山脊；山脉；屋脊vt. 使成脊状；作垄vi. 成脊状n. (Ridge)人 名；(英)里奇"
+  },
+  {
+   "w": "excite",
+   "mean": "使兴奋；刺激，使紧张不安；激起，引发；激发，激励；激发（性 欲）；使……活动"
+  },
+  {
+   "w": "recite",
+   "mean": "背诵；叙述；列举vi. 背诵；叙述"
+  },
+  {
+   "w": "arouse",
+   "mean": "引起；唤醒；鼓励vi. 激发；醒来；发奋"
+  },
+  {
+   "w": "rouse",
+   "mean": "唤醒；激起，使振奋；惊起vi. 醒来；奋起n. 觉醒；奋起n. (Rouse)人名；(英)劳斯"
+  },
+  {
+   "w": "across",
+   "mean": "prep.越过,交叉,在...的那边,在...对面那 边"
+  },
+  {
+   "w": "cross",
+   "mean": "交叉，十字；十字架，十字形物vi. 交叉；杂交；横过vt. 杂交； 渡过；使相交adj. 交叉的，相反的；乖戾的；生气的"
+  },
+  {
+   "w": "blaze",
+   "mean": "布"
+  },
+  {
+   "w": "comfort",
+   "mean": "安慰；舒适；安慰者vt. 安慰；使（痛苦等）缓和"
+  },
+  {
+   "w": "conform",
+   "mean": "符合；遵照；适应环境vt. 使遵守；使一致；使顺从adj. 一致 的；顺从的"
+  },
+  {
+   "w": "confirm",
+   "mean": "确认；确定；证实；批准；使巩固"
+  },
+  {
+   "w": "interaction",
+   "mean": "相互作用，相互影响；交流；[数] 交互作用；互动"
+  },
+  {
+   "w": "berry",
+   "mean": "浆果（葡萄，番茄等）vi. 采集浆果n. (Berry)人名；(法、英、 德、意、葡)贝里；(匈)拜里"
+  },
+  {
+   "w": "ferry",
+   "mean": "渡船；摆渡；渡口vt. （乘渡船）渡过；用渡船运送；空运vi. 摆 渡；来往行驶n. (Ferry)人名；(法、德、英、印尼)费里"
+  },
+  {
+   "w": "merry",
+   "mean": "愉快的；微醉的；嬉戏作乐的n. 甜樱桃n. (Merry)人名；(英、 法、西)梅里"
+  },
+  {
+   "w": "shaft",
+   "mean": "竖井；通风井；（电梯的）升降机井；杆，柄vt. 欺骗；苛待"
+  },
+  {
+   "w": "shift",
+   "mean": ""
+  },
+  {
+   "w": "local",
+   "mean": "adj. 当地的，地方性的；局部的；局域的；本地通话的；（火车）慢车的n. 当地人；附近的小酒馆；慢车；当地的分支机构；炒股散户；本地新闻；局部"
+  },
+  {
+   "w": "vocal",
+   "mean": "歌唱的；声音的，有声的adj. 直言不讳的n. 声乐作品；元音n. Vocal)人名；(西)博卡尔"
+  },
+  {
+   "w": "linear",
+   "mean": "线的，线型的；直线的，线状的；长度的"
+  },
+  {
+   "w": "liner",
+   "mean": "班轮，班机；衬垫；画线者"
+  },
+  {
+   "w": "linen",
+   "mean": "亚麻布，亚麻线；亚麻制品adj. 亚麻的；亚麻布制的n. (Linen) 利嫩（人名）"
+  },
+  {
+   "w": "cripple",
+   "mean": "（使）跛；（使）残废；削弱；严重毁坏（机器）；给……造成严重问题n. 古，冒犯跛子，残废人"
+  },
+  {
+   "w": "ripple",
+   "mean": "波纹；涟漪；[物] 涟波vi. 起潺潺声vt. 在…上形成波痕n. (Ripple)人名；(英)里普尔"
+  },
+  {
+   "w": "shallow",
+   "mean": "浅的；肤浅的n. [地理] 浅滩vt. 使变浅vi. 变浅n. (Shallow) 人名；(英)沙洛"
+  },
+  {
+   "w": "swallow",
+   "mean": "忍受；吞没vi. 吞下；咽下n. 燕子；一次吞咽的量n. （Swallow）（英）斯沃洛（人名）"
+  },
+  {
+   "w": "recent",
+   "mean": "最近的；近代的"
+  },
+  {
+   "w": "resent",
+   "mean": "怨恨；愤恨；厌恶"
+  },
+  {
+   "w": "definite",
+   "mean": "一定的；确切的"
+  },
+  {
+   "w": "infinite",
+   "mean": "无限的，无穷的；无数的；极大的n. 无限；[数] 无穷大；无限 的东西（如空间，时间）"
+  },
+  {
+   "w": "pitch",
+   "mean": "向前倾跌,定位于,用沥青涂,扎营vi.搭帐篷,投掷,坠落,倾斜"
+  },
+  {
+   "w": "ditch",
+   "mean": ""
+  },
+  {
+   "w": "stack",
+   "mean": ""
+  },
+  {
+   "w": "stick",
+   "mean": "刺，戳；伸出；粘贴vi. 坚持；伸出；粘住n. 棍；手杖；呆头呆 脑的人n. （Stick）（芬）斯蒂克（人名）"
+  },
+  {
+   "w": "stock",
+   "mean": "备的,存货的,繁殖用的vt.装把手于,进货,备有,放牧vi.出新芽,采购"
+  },
+  {
+   "w": "excessive",
+   "mean": "过多的，极度的；过分的"
+  },
+  {
+   "w": "exclusive",
+   "mean": "独有的；排外的；专一的n. 独家新闻；独家经营的项目；排外 者"
+  },
+  {
+   "w": "inclusive",
+   "mean": "包含的，包括的；包含全部费用的；"
+  },
+  {
+   "w": "medal",
+   "mean": "勋章，奖章；纪念章n. (Medal)人名；(西、捷)梅达尔"
+  },
+  {
+   "w": "alert",
+   "mean": ""
+  },
+  {
+   "w": "alter",
+   "mean": "改变，更改vi. 改变；修改n. （Alter）（美、德）阿尔特（人 名）"
+  },
+  {
+   "w": "avert",
+   "mean": "避免，防止；转移"
+  },
+  {
+   "w": "ethics",
+   "mean": "伦理学；伦理观；道德标准"
+  },
+  {
+   "w": "ethnic",
+   "mean": "种族的；人种的"
+  },
+  {
+   "w": "marry",
+   "mean": "嫁；娶；与……结婚vi. 结婚n. (Marry)人名；(阿拉伯)马雷； (法)马里"
+  },
+  {
+   "w": "scope",
+   "mean": "范围；余地；视野；眼界；导弹射程vt. 审视"
+  },
+  {
+   "w": "slope",
+   "mean": "斜坡；倾斜；斜率；扛枪姿势vi. 倾斜；逃走vt. 倾斜；使倾斜； 扛"
+  },
+  {
+   "w": "beach",
+   "mean": "海滩；湖滨vt. 将…拖上岸vi. 搁浅；定居n. (Beach)人名；(英) 比奇"
+  },
+  {
+   "w": "bench",
+   "mean": "长凳；工作台；替补队员vt. 给…以席位；为…设置条凳n. (Bench)人名；(英)本奇；(德)本希；(丹)本克"
+  },
+  {
+   "w": "poison",
+   "mean": ""
+  },
+  {
+   "w": "prison",
+   "mean": "监狱；监禁；拘留所vt. 监禁，关押n. (Prison)人名；(德)普里 松"
+  },
+  {
+   "w": "value",
+   "mean": "值；价值；价格；重要性；确切涵义vt. 评价；重视；估价"
+  },
+  {
+   "w": "valve",
+   "mean": "阀；[解剖] 瓣膜；真空管；活门vt. 装阀于；以活门调节n. (Valve)人名；(俄、芬)瓦尔韦"
+  },
+  {
+   "w": "evolve",
+   "mean": "发展；进化；使逐步形成；推断出vi. 发展，进展；进化；逐步 形成"
+  },
+  {
+   "w": "resolve",
+   "mean": "决定；溶解；使……分解；决心要做……；[主化]解析vi. 解 决；决心；分解n. 坚决；决定要做的事"
+  },
+  {
+   "w": "revolve",
+   "mean": "旋转；循环出现；反复考虑vt. 使…旋转；使…循环；反复考虑 n. 旋转；循环；旋转舞台"
+  },
+  {
+   "w": "depression",
+   "mean": "沮丧；忧愁；抑郁症；洼地；不景气；低气压区"
+  },
+  {
+   "w": "expression",
+   "mean": "表现，表示，表达；表情，脸色，态度，腔调，声调；式，符号； 词句，语句，措辞，说法"
+  },
+  {
+   "w": "impression",
+   "mean": "n. 印象；效果，影响；压痕，印记；感想；曝光（衡量广告被显示的次数。打开一个带有该广告的网页，则该广告的impression 次数增加一次）"
+  },
+  {
+   "w": "chase",
+   "mean": "追逐；追捕；试图赢得；雕镂vi. 追逐；追赶；奔跑n. 追逐；追 赶；追击n. (Chase)人名；(英)蔡斯；(法)沙斯"
+  },
+  {
+   "w": "sauce",
+   "mean": "酱油；沙司；调味汁vt. 使增加趣味；给…调味n. （Sauce） （西）绍塞；（法）索斯（人名）"
+  },
+  {
+   "w": "source",
+   "mean": "来源；水源；原始资料n. (Source)人名；(法)苏尔斯"
+  },
+  {
+   "w": "waist",
+   "mean": "腰，腰部"
+  },
+  {
+   "w": "waste",
+   "mean": "浪费；废物；荒地；损耗；地面风化物vt. 浪费；消耗；使荒芜 vi. 浪费；变消瘦；挥霍钱财adj. 废弃的；多余的；荒芜的"
+  },
+  {
+   "w": "brown",
+   "mean": "adj. 棕色的，褐色的；太阳晒黑的vi. 变成褐色n. 褐色，棕色vt.使变成褐色n. (Brown)人名；(英、意、芬、捷、德、法、西、葡)布朗"
+  },
+  {
+   "w": "crown",
+   "mean": "王冠；花冠；王权；顶点vt. 加冕；居…之顶；表彰；使圆满完成 n. (Crown)人名；(英)克朗"
+  },
+  {
+   "w": "drown",
+   "mean": "淹没；把…淹死vi. 淹死；溺死n. (Drown)人名；(英)德朗"
+  },
+  {
+   "w": "frown",
+   "mean": "皱眉；不同意vt. 皱眉，蹙额n. 皱眉，蹙额"
+  },
+  {
+   "w": "interfere",
+   "mean": "干涉；妨碍；打扰vt. 冲突；介入"
+  },
+  {
+   "w": "intervene",
+   "mean": "干涉；调停；插入"
+  },
+  {
+   "w": "twist",
+   "mean": "苦恼,使转动,编织vi.扭弯,扭曲,缠绕,扭动,呈螺旋形"
+  },
+  {
+   "w": "wrist",
+   "mean": "手腕；腕关节vt. 用腕力移动"
+  },
+  {
+   "w": "trail",
+   "mean": "人)没精打采地走"
+  },
+  {
+   "w": "trial",
+   "mean": "试验；审讯；努力；磨炼adj. 试验的；审讯的n. （Trial） （法）特里亚尔（人名）"
+  },
+  {
+   "w": "trivial",
+   "mean": "不重要的，琐碎的；琐细的"
+  },
+  {
+   "w": "foster",
+   "mean": "促进；抚育（他人子女一段时间）；收养；把（孩子）交托给养父 母adj. 代养的，寄养的n. (Foster) 福斯特（人名）"
+  },
+  {
+   "w": "porter",
+   "mean": "门房；服务员；行李搬运工；守门人n. (Porter)人名；(英、西、 葡)波特；(德)波特"
+  },
+  {
+   "w": "poster",
+   "mean": "海报，广告；招贴n. (Poster)人名；(英)波斯特"
+  },
+  {
+   "w": "steam",
+   "mean": "蒸汽；蒸汽动力；水汽；精力vi. 冒水汽；蒸；用蒸汽动力推动； 疾行；非正式开始战斗；抢劫adj. 蒸汽的"
+  },
+  {
+   "w": "stream",
+   "mean": "溪流；流动；潮流；光线；（数据）流vi. 流；涌进；飘扬vt. 流 出；涌出；使飘动"
+  },
+  {
+   "w": "hobby",
+   "mean": "嗜好；业余爱好n. (Hobby)人名；(英)霍比"
+  },
+  {
+   "w": "lobby",
+   "mean": "大厅；休息室；会客室；游说议员的团体vt. 对……进行游说vi. 游说议员"
+  },
+  {
+   "w": "shiver",
+   "mean": "颤抖，哆嗦；打碎n. 颤抖，哆嗦；（因恐惧产生的）寒颤；碎片 n. (Shiver) （美、斯）希弗（人名）"
+  },
+  {
+   "w": "silver",
+   "mean": "许诺；有指望，有前途"
+  },
+  {
+   "w": "glory",
+   "mean": "光荣，荣誉；赞颂vi. 自豪，骄傲；狂喜n. (Glory)人名；(法)格 洛里"
+  },
+  {
+   "w": "lorry",
+   "mean": "（英）卡车；[车辆] 货车；运料车n. (Lorry)人名；(法、德)洛 里"
+  },
+  {
+   "w": "brace",
+   "mean": "持"
+  },
+  {
+   "w": "brave",
+   "mean": ""
+  },
+  {
+   "w": "deserve",
+   "mean": "应受，应得vt. 应受，应得"
+  },
+  {
+   "w": "preserve",
+   "mean": "保存；保护；维持；腌；禁猎n. 保护区；禁猎地；（某人或群体的）专门活动；果酱；蜜饯；腌菜"
+  },
+  {
+   "w": "reserve",
+   "mean": ""
+  },
+  {
+   "w": "grass",
+   "mean": "草；草地，草坪vt. 放牧；使……长满草；使……吃草vi. 长草n. (Grass)人名；(法、德、俄、瑞典、英)格拉斯"
+  },
+  {
+   "w": "gross",
+   "mean": "adj. 总共的；粗野的；恶劣的；显而易见的；恶心的vt. 总共收入n.总额，总数n. (Gross)人名；(英、法、德、意、葡、西、俄、芬、罗 、捷、匈)格罗斯"
+  },
+  {
+   "w": "grasp",
+   "mean": "抓牢，握紧；试图抓住；理解，领悟；毫不犹豫地抓住（机会）n. 抓，握；理解，领会；力所能及，把握；权力，控制"
+  },
+  {
+   "w": "scrap",
+   "mean": "碎片；残余物；打架；少量vt. 废弃；使解体；拆毁adj. 废弃 的；零碎的vi. 吵架"
+  },
+  {
+   "w": "scrape",
+   "mean": "挖成"
+  },
+  {
+   "w": "stoop",
+   "mean": "弯腰；屈服；堕落n. 弯腰，屈背；屈服vt. 辱没，堕落；俯曲n. (Stoop)人名；(法、荷、葡)斯托普"
+  },
+  {
+   "w": "troop",
+   "mean": "军队；组；群；多数vi. 群集；成群而行；结队vt. 把（骑兵）编 成骑兵连"
+  },
+  {
+   "w": "heave",
+   "mean": "举起；使起伏；投掷；恶心；发出（叹息等）vi. 起伏；举起； 喘息；呕吐n. 举起；起伏；投掷；一阵呕吐"
+  },
+  {
+   "w": "weave",
+   "mean": "编织；编排；使迂回前进vi. 纺织；编成；迂回行进n. 织物；织 法；编织式样"
+  },
+  {
+   "w": "bristle",
+   "mean": "刚毛；粗硬短须，胡子楂；刷子毛；猪鬃v. （毛发）竖起；发 怒；被侵犯；戒备"
+  },
+  {
+   "w": "brittle",
+   "mean": "易碎的，脆弱的；易生气的"
+  },
+  {
+   "w": "exterior",
+   "mean": "外部的，外面的，外在的；（电影场景）室外的；外界的n. （建筑）外部，表面；（人的）外型，外貌；（摄影）外景"
+  },
+  {
+   "w": "inferior",
+   "mean": "差的；自卑的；下级的，下等的n. 下级；次品"
+  },
+  {
+   "w": "interior",
+   "mean": "n. 内部，里面；内景；内陆，腹地；内政，内务；本质adj. 内部 的，里面的；内位的；内陆的，腹地的；内务的，内政的；心灵的，精神的；本质的"
+  },
+  {
+   "w": "either",
+   "mean": "也"
+  },
+  {
+   "w": "neither",
+   "mean": "ər] conj. 也不；既不adv. 两个都不；既不……也不adj. 两者都不的 pron. 两者都不"
+  },
+  {
+   "w": "hasty",
+   "mean": "轻率的；匆忙的；草率的；懈怠的n. (Hasty)人名；(英)黑斯蒂 [ 比较级 hastier 最高级 hastiest ]"
+  },
+  {
+   "w": "nasty",
+   "mean": ""
+  },
+  {
+   "w": "guest",
+   "mean": "客人，宾客；顾客vt. 款待，招待vi. 作客，寄宿adj. 客人的； 特邀的，客座的n. (Guest)人名；(英)格斯特"
+  },
+  {
+   "w": "quest",
+   "mean": "追求；寻找；任务（游戏术语）vi. 追求；寻找vt. 探索n. (Quest)人名；(德)奎斯特"
+  },
+  {
+   "w": "belief",
+   "mean": "相信，信赖；信仰；教义"
+  },
+  {
+   "w": "relief",
+   "mean": "救济；减轻，解除；安慰；浮雕"
+  },
+  {
+   "w": "dense",
+   "mean": "稠密的；浓厚的；愚钝的"
+  },
+  {
+   "w": "sense",
+   "mean": "感觉，官能；观念；道理；理智vt. 感觉到；检测n. (Sense) （美）森斯（人名）"
+  },
+  {
+   "w": "tense",
+   "mean": "紧张的；拉紧的vt. 变得紧张；使拉紧vi. 拉紧，变得紧张n. 时态"
+  },
+  {
+   "w": "purse",
+   "mean": "(女士)手提袋；(国家、家庭、团体等的) 财力vt. （嘴巴）皱 起，使缩拢；撅嘴"
+  },
+  {
+   "w": "clash",
+   "mean": "冲突，不协调；碰撞声，铿锵声vi. 冲突，抵触；砰地相碰撞，发 出铿锵声vt. 使碰撞作声"
+  },
+  {
+   "w": "crash",
+   "mean": "府等)破产,垮台"
+  },
+  {
+   "w": "crush",
+   "mean": ""
+  },
+  {
+   "w": "hammer",
+   "mean": ""
+  },
+  {
+   "w": "hamper",
+   "mean": "妨碍；束缚；使困累n. 食盒，食篮；阻碍物"
+  },
+  {
+   "w": "march",
+   "mean": "（坚定地向某地）前进；行军，进军；游行示威；进展，进行vt. 使前进；使行军n. 行进，前进；行军；游行示威；进行曲"
+  },
+  {
+   "w": "match",
+   "mean": ",竞 ,匹配,(足球,捧球,蓝球)比 v.相配,相称,比 ,相 比,匹配"
+  },
+  {
+   "w": "buffer",
+   "mean": "[计] 缓冲区；缓冲器，[车辆] 减震器vt. 缓冲"
+  },
+  {
+   "w": "suffer",
+   "mean": "遭受；忍受；经历vi. 遭受，忍受；受痛苦；经验；受损害n. (Suffer)人名；(意)苏费尔"
+  },
+  {
+   "w": "bracket",
+   "mean": "支架，墙上凸出的托架；括号；等级，范围vt. 括在一起；把…归 入同一类；排除"
+  },
+  {
+   "w": "jacket",
+   "mean": "n. 羽绒滑雪衫；西装短外套；短上衣，夹克；土豆皮；书籍的护封；文件套，公文夹vt. 给…穿夹克；给…装护套；给…包上护封；〈口 〉打"
+  },
+  {
+   "w": "racket",
+   "mean": "球拍；吵闹，喧闹vt. 过着花天酒地的生活vi. 过着花天酒地的生 活 …祝酒，为…干杯vi. 烤火，取暖；使暖和；烘烤（面包片等）"
+  },
+  {
+   "w": "staff",
+   "mean": "充当职员"
+  },
+  {
+   "w": "stiff",
+   "mean": ""
+  },
+  {
+   "w": "stuff",
+   "mean": "东西；材料；填充物；素材资料vt. 塞满；填塞；让吃饱vi. 吃得 过多"
+  },
+  {
+   "w": "revive",
+   "mean": "演，重播"
+  },
+  {
+   "w": "candy",
+   "mean": "糖果，巧克力；冰糖；（糖果包装的）毒品；中看不中用的东西v.把……制成蜜饯；用糖煮；使结晶"
+  },
+  {
+   "w": "handy",
+   "mean": "有用的；便利的；手边的；手巧的，灵活的n. (Handy) （美、 印、加）汉迪（人名）"
+  },
+  {
+   "w": "sandy",
+   "mean": "adj. 沙地的；多沙的；含沙的n. (Sandy)人名；(法、喀、罗、西、英)桑迪(教名Alasdair、Alastair、Alexander、Alister、Elshender的昵称)"
+  },
+  {
+   "w": "robber",
+   "mean": "强盗；盗贼"
+  },
+  {
+   "w": "rubber",
+   "mean": "n. 橡胶；橡皮；合成橡胶；避孕套adj. 橡胶制成的vt. 涂橡胶于；用橡胶制造vi. 扭转脖子看；好奇地引颈而望n. (Rubber)（西鲁）韦尔（人名）"
+  },
+  {
+   "w": "sting",
+   "mean": "刺痛；讽刺，刺激；刺毛vt. 刺；驱使；使…苦恼；使…疼痛vi. 刺痛；被刺痛；感到剧痛n. (Sting)人名；(英)斯廷；(德)施廷"
+  },
+  {
+   "w": "string",
+   "mean": "线，弦，细绳；一串，一行vt. 悬挂；系；扎；用线（或细绳等） 串，把……连在一起"
+  },
+  {
+   "w": "swing",
+   "mean": ""
+  },
+  {
+   "w": "preach",
+   "mean": "说教；讲道；鼓吹；传道；反复灌输vi. 说教；讲道；鼓吹；宣 扬n. 说教"
+  },
+  {
+   "w": "reach",
+   "mean": "达到；延伸；伸出手；传开vt. 达到；影响；抵达；伸出n. 范 围；延伸；河段；横风行驶n. (Reach)人名；(柬)列"
+  },
+  {
+   "w": "towel",
+   "mean": "毛巾，手巾；[纸] 纸巾vt. 用毛巾擦vi. 用毛巾擦干身体"
+  },
+  {
+   "w": "tower",
+   "mean": "塔；高楼；堡垒vi. 高耸；超越n. (Tower)人名；(英)托尔"
+  },
+  {
+   "w": "glide",
+   "mean": "滑翔；滑行；悄悄地走；消逝vt. 使滑行；使滑动n. 滑翔；滑 行；滑移；滑音"
+  },
+  {
+   "w": "guide",
+   "mean": "指南；向导；入门书vt. 引导；带领；操纵vi. 担任向导n. (Guide)人名；(法、葡)吉德"
+  },
+  {
+   "w": "slide",
+   "mean": ""
+  },
+  {
+   "w": "cling",
+   "mean": "坚持，墨守；紧贴；附着"
+  },
+  {
+   "w": "fling",
+   "mean": "掷，抛；嘲笑；使陷入；轻蔑地投射；猛动n. 掷，抛；嘲弄；急 冲vi. 猛冲，急行"
+  },
+  {
+   "w": "contact",
+   "mean": "接触，联系vt. 使接触，联系vi. 使接触，联系"
+  },
+  {
+   "w": "contract",
+   "mean": "合同，契约；婚约；（非正式）暗杀协议；（桥牌）定约v. 收 缩，缩短；感染；订约；订（婚）；负（债）；结交"
+  },
+  {
+   "w": "contrast",
+   "mean": "的)差异"
+  },
+  {
+   "w": "intimate",
+   "mean": "亲密的；私人的；精通的；有性关系的n. 知己；至交vt. 暗 示；通知；宣布"
+  },
+  {
+   "w": "mound",
+   "mean": "#N[A #N/A"
+  },
+  {
+   "w": "mount",
+   "mean": ""
+  },
+  {
+   "w": "mould",
+   "mean": "肥土,壤土,[亦作mold] 霉,模具v.用土覆盖,发霉,铸造"
+  },
+  {
+   "w": "tease",
+   "mean": "取笑；戏弄；梳理；欺负；强求；使起毛n. 戏弄；爱纠缠的小 孩；挑逗者；卖弄风骚的女孩vi. 取笑"
+  },
+  {
+   "w": "abuse",
+   "mean": "滥用；虐待；辱骂；弊端；恶习，陋习vt. 滥用；虐待；辱骂n. (Abuse)人名；(英)阿比斯"
+  },
+  {
+   "w": "amuse",
+   "mean": "娱乐；消遣；使发笑；使愉快"
+  },
+  {
+   "w": "scout",
+   "mean": "搜索，侦察；侦察员；侦察机vt. 侦察；跟踪，监视；发现vi. 侦 察；巡视；嘲笑"
+  },
+  {
+   "w": "shout",
+   "mean": "呼喊；喊叫；大声说vt. 呼喊；大声说n. 呼喊；呼叫"
+  },
+  {
+   "w": "battle",
+   "mean": "战役；斗争vi. 斗争；作战vt. 与…作战n. (Battle)人名；(英) 巴特尔；(法)巴特勒；(西)巴特莱"
+  },
+  {
+   "w": "cattle",
+   "mean": "牛；牲畜（骂人的话）；家畜；无价值的人n. (Cattle)人名； (意)卡特莱"
+  },
+  {
+   "w": "castle",
+   "mean": "城堡；象棋中的车vt. 置…于城堡中；筑城堡防御n. (Castle)人 名；(英)卡斯尔"
+  },
+  {
+   "w": "defeat",
+   "mean": "击败；挫败（某人）；阻止达成（目的）；反对（动议或提议）； （使）无法理解；（使）无效n. 失败；战胜"
+  },
+  {
+   "w": "repeat",
+   "mean": "道"
+  },
+  {
+   "w": "breath",
+   "mean": "呼吸，气息；一口气，（呼吸的）一次；瞬间，瞬息；微风；迹 象；无声音，气音"
+  },
+  {
+   "w": "breathe",
+   "mean": "呼吸；低语；松口气；（风）轻拂vt. 呼吸；使喘息；流露；低 声说"
+  },
+  {
+   "w": "cellar",
+   "mean": "地窖；酒窖；地下室vt. 把…藏入地窖n. (Cellar)人名；(捷)采 拉尔"
+  },
+  {
+   "w": "collar",
+   "mean": "衣领；颈圈vt. 抓住；给…上领子；给…套上颈圈n. (Collar)人 名；(法)科拉尔；(西)科利亚尔；(英)科勒"
+  },
+  {
+   "w": "dollar",
+   "mean": "美元；元 (美国、加拿大、澳大利亚以及其他一些国家的货币单 位)n. (Dollar)人名；(英)多拉尔"
+  },
+  {
+   "w": "invert",
+   "mean": "使…转化；使…颠倒；使…反转；使…前后倒置n. 颠倒的事物； 倒置物；倒悬者adj. 转化的"
+  },
+  {
+   "w": "faint",
+   "mean": "模糊的；头晕的；虚弱的；[医] 衰弱的vi. 昏倒；变得微弱； 变得没气力n. [中医] 昏厥，昏倒"
+  },
+  {
+   "w": "saint",
+   "mean": "圣人；圣徒；道德崇高的人adj. 神圣的vt. 成为圣徒"
+  },
+  {
+   "w": "intimidate",
+   "mean": "恐吓，威胁；胁迫"
+  },
+  {
+   "w": "initiate",
+   "mean": "开始，创始；发起；使初步了解n. 开始；新加入者，接受初步知 识者adj. 新加入的；接受初步知识的"
+  },
+  {
+   "w": "aboard",
+   "mean": "在（飞机、火车、船）上；骑在（马）上；（喻）新入伙；（棒 球）在垒上prep. 在 （船或飞机）上"
+  },
+  {
+   "w": "abroad",
+   "mean": "在国外；到海外adj. 往国外的n. 海外；异国"
+  },
+  {
+   "w": "detail",
+   "mean": "n. 细节，琐事；具体信息；次要部分；分队，支队vt. 详述；选派 vi. 画详图"
+  },
+  {
+   "w": "entail",
+   "mean": "使需要，必需；承担；遗传给；蕴含n. 引起；需要；继承"
+  },
+  {
+   "w": "retail",
+   "mean": "n. 零售v. 零售，（以某价格）零售；详述；散播（私密消息）adv.以零售方式adj. 零售的n. (Retail) （印）勒塔伊（人名）"
+  },
+  {
+   "w": "decay",
+   "mean": "衰退，衰减；衰败；腐烂，腐朽n. 衰退，衰减；衰败；腐烂，腐 朽n. (Decay) （法、美、意、英、希）德凯（人名）"
+  },
+  {
+   "w": "delay",
+   "mean": "延期；（使）耽搁；推迟n. 延迟的时间；延期；延时；延迟器n. (Delay) （美）德莱（人名）"
+  },
+  {
+   "w": "relay",
+   "mean": "重新铺设"
+  },
+  {
+   "w": "bloom",
+   "mean": "花；青春；旺盛vt. 使开花；使茂盛vi. 开花；茂盛n. (Bloom)人 名；(瑞典、西)布洛姆；(英)布卢姆"
+  },
+  {
+   "w": "broom",
+   "mean": "扫帚；金雀花；飞天扫帚（出自《哈利·波特》）vt. 扫除vi. 桩 顶开花或开裂n. （Broom）（英）布鲁姆（人名）"
+  },
+  {
+   "w": "globe",
+   "mean": "地球；地球仪；球体vt. 使…成球形vi. 成球状"
+  },
+  {
+   "w": "glove",
+   "mean": "手套vt. 给…戴手套"
+  },
+  {
+   "w": "brood",
+   "mean": ""
+  },
+  {
+   "w": "brook",
+   "mean": "小溪，小河v. 容忍，允许（尤指不同意见）n. (Brook) （加、美 、爱、英）布鲁克（人名）"
+  },
+  {
+   "w": "expand",
+   "mean": "扩张；使膨胀；详述vi. 发展；张开，展开"
+  },
+  {
+   "w": "expend",
+   "mean": "花费；消耗；用光；耗尽"
+  },
+  {
+   "w": "extend",
+   "mean": "延伸；扩大；推广；伸出；给予；使竭尽全力；对…估价vi. 延 伸；扩大；伸展；使疏开"
+  },
+  {
+   "w": "extent",
+   "mean": "程度；范围；长度"
+  },
+  {
+   "w": "barrier",
+   "mean": "障碍物，屏障；界线vt. 把……关入栅栏n. （Barrier）（法）巴 里耶（人名）"
+  },
+  {
+   "w": "carrier",
+   "mean": "[化学] 载体；运送者；带菌者；货架n. (Carrier)人名；(英)卡 里尔；(法)卡里耶"
+  },
+  {
+   "w": "country",
+   "mean": "国家，国土；国民；乡下，农村；乡村；故乡adj. 祖国的，故乡 的；地方的，乡村的；国家的；粗鲁的；乡村音乐的"
+  },
+  {
+   "w": "county",
+   "mean": "郡，县"
+  },
+  {
+   "w": "bleed",
+   "mean": "使出血；榨取vi. 流血；渗出；悲痛"
+  },
+  {
+   "w": "breed",
+   "mean": ""
+  },
+  {
+   "w": "commute",
+   "mean": "（搭乘车、船等）通勤；代偿vt. 减刑；交换；用……交换；使 ……变成n. 通勤（口语）"
+  },
+  {
+   "w": "compute",
+   "mean": "计算；估算；用计算机计算vi. 计算；估算；推断n. 计算；估 计；推断"
+  },
+  {
+   "w": "distinct",
+   "mean": "明显的；独特的；清楚的；有区别的"
+  },
+  {
+   "w": "instinct",
+   "mean": "本能，直觉；天性adj. 充满着的"
+  },
+  {
+   "w": "assurance",
+   "mean": "保证，担保；（人寿）保险；确信；断言；厚脸皮，无耻"
+  },
+  {
+   "w": "insurance",
+   "mean": "保险；保险费；保险契约；赔偿金"
+  },
+  {
+   "w": "elite",
+   "mean": ""
+  },
+  {
+   "w": "exile",
+   "mean": "n. 流放，充军；放逐，被放逐者；流犯vt. 放逐，流放；使背井离乡"
+  },
+  {
+   "w": "state",
+   "mean": "国家；州；情形vt. 规定；声明；陈述adj. 国家的；州的；正式 的n. （State）（罗、瑞典）斯塔特；（英）斯泰特（人名）"
+  },
+  {
+   "w": "statue",
+   "mean": "雕像，塑像vt. 以雕像装饰"
+  },
+  {
+   "w": "status",
+   "mean": "地位；状态；情形；重要身份"
+  },
+  {
+   "w": "contend",
+   "mean": "竞争；奋斗；斗争；争论vt. 主张；为...斗争"
+  },
+  {
+   "w": "accident",
+   "mean": "事故；意外；[法] 意外事件；机遇"
+  },
+  {
+   "w": "incident",
+   "mean": "事件，事变；插曲adj. [光] 入射的；附带的；易发生的，伴随而 来的"
+  },
+  {
+   "w": "inhabit",
+   "mean": "栖息；居住于；占据vi. （古）居住；栖息"
+  },
+  {
+   "w": "inhibit",
+   "mean": "抑制；禁止"
+  },
+  {
+   "w": "define",
+   "mean": "定义；使明确；规定n. (Define)人名；(英)德法恩；(葡)德菲内"
+  },
+  {
+   "w": "refine",
+   "mean": "精炼，提纯；改善；使…文雅"
+  },
+  {
+   "w": "porch",
+   "mean": "门廊；走廊"
+  },
+  {
+   "w": "torch",
+   "mean": "火把，火炬；手电筒；启发之物vi. 像火炬一样燃烧vt. 用火炬点 燃"
+  },
+  {
+   "w": "praise",
+   "mean": "赞扬；（尤指唱歌）歌颂（上帝）n. 赞扬，称赞；（对上帝的） 颂扬；崇拜"
+  },
+  {
+   "w": "raise",
+   "mean": "提高；筹集；养育；升起；饲养，种植vi. 上升n. 高地；上升； 加薪n. （Raise）（意、法、英、美）雷兹（人名）"
+  },
+  {
+   "w": "block",
+   "mean": "n. 块；街区；大厦；障碍物vt. 阻止；阻塞；限制；封盖adj. 成批的，大块的；交通堵塞的n. (Block)人名；(英、法、德、西、葡、芬 、罗)布洛克"
+  },
+  {
+   "w": "flock",
+   "mean": "群；棉束（等于floc）vt. 用棉束填满vi. 聚集；成群而行n. (Flock)人名；(德、瑞典)弗洛克"
+  },
+  {
+   "w": "cloak",
+   "mean": ""
+  },
+  {
+   "w": "pinch",
+   "mean": "使萎缩,偷vi.收缩,节省"
+  },
+  {
+   "w": "punch",
+   "mean": "冲压机；打洞器；钻孔机vt. 开洞；以拳重击vi. 用拳猛击n. (Punch)人名；(马来)蓬芝；(英)庞奇"
+  },
+  {
+   "w": "emotion",
+   "mean": "情感；情绪"
+  },
+  {
+   "w": "motion",
+   "mean": "动作；移动；手势；请求；意向；议案vi. 运动；打手势vt. 运 动；向…打手势"
+  },
+  {
+   "w": "formal",
+   "mean": "正式的；拘谨的；有条理的n. 正式的社交活动；夜礼服n. (Formal)人名；(法)福马尔"
+  },
+  {
+   "w": "normal",
+   "mean": "正常的；正规的；标准的n. 正常；标准；常态；法线（数学） n. (Normal)人名；(德)诺马尔"
+  },
+  {
+   "w": "scarce",
+   "mean": "缺乏的，不足的；稀有的adv. 仅仅；几乎不；几乎没有"
+  },
+  {
+   "w": "scare",
+   "mean": "（使）害怕；受惊吓；吓跑n. 恐惧；惊吓；（社会上的）大恐慌 adj. 骇人的"
+  },
+  {
+   "w": "swell",
+   "mean": ""
+  },
+  {
+   "w": "smell",
+   "mean": "气味，嗅觉；臭味v. 嗅，闻；有……气味；察觉到；发出……的 气味n. (Smell) （美、俄、英、印、新）史默乐（人名）"
+  },
+  {
+   "w": "spell",
+   "mean": "vi.轮替,拼字"
+  },
+  {
+   "w": "dwell",
+   "mean": "居住；存在于；细想某事"
+  },
+  {
+   "w": "repetition",
+   "mean": "重复；背诵；副本"
+  },
+  {
+   "w": "reputation",
+   "mean": "名声，名誉；声望"
+  },
+  {
+   "w": "temper",
+   "mean": "脾气；（钢等）回火；性情；倾向vt. 使回火；锻炼；调和；使缓 和vi. 回火；调和"
+  },
+  {
+   "w": "temple",
+   "mean": "庙宇；寺院；神殿；太阳穴n. (Temple)；（法）唐普勒（人 名）；（英）坦普尔（人名）"
+  },
+  {
+   "w": "empire",
+   "mean": "帝国；帝王统治，君权n. (Empire)人名；(法)昂皮尔"
+  },
+  {
+   "w": "expire",
+   "mean": "期满；终止；死亡；呼气vt. 呼出（空气）"
+  },
+  {
+   "w": "eager",
+   "mean": "渴望的；热切的；热心的n. (Eager)人名；(英)伊格"
+  },
+  {
+   "w": "eagle",
+   "mean": "鹰；鹰状标饰n. (Eagle)人名；(英)伊格尔"
+  },
+  {
+   "w": "decline",
+   "mean": "下降；衰退；斜面vi. 下降；衰落；谢绝vt. 谢绝；婉拒"
+  },
+  {
+   "w": "incline",
+   "mean": "倾向于；（使）倾向于；赞同（某人或某事）；有……倾向； （使）倾斜；低头n. 斜坡；斜面"
+  },
+  {
+   "w": "consent",
+   "mean": ""
+  },
+  {
+   "w": "overhead",
+   "mean": "vərˌhed] adj.在头上的,高架的n.企业一般管理费用,天花板adv.在头顶上,在空中,在高处"
+  },
+  {
+   "w": "overhear",
+   "mean": "无意中听到；偷听vi. 无意中听到；偷听到"
+  },
+  {
+   "w": "haste",
+   "mean": "匆忙；急忙；轻率vi. 匆忙；赶紧vt. 赶快n. (Haste)人名；(英) 黑斯特；(法)阿斯特"
+  },
+  {
+   "w": "taste",
+   "mean": "味道；品味；审美vt. 尝；体验vi. 尝起来；有…的味道n. (Taste)人名；(法)塔斯特"
+  },
+  {
+   "w": "press",
+   "mean": "迫,拥挤,受压"
+  },
+  {
+   "w": "prose",
+   "mean": "散文；单调adj. 散文的；平凡的；乏味的vi. 写散文；乏味地讲 话vt. 把…写成散文"
+  },
+  {
+   "w": "radium",
+   "mean": "[化学] 镭（88号元素符号Ra）"
+  },
+  {
+   "w": "radius",
+   "mean": "半径，半径范围；[解剖] 桡骨；辐射光线；有效航程n. (Radius) 人名；(意、印尼)拉迪乌斯；(英)雷迪厄斯；(法)拉迪于斯"
+  },
+  {
+   "w": "drunk",
+   "mean": "喝酒（drink 的过去分词）adj. 喝醉的n. 醉汉，醉酒者；酒鬼， 酗酒者；非正式纵饮，醉酒"
+  },
+  {
+   "w": "trunk",
+   "mean": "树干；躯干；象鼻；汽车车尾的行李箱vt. 把…放入旅行箱内adj. 干线的；躯干的；箱子的n. (Trunk)人名；(德、匈、西)特伦克"
+  },
+  {
+   "w": "close",
+   "mean": "的,精密的,齐根的,封闭的,亲密的,闷气的adv.接近,紧密地"
+  },
+  {
+   "w": "closet",
+   "mean": "壁橱；议事室，密室；小房间adj. 秘密的，私下的；空谈的vt. 把…关在私室中n. (Closet)人名；(法)克洛塞"
+  },
+  {
+   "w": "equality",
+   "mean": "平等；相等；[数] 等式"
+  },
+  {
+   "w": "quality",
+   "mean": "质量，[统计] 品质；特性；才能adj. 优质的；高品质的；英俚棒 极了"
+  },
+  {
+   "w": "quantity",
+   "mean": "量，数量；大量；总量"
+  },
+  {
+   "w": "deceit",
+   "mean": "欺骗；谎言；欺诈手段"
+  },
+  {
+   "w": "cloth",
+   "mean": "布；织物；桌布adj. 布制的n. (Cloth)人名；(德)克洛特"
+  },
+  {
+   "w": "clothe",
+   "mean": "给…穿衣；覆盖；赋予"
+  },
+  {
+   "w": "clothes",
+   "mean": ""
+  },
+  {
+   "w": "cancel",
+   "mean": "取消；删去vi. 取消，撤销；相互抵消n. 取消，撤销n. （Cancel）（法）康塞尔（人名）"
+  },
+  {
+   "w": "cancer",
+   "mean": "癌症；恶性肿瘤"
+  },
+  {
+   "w": "resist",
+   "mean": "抵抗，抗拒；忍耐vt. 抵抗；忍耐，忍住n. [助剂] 抗蚀剂；防 染剂"
+  },
+  {
+   "w": "resort",
+   "mean": "凭借，手段；度假胜地；常去之地vi. 求助，诉诸；常去；采取某 手段或方法"
+  },
+  {
+   "w": "aesthetic",
+   "mean": "美的；美学的；审美的，具有审美趣味的n. 审美；美学"
+  },
+  {
+   "w": "esthetic",
+   "mean": "审美的（等于aesthetic）；感觉的n. 美学；审美家；唯美主义 者"
+  },
+  {
+   "w": "adapt",
+   "mean": "使适应；改编vi. 适应"
+  },
+  {
+   "w": "adopt",
+   "mean": "采取；接受；收养；正式通过vi. 采取；过继"
+  },
+  {
+   "w": "mediate",
+   "mean": "调解；斡旋；居中vt. 调停；传达adj. 间接的；居间的"
+  },
+  {
+   "w": "radiate",
+   "mean": "辐射；传播；流露；发射；广播vi. 辐射；流露；发光；从中心 向各方伸展adj. 辐射状的，有射线的"
+  },
+  {
+   "w": "outer",
+   "mean": "外面的，外部的；远离中心的n. 环外命中"
+  },
+  {
+   "w": "utter",
+   "mean": "完全的；彻底的；无条件的v. 说出；发出，表达；发射；使用 伪钞n. (Utter) （美、瑞、德、加、法、俄、匈）乌特（人名）"
+  },
+  {
+   "w": "calculation",
+   "mean": ""
+  },
+  {
+   "w": "circulation",
+   "mean": ""
+  },
+  {
+   "w": "carriage",
+   "mean": "运输；运费；四轮马车；举止；客车厢"
+  },
+  {
+   "w": "marriage",
+   "mean": "结婚；婚姻生活；密切结合，合并n. (Marriage)人名；(英)马里 奇"
+  },
+  {
+   "w": "defect",
+   "mean": "缺点，缺陷；不足之处vi. 变节；叛变"
+  },
+  {
+   "w": "detect",
+   "mean": "察觉；发现；探测 看，注视；守候，看守"
+  },
+  {
+   "w": "dairy",
+   "mean": "奶制品；乳牛；制 场；乳品店；牛奶及乳品业adj. 乳品的；牛 奶的；牛奶制的；产乳的"
+  },
+  {
+   "w": "diary",
+   "mean": "日志，日记；日记簿"
+  },
+  {
+   "w": "cough",
+   "mean": "咳嗽；咳出；突然发出刺耳的声音；厉声说出；供认n. 咳嗽，咳 嗽声；咳嗽病n. (Cough) （美、英）考夫（人名）"
+  },
+  {
+   "w": "rough",
+   "mean": "adv.粗糙地"
+  },
+  {
+   "w": "tough",
+   "mean": "adj. 艰苦的，困难的；坚强的，不屈不挠的；坚韧的，牢固的；强壮的，结实的n. 恶棍vt. 坚持；忍受，忍耐adv. 强硬地，顽强地n. (Tough)人名；(英)图赫"
+  },
+  {
+   "w": "observation",
+   "mean": "观察；监视；观察报告"
+  },
+  {
+   "w": "reservation",
+   "mean": "预约，预订；保留"
+  },
+  {
+   "w": "accept",
+   "mean": "接受；承认；承担；承兑；容纳vi. 承认；同意；承兑"
+  },
+  {
+   "w": "except",
+   "mean": "除……之外conj. 只是；除非；除……之外；要不是由于v. 不 计，把……除外；反对"
+  },
+  {
+   "w": "onion",
+   "mean": "洋葱；洋葱头"
+  },
+  {
+   "w": "union",
+   "mean": "联盟，协会；工会；联合"
+  },
+  {
+   "w": "erect",
+   "mean": "竖立的，笔直的；因性刺激而勃起的；（毛发）竖起的v. （使）竖立；建造；创立；安装；勃起"
+  },
+  {
+   "w": "reject",
+   "mean": "拒绝；排斥；抵制；丢弃n. 被弃之物或人；次品"
+  },
+  {
+   "w": "pursue",
+   "mean": "继续；从事；追赶；纠缠vi. 追赶；继续进行"
+  },
+  {
+   "w": "design",
+   "mean": "设计；构思；设计图样；装饰图案；打算v. 设计，构思；计划； 制造，意欲n. (Design) （巴、印、俄）迪（人名）"
+  },
+  {
+   "w": "resign",
+   "mean": "辞职；放弃；委托；使听从vi. 辞职n. 辞去职务"
+  },
+  {
+   "w": "reign",
+   "mean": "君主统治时期；任期；（运动员）持荣誉头衔时期；主宰期v. 统 治；成为最佳；盛行，支配 (Anger)人名；(罗)安杰尔；(法)安热；(德、捷、瑞典)安格尔"
+  },
+  {
+   "w": "assert",
+   "mean": "维护，坚持；断言；主张；声称"
+  },
+  {
+   "w": "asset",
+   "mean": "资产；优点；有用的东西；有利条件；财产；有价值的人或物n. （法）阿塞（人名）"
+  },
+  {
+   "w": "desert",
+   "mean": "跑vi.逃掉,逃亡,开小差 刚刚，才；最新地"
+  },
+  {
+   "w": "candle",
+   "mean": "蜡烛；烛光；烛形物vt. 对着光检查"
+  },
+  {
+   "w": "cradle",
+   "mean": "摇篮；发源地；发祥地；支船架vt. 抚育；把...搁在支架上； 把...放在摇篮内"
+  },
+  {
+   "w": "handle",
+   "mean": "于操纵n.[计]句柄"
+  },
+  {
+   "w": "irony",
+   "mean": "讽刺；反语；具有讽刺意味的事adj. 铁的；似铁的"
+  },
+  {
+   "w": "ivory",
+   "mean": "象牙；乳白色；长牙adj. 乳白色的；象牙制的n. (Ivory)人名； (英)艾沃里"
+  },
+  {
+   "w": "weigh",
+   "mean": "权衡；考虑；称…重量vi. 重量为…；具有重要性；成为…的重 荷；起锚n. 权衡；称重量"
+  },
+  {
+   "w": "weight",
+   "mean": "重量，重力；负担；砝码；重要性vt. 加重量于，使变重n. (Weight)人名；(英)韦特；(捷)魏格特"
+  },
+  {
+   "w": "repent",
+   "mean": "后悔；忏悔vt. 后悔；对…感到后悔adj. [植] 匍匐生根的； [动] 爬行的"
+  },
+  {
+   "w": "competent",
+   "mean": "胜任的；有能力的；能干的；足够的"
+  },
+  {
+   "w": "complement",
+   "mean": "ɑːmplɪmənt] n. 补语；余角；补足物vt. 补足，补助"
+  },
+  {
+   "w": "compliment",
+   "mean": "恭维；称赞；问候；致意；道贺vt. 恭维；称赞"
+  },
+  {
+   "w": "brass",
+   "mean": "黄铜；黄铜制品；铜管乐器；厚脸皮；位高权重者n. （Brass） （英、法、德）布拉斯（人名）"
+  },
+  {
+   "w": "glass",
+   "mean": "玻璃；玻璃制品；镜子vt. 反映；给某物加玻璃vi. 成玻璃状n. (Glass)人名；(英、法、德、意)格拉斯"
+  },
+  {
+   "w": "hotel",
+   "mean": "旅馆；酒吧；餐馆；（无线电通讯中）字母 H 的代码n. （Hotel ）（美）奥泰尔（人名）"
+  },
+  {
+   "w": "motel",
+   "mean": "汽车旅馆n. (Motel)人名；(德)莫特尔"
+  },
+  {
+   "w": "hoist",
+   "mean": "升起，吊起；抬高，举起n. 起重机；吊车；升降机；升起，增 加；信号旗；旗宽n. (Hoist) （美、印、英、加）霍伊斯特（人名）"
+  },
+  {
+   "w": "brain",
+   "mean": "头脑，智力；脑袋vt. 猛击…的头部n. (Brain)人名；(英)布雷恩"
+  },
+  {
+   "w": "drain",
+   "mean": ""
+  },
+  {
+   "w": "impair",
+   "mean": "损害；削弱；减少"
+  },
+  {
+   "w": "repair",
+   "mean": "修理；修复，补救；（使）重归于好；（结伴）去n. 修理；修补 过的部位；具体情况，物质条件；常去；常去的场所"
+  },
+  {
+   "w": "garden",
+   "mean": "花园；菜园vt. 栽培花木vi. 从事园艺；在园中种植n. (Garden) 人名；(英、意、巴基)加登"
+  },
+  {
+   "w": "harden",
+   "mean": "v. （使）变硬，变坚固；更严肃；（使）变坚强；（使）变冷酷；变明确；（股票等）升水n. (Harden) （美、英、加、瑞典）哈登（人名）"
+  },
+  {
+   "w": "goose",
+   "mean": "鹅；鹅肉；傻瓜；雌鹅vt. 突然加大油门；嘘骂n. (Goose)人名； (德)戈泽；(英)古斯"
+  },
+  {
+   "w": "loose",
+   "mean": "释放,放枪,开船vi.变松,开火adv.松散地"
+  },
+  {
+   "w": "scene",
+   "mean": "场面；情景；景象；事件"
+  },
+  {
+   "w": "scent",
+   "mean": "n. 气味；嗅觉；痕迹；察觉能力vt. 闻到；发觉；使充满…的气味；循着遗臭追踪vi. 发出…的气味；有…的迹象；嗅着气味追赶n. (Scent)人名；(英)森特"
+  },
+  {
+   "w": "miner",
+   "mean": "矿工；开矿机n. (Miner)人名；(英)迈纳；(西)米内尔"
+  },
+  {
+   "w": "minor",
+   "mean": "adj. 未成年的；次要的；较小的；小调的；二流的n. 未成年人；小调；辅修科目vi. 辅修n. (Minor)人名；(英)迈纳；(德、法、波、俄)米诺尔"
+  },
+  {
+   "w": "borrow",
+   "mean": "借；借用；从其他语言中引入vt. 借；借用n. (Borrow)人名； (英)博罗"
+  },
+  {
+   "w": "sorrow",
+   "mean": "悲伤；懊悔；伤心事vi. 懊悔；遗憾；感到悲伤vt. 为…悲痛"
+  },
+  {
+   "w": "submit",
+   "mean": "使服从；主张；呈递；提交vi. 服从，顺从"
+  },
+  {
+   "w": "summit",
+   "mean": "顶点；最高级会议；最高阶层adj. 最高级的；政府首脑的"
+  },
+  {
+   "w": "harsh",
+   "mean": "严厉的；严酷的；刺耳的；粗糙的；刺目的；丑陋的n. (Harsh) 哈什（人名）"
+  },
+  {
+   "w": "marsh",
+   "mean": "沼泽；湿地adj. 沼泽的；生长在沼泽地的n. (Marsh)人名；(俄) 马尔什；(英、瑞典)马什"
+  },
+  {
+   "w": "annual",
+   "mean": "年度的；每年的n. 年刊，年鉴；一年生植物"
+  },
+  {
+   "w": "manual",
+   "mean": "体力的；手控的；用手的n. 说明书；小册子；（牧师主持圣礼时用）礼仪书；用手操作的器具 移动；短程穿梭般运送vi. 穿梭往返"
+  },
+  {
+   "w": "heaven",
+   "mean": "天堂；天空；极乐n. （Heaven）（英）希文（人名）"
+  },
+  {
+   "w": "heavy",
+   "mean": "沉重的；繁重的，巨大的；拥挤的；阴沉的n. 重物；严肃角色 adv. 大量地；笨重地"
+  },
+  {
+   "w": "hedge",
+   "mean": "n. 树篱；防止损失的手段；模糊措辞；障碍v. 用树篱笆围住；避免作正面答复；避免损失；限制n. (Hedge) （美、英、加、澳、印、法）赫奇（人名）"
+  },
+  {
+   "w": "wedge",
+   "mean": "楔子；楔形物；不和v. 楔入；挤进；楔住n. (Wedge) 韦奇（人 名）"
+  },
+  {
+   "w": "violent",
+   "mean": "暴力的；猛烈的"
+  },
+  {
+   "w": "violet",
+   "mean": "紫罗兰；堇菜；羞怯的人adj. 紫色的；紫罗兰色的n. (Violet)人 名；(西)比奥莱特；(法)维奥莱；(印、匈、英)维奥莱特 更多的，附加的；更远的；进一步的，深一层的v. 促进，增进，助长"
+  },
+  {
+   "w": "intact",
+   "mean": "完整的；原封不动的；未受损伤的"
+  },
+  {
+   "w": "interact",
+   "mean": "互相影响；互相作用vi. 互相影响；互相作用n. 幕间剧；幕间休 息"
+  },
+  {
+   "w": "inference",
+   "mean": "推理；推论；推断"
+  },
+  {
+   "w": "reference",
+   "mean": "参考，参照；涉及，提及；参考书目；介绍信；证明书vi. 引用 vt. 引用"
+  },
+  {
+   "w": "influence",
+   "mean": "影响；势力；感化；有影响的人或事vt. 影响；改变"
+  },
+  {
+   "w": "certain",
+   "mean": "某一；必然的；确信；无疑的；有把握的pron. 某些；某几个n. (Certain)人名；(葡)塞尔塔因；(法)塞尔坦"
+  },
+  {
+   "w": "curtain",
+   "mean": "幕；窗帘vt. 遮蔽；装上门帘"
+  },
+  {
+   "w": "emerge",
+   "mean": "浮现；摆脱；暴露"
+  },
+  {
+   "w": "merge",
+   "mean": "合并；使合并；吞没vi. 合并；融合n. (Merge)人名；(意)梅尔 杰"
+  },
+  {
+   "w": "verge",
+   "mean": "n. 边缘；绿地；极限；山墙突瓦；权杖（作为职位标志）v. 濒临，接近；趋向；处在边缘n. (Verge) （英、美、法、加、西）贝尔赫 （人名）"
+  },
+  {
+   "w": "thread",
+   "mean": "线；螺纹；思路；衣服；线状物；玻璃纤维；路线vt. 穿过；穿线 于；使交织vi. 通过；穿透过"
+  },
+  {
+   "w": "threat",
+   "mean": "威胁，恐吓；凶兆"
+  },
+  {
+   "w": "garage",
+   "mean": "车库；汽车修理厂；飞机库vt. 把……送入车库；把（汽车）开进 车库n. （阿拉伯）贾拉杰（人名）"
+  },
+  {
+   "w": "garbage",
+   "mean": "垃圾；废物n. (Garbage)人名；(法)加尔巴热"
+  },
+  {
+   "w": "concert",
+   "mean": "音乐会；一致；和谐vt. 使协调；协同安排vi. 协调；协力adj.音乐会用的；在音乐会上演出的"
+  },
+  {
+   "w": "concise",
+   "mean": "简明的，简洁的"
+  },
+  {
+   "w": "consist",
+   "mean": "由…组成；在于；符合"
+  },
+  {
+   "w": "stool",
+   "mean": "凳子；粪便；厕所vi. 长新枝；分檗vt. 引诱，诱捕"
+  },
+  {
+   "w": "process",
+   "mean": ""
+  },
+  {
+   "w": "progress",
+   "mean": "ɡrəs] n. 进步，发展；前进vi. 前进，进步；进行n. (Progress)人名； (赞)普罗格雷斯"
+  },
+  {
+   "w": "trench",
+   "mean": "沟，沟渠；战壕；堑壕vt. 掘沟vi. 挖战壕；侵害n. (Trench)人 名；(英、西)特伦奇"
+  },
+  {
+   "w": "wrench",
+   "mean": "扳手，扳钳；扭伤；痛苦；歪曲；猛扭vt. 扭伤；猛扭；曲解；折 磨vi. 扭伤；猛扭；猛绞n. (Wrench)人名；(英)伦奇"
+  },
+  {
+   "w": "depress",
+   "mean": "压抑；使沮丧；使萧条"
+  },
+  {
+   "w": "express",
+   "mean": "表达；快递adj. 明确的；迅速的；专门的n. 快车，快递，专 使；捷运公司"
+  },
+  {
+   "w": "oppress",
+   "mean": "压迫，压抑；使……烦恼；使……感到沉重"
+  },
+  {
+   "w": "rocket",
+   "mean": "火箭；火箭武器；烟花；芝麻菜；（非正式）严厉斥责v. 迅速增 加；飞速移动；迅速成功；用火箭武器攻击；用火箭运载"
+  },
+  {
+   "w": "pocket",
+   "mean": "口袋；钱；容器vt. 隐藏；忍受；将…放入衣袋vi. 形成袋或囊 adj. 小型的，袖珍的；金钱上的"
+  },
+  {
+   "w": "receive",
+   "mean": "收到；接待；接纳vi. 接收"
+  },
+  {
+   "w": "occur",
+   "mean": "发生；出现；存在"
+  },
+  {
+   "w": "recur",
+   "mean": "复发；重现；采用；再来；循环；递归"
+  },
+  {
+   "w": "rifle",
+   "mean": "步枪；来复枪vt. 用步枪射击；抢夺；偷走"
+  },
+  {
+   "w": "trifle",
+   "mean": "少量；琐事；不值钱的东西；屈莱弗甜食v. 轻浮地说（或做）； 虚度，浪费；轻视"
+  },
+  {
+   "w": "triple",
+   "mean": "三倍的；三方的n. 三倍数；三个一组vi. 增至三倍vt. 使成三 倍"
+  },
+  {
+   "w": "transit",
+   "mean": "n.经过,通行,搬运,运输,运输线,转变vt.横越,通过,经过vi.通过 n.[天] 中天,经纬仪"
+  },
+  {
+   "w": "transmit",
+   "mean": "传输；传播；发射；传达；遗传vi. 传输；发射信号"
+  },
+  {
+   "w": "attend",
+   "mean": "出席；上（大学等）；照料；招待；陪伴vi. 出席；致力于；照 料；照顾"
+  },
+  {
+   "w": "laser",
+   "mean": "激光n. (Laser)人名；(德)拉泽"
+  },
+  {
+   "w": "layer",
+   "mean": ""
+  },
+  {
+   "w": "pride",
+   "mean": "自豪；骄傲；自尊心；狮群vt. 使得意，以...自豪vi. 自豪n. （Pride）人名；（英）普赖德"
+  },
+  {
+   "w": "prize",
+   "mean": "奖品；奖赏；战利品vt. 珍视；捕获；估价adj. 获奖的"
+  },
+  {
+   "w": "breeze",
+   "mean": "微风；轻而易举的事；煤屑；焦炭渣；小风波vi. 吹微风；逃走n. (Breeze)人名；(法)布雷兹"
+  },
+  {
+   "w": "freeze",
+   "mean": ""
+  },
+  {
+   "w": "flame",
+   "mean": "火焰；热情；光辉v. 焚烧；泛红n. (Flame)人名；(法)弗拉姆； (西)弗拉梅"
+  },
+  {
+   "w": "frame",
+   "mean": "帧,画面,框架"
+  },
+  {
+   "w": "flare",
+   "mean": ""
+  },
+  {
+   "w": "grope",
+   "mean": "摸索；探索vt. 摸索n. 摸索；触摸n. (Grope)人名；(德)格罗佩"
+  },
+  {
+   "w": "group",
+   "mean": "组；团体adj. 群的；团体的vi. 聚合vt. 把…聚集；把…分组"
+  },
+  {
+   "w": "though",
+   "mean": "虽然，尽管adv. 虽然；不过；然而"
+  },
+  {
+   "w": "thought",
+   "mean": "思想；思考；想法；关心v. 想，思考；认为（think的过去式和过 去分词）"
+  },
+  {
+   "w": "through",
+   "mean": "达地,彻底,完全adj.直达的,直通的"
+  },
+  {
+   "w": "thorough",
+   "mean": "彻底的；十分的；周密的"
+  },
+  {
+   "w": "strip",
+   "mean": ""
+  },
+  {
+   "w": "strap",
+   "mean": "带子，皮带，金属带；鞭打v. 用带捆绑，用带固定；包扎；鞭打"
+  },
+  {
+   "w": "great",
+   "mean": "伟大的，重大的；极好的，好的；主要的n. 大师；大人物；伟 人们"
+  },
+  {
+   "w": "greet",
+   "mean": "欢迎，迎接；致敬，致意；映入眼帘n. (Greet)人名；(英)格里 特"
+  },
+  {
+   "w": "outlet",
+   "mean": "出口，排放孔；[电] 电源插座；销路；发泄的方法；批发商店"
+  },
+  {
+   "w": "outset",
+   "mean": "开始；开端"
+  },
+  {
+   "w": "stain",
+   "mean": "玷污；败坏；给…着色vi. 污染；被玷污；被染污n. 污点；瑕 疵；着色剂"
+  },
+  {
+   "w": "strain",
+   "mean": "n. 张力；拉紧；负担；扭伤；血缘vi. 拉紧；尽力vt. 拉紧；滥用；滤去；竭力n. (Strain)人名；(英)斯特兰n. （植物、动物的）品 种；种类"
+  },
+  {
+   "w": "wander",
+   "mean": "徘徊；漫步；迷路；离题vt. 游荡，漫游n. (Wander)人名；(英) 万德(女子教名)"
+  },
+  {
+   "w": "wonder",
+   "mean": "非凡的,奇妙的"
+  },
+  {
+   "w": "ponder",
+   "mean": "仔细考虑；衡量vi. 考虑；沉思n. (Ponder)人名；(英)庞德"
+  },
+  {
+   "w": "loyal",
+   "mean": "忠诚的，忠心的；忠贞的n. 效忠的臣民；忠实信徒n. (Loyal) 人名；(英、德、西、匈、法)洛亚尔"
+  },
+  {
+   "w": "royal",
+   "mean": "皇家的；盛大的；女王的；高贵的；第一流的n. 王室；王室成 员"
+  },
+  {
+   "w": "share",
+   "mean": "分享，共用；分配；有同样的感情（或经历）；分担n. 份，份 额；股份；责任，贡献n. (Share) （美）沙雷（人名）"
+  },
+  {
+   "w": "shear",
+   "mean": "剪（羊或其他动物的）毛；剪（头发）；（受剪切力作用而）断裂 n. 切变n. (Shear) （美）希尔（人名）"
+  },
+  {
+   "w": "sheer",
+   "mean": "绝对的；透明的；峻峭的；纯粹的adv. 完全；陡峭地vi. 偏航 vt. 使偏航；使急转向n. 偏航；透明薄织物"
+  },
+  {
+   "w": "latter",
+   "mean": "后者的；近来的；后面的；较后的n. （Latter）（英、德、 捷）拉特（人名）"
+  },
+  {
+   "w": "letter",
+   "mean": "信；字母，文字；证书；文学，学问；字面意义vt. 写字母于vi. 写印刷体字母n. （Letter）（美、英、巴西）莱特（人名）"
+  },
+  {
+   "w": "litter",
+   "mean": "n. 垃圾；轿，担架；一窝（动物的幼崽）；凌乱vt. 乱丢；给…垫褥草；把…弄得乱七八糟vi. 产仔；乱扔废弃物n. (Litter)人名；(匈 、德)利特"
+  },
+  {
+   "w": "liter",
+   "mean": "[计量] 公升（容量单位）n. (Liter)人名；(英)利特"
+  },
+  {
+   "w": "actor",
+   "mean": "男演员；行动者；作用物"
+  },
+  {
+   "w": "factor",
+   "mean": "因素；要素；[物] 因数；代理人vi. 做代理商vt. 把…作为因素 计入；代理经营；把…分解成n. (Factor)人名；(英)法克特"
+  },
+  {
+   "w": "banner",
+   "mean": "横幅图片的广告模式n. 旗帜，横幅,标语n. 人名(英、德、罗)班 纳"
+  },
+  {
+   "w": "manner",
+   "mean": "方式；习惯；种类；规矩；风俗n. (Manner)人名；(德、芬、瑞 典)曼纳"
+  },
+  {
+   "w": "exempt",
+   "mean": "被免除（责任或义务）的，获豁免的v. 免除，豁免n. 被免除义 务者（尤指被免税者）"
+  },
+  {
+   "w": "crude",
+   "mean": "粗糙的；天然的，未加工的；粗鲁的n. 原油；天然的物质"
+  },
+  {
+   "w": "cruel",
+   "mean": "残酷的，残忍的；使人痛苦的，让人受难的；无情的，严酷的"
+  },
+  {
+   "w": "present",
+   "mean": ""
+  },
+  {
+   "w": "prevent",
+   "mean": "预防，防止；阻止vi. 妨碍，阻止"
+  },
+  {
+   "w": "indication",
+   "mean": "指示，指出；迹象；象征"
+  },
+  {
+   "w": "indignation",
+   "mean": "愤慨；愤怒；义愤"
+  },
+  {
+   "w": "export",
+   "mean": "输出，出口；出口商品vi. 输出物资vt. 输出，出口"
+  },
+  {
+   "w": "retort",
+   "mean": "反驳，回嘴；蒸馏；在曲颈瓶里加热；（对侮辱或伤害）进行报复 n. 反驳，顶嘴；曲颈瓶，蒸馏瓶；蒸馏，干馏"
+  },
+  {
+   "w": "study",
+   "mean": "学习，研究；课题；书房；学问vt. 学习；考虑；攻读；细察vi. 研究；用功n. (Study)人名；(英)斯塔迪"
+  },
+  {
+   "w": "sturdy",
+   "mean": "坚定的；强健的；健全的n. 羊晕倒病n. (Sturdy)人名；(英)斯 特迪"
+  },
+  {
+   "w": "brake",
+   "mean": "刹车；阻碍（物）；敞篷四轮马车；纤维捣碎机；灌木丛；欧洲蕨 刹车；阻碍"
+  },
+  {
+   "w": "break",
+   "mean": ""
+  },
+  {
+   "w": "bleak",
+   "mean": "阴冷的；荒凉的，无遮蔽的；黯淡的，无希望的；冷酷的；单调 的"
+  },
+  {
+   "w": "barrel",
+   "mean": "桶； 一桶（的量）；枪管，炮管；（马等四足动物的）躯干v. 快 速移动；把……装入桶内n. (Barrel) （法、意）巴雷尔（人名）"
+  },
+  {
+   "w": "barren",
+   "mean": "贫瘠的；不生育的；无益的；沉闷无趣的；空洞的n. 荒地n. (Barren)人名；(西、英)巴伦"
+  },
+  {
+   "w": "blend",
+   "mean": "混合vi. 混合；协调n. 混合；掺合物"
+  },
+  {
+   "w": "blind",
+   "mean": "adj. 盲目的；瞎的adv. 盲目地；看不见地n. 掩饰，借口；百叶窗 vt. 使失明；使失去理智n. (Blind)人名；(法)布兰；(德、瑞典)布林德"
+  },
+  {
+   "w": "button",
+   "mean": "按钮；纽扣vt. 扣住；扣紧；在…上装纽扣vi. 扣住；装有纽扣； 扣上纽扣n. (Button)人名；(英)巴顿"
+  },
+  {
+   "w": "mutton",
+   "mean": "羊肉"
+  },
+  {
+   "w": "isolate",
+   "mean": ""
+  },
+  {
+   "w": "violate",
+   "mean": "违反；侵犯，妨碍；亵渎"
+  },
+  {
+   "w": "exclaim",
+   "mean": "呼喊，惊叫；大声叫嚷vt. 大声说出"
+  },
+  {
+   "w": "reclaim",
+   "mean": "开拓；回收再利用；改造某人，使某人悔改vi. 抗议，喊叫n. 改 造，感化；再生胶"
+  },
+  {
+   "w": "compromise",
+   "mean": "背（原则），达不到（标准）；（因行为不当）使陷入危险，名誉受损"
+  },
+  {
+   "w": "couch",
+   "mean": "睡椅，长沙发；床；卧榻vi. 蹲伏，埋伏；躺着vt. 使躺下；表 达；弯下n. (Couch)人名；(英)库奇"
+  },
+  {
+   "w": "touch",
+   "mean": "涉及,点缀,使接触,感动vi.触摸,接近,涉及,提到"
+  },
+  {
+   "w": "blush",
+   "mean": "脸红；感到惭愧n. 脸红；红色；羞愧vt. 红著脸表示；使成红色 n. (Blush)人名；(英)布拉什"
+  },
+  {
+   "w": "brush",
+   "mean": "刷子；画笔；毛笔；争吵；冲突；灌木丛地带；矮树丛；狐狸尾巴 vt. 刷；画；vi. 刷；擦过；掠过；（经过时）轻触"
+  },
+  {
+   "w": "compass",
+   "mean": "指南针，罗盘；圆规vt. 包围"
+  },
+  {
+   "w": "compose",
+   "mean": "构成；写作；使平静；排…的版vi. 组成；作曲；排字"
+  },
+  {
+   "w": "bunch",
+   "mean": "群；串；突出物vi. 隆起；打褶；形成一串vt. 使成一串；使打褶 n. (Bunch)人名；(英)邦奇"
+  },
+  {
+   "w": "shade",
+   "mean": "蔽,使阴暗,使渐变,微减 子；修面；口侥幸逃过，幸免；剃刀，刮刀"
+  },
+  {
+   "w": "lounge",
+   "mean": "休息室；闲逛；躺椅；（英）酒吧间vi. 闲逛；懒洋洋地躺卧；闲 混vt. 虚度光阴"
+  },
+  {
+   "w": "plunge",
+   "mean": "使突然地下落；猛插；骤降；陡峭地向下倾斜；颠簸；跳进； （使）陷入；栽种n. 突然跌落；（价格、数量等）骤降；投入；跳进；跳水，快速游泳"
+  },
+  {
+   "w": "mingle",
+   "mean": "混合；交往vt. 使混合；使相混n. (Mingle)人名；(加纳、英)明 格尔"
+  },
+  {
+   "w": "single",
+   "mean": "单一的；单身的；单程的n. 一个；单打；单程票vt. 选出vi. 击出一垒安打"
+  },
+  {
+   "w": "chapter",
+   "mean": "章，回；（俱乐部、协会等的）分会；人生或历史上的重要时期 vt. 把…分成章节"
+  },
+  {
+   "w": "charter",
+   "mean": "n. 宪章；执照；特许状；（法律或政策的）漏洞；（飞机、船等的）租用v. 包租；发给特许执照adj. 包租的n. (Charter) （美、英）查特（人名）"
+  },
+  {
+   "w": "despise",
+   "mean": "轻视，鄙视"
+  },
+  {
+   "w": "despite",
+   "mean": "即使，尽管n. （诗/文）侮辱，伤害；轻视，鄙视；憎恨vt. 废语故意使烦恼，故意伤害；古蔑视，轻蔑"
+  },
+  {
+   "w": "dispose",
+   "mean": "处理；处置；安排；使倾向于vi. 处理；安排；（能够）决定； 击败；杀死n. 处置；性情"
+  },
+  {
+   "w": "dispute",
+   "mean": "辩论；争吵；意见不同v. 辩论；对……进行质疑；争夺；抵抗 （进攻）"
+  },
+  {
+   "w": "bitter",
+   "mean": "adj. 苦的；痛苦的；尖刻的；充满仇恨的n. 苦味；苦啤酒adv. 激烈地；严寒刺骨地vt. 使变苦n. (Bitter)人名；(英、法、德、芬、捷 、匈)比特"
+  },
+  {
+   "w": "butter",
+   "mean": "黄油，奶油；像黄油的食品；奉承话v. 涂黄油于；讨好"
+  },
+  {
+   "w": "kettle",
+   "mean": "壶；[化工] 釜；罐；鼓n. (Kettle)人名；(英)凯特尔"
+  },
+  {
+   "w": "settle",
+   "mean": "解决；定居；沉淀；下陷vt. 解决；安排；使…定居n. 有背长椅 n. (Settle)人名；(英)塞特尔 话"
+  },
+  {
+   "w": "moral",
+   "mean": "道德的；精神上的；品性端正的n. 道德；寓意n. (Moral)人 名；(德、法、西、葡、土)莫拉尔"
+  },
+  {
+   "w": "mortal",
+   "mean": "凡人的；致死的；终有一死的；不共戴天的n. 人类，凡人n. (Mortal)人名；(法、葡)莫塔尔"
+  },
+  {
+   "w": "laughter",
+   "mean": "笑；笑声"
+  },
+  {
+   "w": "slaughter",
+   "mean": ""
+  },
+  {
+   "w": "entire",
+   "mean": "全部的，整个的；全体的n. (Entire)人名；(英)恩泰尔"
+  },
+  {
+   "w": "retire",
+   "mean": "退休；撤退；退却；（陪审团）退庭vt. 退休；离开；收回n. 退 休；退隐；退兵信号"
+  },
+  {
+   "w": "shriek",
+   "mean": "尖叫；尖声说；促人注意；（无生命的东西）发出尖锐刺耳声；明 显地不协调n. 尖声；尖锐的响声；感叹号（非正式）"
+  },
+  {
+   "w": "shrink",
+   "mean": ""
+  },
+  {
+   "w": "queen",
+   "mean": "女王，王后；（纸牌中的）皇后；（蜜蜂等的）蜂王vt. 使…成为 女王或王后vi. 做女王n. (Queen)人名；(英)奎因"
+  },
+  {
+   "w": "queer",
+   "mean": ""
+  },
+  {
+   "w": "queue",
+   "mean": "队列；长队；辫子vi. 排队；排队等候vt. 将…梳成辫子；使…排 队"
+  },
+  {
+   "w": "propel",
+   "mean": "推进；驱使；激励；驱策"
+  },
+  {
+   "w": "proper",
+   "mean": "适当的；本身的；特有的；正派的adv. 完全地n. (Proper)人 名；(英、德)普罗珀"
+  },
+  {
+   "w": "beard",
+   "mean": ""
+  },
+  {
+   "w": "bread",
+   "mean": "面包；生计vt. 在…上洒面包屑"
+  },
+  {
+   "w": "dominant",
+   "mean": "显性的；占优势的；支配的，统治的n. 显性"
+  },
+  {
+   "w": "dominate",
+   "mean": "控制；支配；占优势；在…中占主要地位vi. 占优势；处于支配 地位"
+  },
+  {
+   "w": "nominate",
+   "mean": "推荐；提名；任命；指定"
+  },
+  {
+   "w": "lumber",
+   "mean": "伐木,喧闹地向前走,笨重地行动"
+  },
+  {
+   "w": "number",
+   "mean": "数；（杂志等的）期；号码；数字；算术vi. 计入；总数达到vt. 编号；计入；数…的数目；使为数有限"
+  },
+  {
+   "w": "ballet",
+   "mean": "芭蕾舞，芭蕾舞曲，芭蕾舞剧；芭蕾舞团；芭蕾式交流n. (Ballet) （法、美）巴莱（人名）"
+  },
+  {
+   "w": "bullet",
+   "mean": "子弹；只选某党全部候选人的投票；豆子vi. 射出；迅速行进n. (Bullet)人名；(法)比莱"
+  },
+  {
+   "w": "annoy",
+   "mean": "骚扰；惹恼；打搅vi. 惹恼；令人讨厌；打搅n. 烦恼（等于 annoyance）"
+  },
+  {
+   "w": "alloy",
+   "mean": "合金v. 把……铸成合金；使……减低成色n. (Alloy) （美、法、 英、巴、加）阿洛伊（人名）"
+  },
+  {
+   "w": "allow",
+   "mean": "允许；给予；认可vi. 容许；考虑"
+  },
+  {
+   "w": "field",
+   "mean": "n.原野,旷野,领域,(一块)田地,牧场,域,战场,运动场vt.把(谷物等)暴晒于场上,使上场vi.担任场外队员adj.田间的,野生的,野外的,田的 扫描场"
+  },
+  {
+   "w": "yield",
+   "mean": "出产（产品或作物）；产出（效果、收益等）；生息；屈服；放弃；停止争论；给（车辆）让路；（在外力、重压等下）屈曲n. 产量；利润，红利率"
+  },
+  {
+   "w": "fence",
+   "mean": "栅栏；围墙；剑术vt. 防护；用篱笆围住；练习剑术vi. 击剑；搪 塞；围以栅栏；跳过栅栏"
+  },
+  {
+   "w": "hence",
+   "mean": "因此；今后"
+  },
+  {
+   "w": "slice",
+   "mean": "薄片；部分；菜刀，火铲vt. 切下；把…分成部分；将…切成薄片 切开；割破"
+  },
+  {
+   "w": "solid",
+   "mean": "固体的；可靠的；立体的；结实的；一致的n. 固体；立方体n. (Solid)人名；(瑞典)索利德"
+  },
+  {
+   "w": "eternal",
+   "mean": "永恒的；不朽的"
+  },
+  {
+   "w": "external",
+   "mean": "外部的；表面的；[药] 外用的；外国的；外面的n. 外部；外 观；外面"
+  },
+  {
+   "w": "ladder",
+   "mean": "阶梯；途径；梯状物vi. 成名；发迹vt. 在……上装设梯子"
+  },
+  {
+   "w": "feast",
+   "mean": "筵席，宴会；（感官）享受；节日v. 尽情享用，饱餐；宴请；赴 宴"
+  },
+  {
+   "w": "least",
+   "mean": "最小的；最少的（little的最高级）adv. 最小；最少n. 最小； 最少"
+  },
+  {
+   "w": "intentional",
+   "mean": "故意的；蓄意的；策划的 (International) 共产国际（组织）"
+  },
+  {
+   "w": "polar",
+   "mean": "极地的；两极的；正好相反的n. 极面；极线n. (Polar)人名； (德、西)波拉尔"
+  },
+  {
+   "w": "solar",
+   "mean": "太阳的；日光的；利用太阳光的；与太阳相关的n. 日光浴室n. （Solar）（法、英、意、西、塞、捷）索拉尔（人名）"
+  },
+  {
+   "w": "brief",
+   "mean": "简短的，简洁的；短暂的，草率的n. 摘要，简报；概要，诉书 vt. 简报，摘要；作…的提要n. （Brief）（英）布里夫（人名）"
+  },
+  {
+   "w": "grief",
+   "mean": "悲痛；忧伤；不幸"
+  },
+  {
+   "w": "coarse",
+   "mean": "粗糙的；粗俗的；下等的"
+  },
+  {
+   "w": "course",
+   "mean": "科目；课程；过程；进程；道路；路线，航向；一道菜vt. 追赶； 跑过vi. 指引航线；快跑"
+  },
+  {
+   "w": "perception",
+   "mean": "认识能力；知觉，感觉；洞察力；看法；获取"
+  },
+  {
+   "w": "perfection",
+   "mean": "完善；完美"
+  },
+  {
+   "w": "liberal",
+   "mean": "自由主义的；慷慨的；不拘泥的；宽大的n. 自由主义者n. (Liberal)人名；(葡)利贝拉尔"
+  },
+  {
+   "w": "literal",
+   "mean": "文字的；逐字的；无夸张的 vi. 连续重击，猛击n. (Pound)人名；(英)庞德"
+  },
+  {
+   "w": "round",
+   "mean": "n.圆,圆形物,巡回,一轮;adj.圆的,丰满的,大概的,完全的,率直 的;prep.围着,附近,绕过,在...周围;vt.弄圆,使成圆形,绕行,完成,四舍五入vi.变圆,发胖,环行,拐弯,进展;adv.围绕着,循环地,在周围,迂回地,朝反方向,挨个"
+  },
+  {
+   "w": "sound",
+   "mean": "n.声音,语音,噪音,吵闹,海峡,听力范围,探条adj.健全的,可靠的,合理的,有效彻底的,健康的adv.彻底地,充分地vi.发出声音,回响,测深,听起来vt.使发声,宣告,听诊,测...深,试探"
+  },
+  {
+   "w": "wound",
+   "mean": "创伤，伤口vt. 使受伤vi. 受伤，伤害"
+  },
+  {
+   "w": "throne",
+   "mean": "王座；君主；王权vi. 登上王座vt. 使登王位n. (Throne)人名； (瑞典)特罗内；(英)特罗恩"
+  },
+  {
+   "w": "throng",
+   "mean": "人群；众多vt. 群集；挤满vi. 蜂拥而至；群集adj. 拥挤的"
+  },
+  {
+   "w": "sweet",
+   "mean": "甜的；悦耳的；芳香的；亲切的n. 糖果；乐趣；芳香；宝贝 （俚）酷毙了n. (Sweet)人名；(英)斯威特"
+  },
+  {
+   "w": "humanity",
+   "mean": "人类；人道；仁慈；人文学科"
+  },
+  {
+   "w": "humidity",
+   "mean": "[气象] 湿度；湿气"
+  },
+  {
+   "w": "slack",
+   "mean": "n.松弛,静止,淡季,闲散,家常裤adj.松弛的,不流畅的,疏忽的,软弱 的,漏水的,呆滞的,懒散的adv.马虎地,缓慢地vt.使松弛,使缓慢,马虎从事vi.松懈,减弱,松驰"
+  },
+  {
+   "w": "snack",
+   "mean": "小吃，点心；快餐；易办到的事，小事一桩v. 吃点心（或快餐、 小吃）"
+  },
+  {
+   "w": "expel",
+   "mean": "驱逐；开除"
+  },
+  {
+   "w": "rebel",
+   "mean": "反叛,反抗,叛乱"
+  },
+  {
+   "w": "repel",
+   "mean": "击退；抵制；使厌恶；使不愉快"
+  },
+  {
+   "w": "launch",
+   "mean": "发射（导弹、火箭等）；发起，发动；使……下水；开始；起飞n. 发射；发行，投放市场；下水；汽艇"
+  },
+  {
+   "w": "lunch",
+   "mean": "午餐vt. 吃午餐；供给午餐vi. 吃午餐；供给午餐"
+  },
+  {
+   "w": "naive",
+   "mean": "天真的,幼稚的"
+  },
+  {
+   "w": "native",
+   "mean": "本国的；土著的；天然的；与生俱来的；天赋的n. 本地人；土 产；当地居民"
+  },
+  {
+   "w": "humble",
+   "mean": "谦逊的；简陋的；（级别或地位）低下的；不大的vt. 使谦恭； 轻松打败（尤指强大的对手）；低声下气"
+  },
+  {
+   "w": "stumble",
+   "mean": "踌躇，蹒跚；失足；犯错vt. 使…困惑；使…绊倒n. 绊倒；蹒跚 而行"
+  },
+  {
+   "w": "tumble",
+   "mean": "摔倒；倒塌；滚动；打滚；仓惶地行动vt. 使摔倒；使滚翻；弄乱n. 跌倒；翻筋斗；跌跤[ 过去式tumbled 过去分词tumbled 现在分词tumbling ]"
+  },
+  {
+   "w": "pierce",
+   "mean": "透，刺破；突破n. 穿孔"
+  },
+  {
+   "w": "fierce",
+   "mean": "凶猛的；猛烈的；暴躁的n. （Fierce）（英）菲尔斯（人名）"
+  },
+  {
+   "w": "render",
+   "mean": "粉刷,打底"
+  },
+  {
+   "w": "tender",
+   "mean": ""
+  },
+  {
+   "w": "elastic",
+   "mean": "有弹性的；灵活的；易伸缩的n. 松紧带；橡皮圈"
+  },
+  {
+   "w": "plastic",
+   "mean": "n. 塑料；塑料学；非正式信用卡adj. 塑料制的；人造的，不自然 的；（物质、材料）可塑的；产生立体感的；塑性的；有创造力的；适应环境变化的"
+  },
+  {
+   "w": "reflection",
+   "mean": "反射；沉思；映象"
+  },
+  {
+   "w": "reflexion",
+   "mean": "反射；沉思；映象"
+  },
+  {
+   "w": "carve",
+   "mean": "雕刻；切开；开创vi. 切开；做雕刻工作n. (Carve)人名；(西、 瑞典)卡韦"
+  },
+  {
+   "w": "curve",
+   "mean": "曲线；弯曲；曲线球；曲线图表vt. 弯；使弯曲vi. 成曲形adj. 弯曲的；曲线形的"
+  },
+  {
+   "w": "steep",
+   "mean": "陡峭的；不合理的；夸大的；急剧升降的vt. 泡；浸；使…充满 vi. 泡；沉浸n. 峭壁；浸渍"
+  },
+  {
+   "w": "procession",
+   "mean": "队伍，行列；一列，一排；列队行进vi. 列队行进vt. 沿著……行 进"
+  },
+  {
+   "w": "profession",
+   "mean": "职业，专业；声明，宣布，表白"
+  },
+  {
+   "w": "quarrel",
+   "mean": "吵架，口角；反目，失和；争吵（或抱怨）的原因；方头凿，方头 投掷物；方镞箭v. 吵架，争论；反对；挑剔；抱怨"
+  },
+  {
+   "w": "quarter",
+   "mean": "四分之一；地区；季度；一刻钟；两角五分；节vi. 住宿；驻扎 vt. 将…四等分；供某人住宿num. 四分之一"
+  },
+  {
+   "w": "divide",
+   "mean": "（使）分开，分成；分配，分担；分隔；（道路）分叉；使产生分 歧；（数）除，除以n. 分歧，差异；分水岭；界限"
+  },
+  {
+   "w": "divine",
+   "mean": "adj. 神圣的；非凡的；天赐的；极好的vt. 占卜；预言；用占卜勘探 vi. 占卜；预言；使用占卜勘探矿n. 牧师；神学家n. (Divine)人名；(英)迪万"
+  },
+  {
+   "w": "follow",
+   "mean": "跟随；遵循；追求；密切注意，注视；注意；倾听vi. 跟随；接 着n. 跟随；追随"
+  },
+  {
+   "w": "hollow",
+   "mean": "adj. 空的；中空的，空腹的；凹的；虚伪的n. 洞；山谷；窟窿vt.使成为空洞vi. 形成空洞adv. 彻底地；无用地n. (Hollow)人名； (英)霍洛"
+  },
+  {
+   "w": "expect",
+   "mean": "期望；指望；认为；预料vi. 期待；预期"
+  },
+  {
+   "w": "expert",
+   "mean": "专家；行家；能手adj. 熟练的；内行的；老练的v. 当专家n. （Expert）（法、印、俄、罗、巴、荷）埃克斯佩（人名）"
+  },
+  {
+   "w": "exert",
+   "mean": "运用，发挥；施以影响"
+  },
+  {
+   "w": "application",
+   "mean": "应用；申请；应用程序；敷用；（对事物、学习等）投入"
+  },
+  {
+   "w": "implication",
+   "mean": "含义；暗示；牵连，卷入；可能的结果，影响"
+  },
+  {
+   "w": "board",
+   "mean": "董事会；木板；甲板；膳食vt. 上（飞机、车、船等）；用板盖 上；给提供膳宿vi. 寄宿n. (Board)人名；(英、西)博德"
+  },
+  {
+   "w": "broad",
+   "mean": "宽的，辽阔的；显著的；大概的n. 宽阔部分adv. 宽阔地n. (Broad)人名；(英、德)布罗德"
+  },
+  {
+   "w": "blank",
+   "mean": "表格"
+  },
+  {
+   "w": "flank",
+   "mean": "n. 侧面；侧翼；侧腹vt. 守侧面；位于…的侧面；攻击侧面vi. 侧面与…相接adv. 在左右两边n. (Flank)人名；(瑞典、匈)弗兰克；(法)弗朗克"
+  },
+  {
+   "w": "frank",
+   "mean": "坦白的，直率的；老实的n. 免费邮寄特权vt. 免费邮寄n. （Frank）弗兰克（人名）"
+  },
+  {
+   "w": "assemble",
+   "mean": "集合，聚集；装配；收集vi. 集合，聚集"
+  },
+  {
+   "w": "resemble",
+   "mean": "类似，像"
+  },
+  {
+   "w": "culminate",
+   "mean": "到绝顶；达到高潮；达到顶点vt. 使结束；使达到高潮"
+  },
+  {
+   "w": "cultivate",
+   "mean": "培养；陶冶；耕作"
+  },
+  {
+   "w": "finger",
+   "mean": "手指；指针，指状物vt. 伸出；用手指拨弄vi. 用指触摸；拨弄n. (Finger)人名；(英、德、捷)芬格；(俄)芬格尔"
+  },
+  {
+   "w": "linger",
+   "mean": "徘徊；苟延残喘；磨蹭vt. 消磨；缓慢度过n. (Linger)人名； (德、捷、瑞典)林格；(法)兰热"
+  },
+  {
+   "w": "singer",
+   "mean": "歌手，歌唱家n. （Singer）（美）桑热（人名）"
+  },
+  {
+   "w": "twinkle",
+   "mean": "闪烁；（眼睛）闪亮，闪闪发光；发亮；轻快移动n. （眼睛的） 闪亮；欣喜的神情；闪烁"
+  },
+  {
+   "w": "wrinkle",
+   "mean": "皱纹vi. 起皱vt. 使起皱纹"
+  },
+  {
+   "w": "properly",
+   "mean": "适当地；正确地；恰当地"
+  },
+  {
+   "w": "property",
+   "mean": "性质，性能；财产；所有权"
+  },
+  {
+   "w": "steal",
+   "mean": "剽窃；偷偷地做；偷窃vi. 窃取；偷偷地行动；偷垒n. 偷窃；便 宜货；偷垒；断球"
+  },
+  {
+   "w": "steel",
+   "mean": "钢铁；钢制品；坚固vt. 钢化；使冷酷adj. 钢制的；钢铁业的； 坚强的n. （Steel）（德）施特尔；（英）斯蒂尔（人名）"
+  },
+  {
+   "w": "steer",
+   "mean": "控制，引导；驾驶vi. 驾驶，掌舵；行驶n. 阉牛n. (Steer)人 名；(英)斯蒂尔；(德、匈)施特尔"
+  },
+  {
+   "w": "abound",
+   "mean": "大量存在bound 被束缚的"
+  },
+  {
+   "w": "ache",
+   "mean": "疼痛"
+  },
+  {
+   "w": "acre",
+   "mean": "英亩"
+  },
+  {
+   "w": "action",
+   "mean": "行动 ，行为auction 拍卖"
+  },
+  {
+   "w": "adept",
+   "mean": "熟练的 ，擅长的advice 建议 ，忠告"
+  },
+  {
+   "w": "alien",
+   "mean": "外星人 ，陌生的align 对齐 ，调整"
+  },
+  {
+   "w": "alone",
+   "mean": "独自的lonely 孤独的along 沿着"
+  },
+  {
+   "w": "aloud",
+   "mean": "大声地loud 大声的  lord 主 ，领主altitude 高度 latitude 纬度attitude 态度"
+  },
+  {
+   "w": "analyse",
+   "mean": "分析"
+  },
+  {
+   "w": "analysis",
+   "mean": "分析"
+  },
+  {
+   "w": "angry",
+   "mean": "生气"
+  },
+  {
+   "w": "ant",
+   "mean": "蚂蚁"
+  },
+  {
+   "w": "aunt",
+   "mean": "姑妈 ，阿姨"
+  },
+  {
+   "w": "appal",
+   "mean": "使惊恐"
+  },
+  {
+   "w": "arena",
+   "mean": "竞技场"
+  },
+  {
+   "w": "arise",
+   "mean": "出现 ，产生raise 升起 ，举起rise 上升 ，升起"
+  },
+  {
+   "w": "assembly",
+   "mean": "装配"
+  },
+  {
+   "w": "awake",
+   "mean": "醒着的"
+  },
+  {
+   "w": "wake",
+   "mean": "唤醒 ，醒来"
+  },
+  {
+   "w": "aware",
+   "mean": "意识到"
+  },
+  {
+   "w": "away",
+   "mean": "离开"
+  },
+  {
+   "w": "way",
+   "mean": "方式 ，途径awe 敬畏"
+  },
+  {
+   "w": "owe",
+   "mean": "欠 ，归功于back 后方 ，背部bark 树皮 ，吠叫"
+  },
+  {
+   "w": "bad",
+   "mean": "坏的"
+  },
+  {
+   "w": "band",
+   "mean": "乐队 ，带子"
+  },
+  {
+   "w": "bend",
+   "mean": "弯曲"
+  },
+  {
+   "w": "beg",
+   "mean": "恳求ban 禁止"
+  },
+  {
+   "w": "bang",
+   "mean": "猛击bail 保释"
+  },
+  {
+   "w": "hail",
+   "mean": "冰雹 ，致敬rail 铁轨 ，栏杆sail 帆 ，航行"
+  },
+  {
+   "w": "nail",
+   "mean": "钉子mail  邮件"
+  },
+  {
+   "w": "ballot",
+   "mean": "投票 ，选票"
+  },
+  {
+   "w": "barn",
+   "mean": "谷仓"
+  },
+  {
+   "w": "born",
+   "mean": "出生的"
+  },
+  {
+   "w": "hatch",
+   "mean": "孵化beach 海滩"
+  },
+  {
+   "w": "breach",
+   "mean": "违反 ，破裂broad 宽阔的"
+  },
+  {
+   "w": "boast",
+   "mean": "自夸 ，夸耀breast 乳房 ，胸部"
+  },
+  {
+   "w": "bat",
+   "mean": "球棒 ，蝙蝠"
+  },
+  {
+   "w": "bet",
+   "mean": "打赌"
+  },
+  {
+   "w": "billion",
+   "mean": "十亿"
+  },
+  {
+   "w": "million",
+   "mean": "百万"
+  },
+  {
+   "w": "site",
+   "mean": "场所 ，地点  cite 引用 ，举例  blade 刀片 ，叶片blaze 燃烧 ，闪耀"
+  },
+  {
+   "w": "clue",
+   "mean": "线索"
+  },
+  {
+   "w": "bolt",
+   "mean": "螺栓 ，逃跑bold 大胆的"
+  },
+  {
+   "w": "bald",
+   "mean": "秃头的bomb 炸弹"
+  },
+  {
+   "w": "boom",
+   "mean": "繁荣 ，发展迅速broom 扫帚"
+  },
+  {
+   "w": "loom",
+   "mean": "织布机，若隐若现doom 厄运 ，毁灭"
+  },
+  {
+   "w": "bother",
+   "mean": "打扰 ，烦恼brother 兄弟"
+  },
+  {
+   "w": "bowel",
+   "mean": "肠道"
+  },
+  {
+   "w": "brand",
+   "mean": "品牌 ，商标"
+  },
+  {
+   "w": "tribe",
+   "mean": "部落 ，族群bride 新娘"
+  },
+  {
+   "w": "brick",
+   "mean": "砖块"
+  },
+  {
+   "w": "brisk",
+   "mean": "敏捷的 ，活泼的bridge 桥梁"
+  },
+  {
+   "w": "fright",
+   "mean": "恐惧"
+  },
+  {
+   "w": "rug",
+   "mean": "小地毯"
+  },
+  {
+   "w": "tug",
+   "mean": "拖 ，用力拉"
+  },
+  {
+   "w": "bulb",
+   "mean": "灯泡"
+  },
+  {
+   "w": "bulk",
+   "mean": "大量 ，体积bump 撞击"
+  },
+  {
+   "w": "dump",
+   "mean": "倾倒 ，垃圾场bunch 一束"
+  },
+  {
+   "w": "bury",
+   "mean": "埋葬"
+  },
+  {
+   "w": "busy",
+   "mean": "忙碌的"
+  },
+  {
+   "w": "cape",
+   "mean": "披肩 ，岬"
+  },
+  {
+   "w": "cave",
+   "mean": "洞穴  cancel 取消"
+  },
+  {
+   "w": "card",
+   "mean": "卡片"
+  },
+  {
+   "w": "cord",
+   "mean": "绳子 ，线缆cart 手推车"
+  },
+  {
+   "w": "crust",
+   "mean": "外壳 ，面包皮"
+  },
+  {
+   "w": "certify",
+   "mean": "证明 ，确认rectify 纠正 ，修正"
+  },
+  {
+   "w": "chain",
+   "mean": "链条"
+  },
+  {
+   "w": "chin",
+   "mean": "下巴"
+  },
+  {
+   "w": "chart",
+   "mean": "图表"
+  },
+  {
+   "w": "chat",
+   "mean": "聊天"
+  },
+  {
+   "w": "chef",
+   "mean": "厨师"
+  },
+  {
+   "w": "chip",
+   "mean": "芯片 ，碎片clip 夹子 ，剪辑"
+  },
+  {
+   "w": "clap",
+   "mean": "鼓掌"
+  },
+  {
+   "w": "clasp",
+   "mean": "扣紧 ，扣住"
+  },
+  {
+   "w": "claw",
+   "mean": "爪子"
+  },
+  {
+   "w": "flaw",
+   "mean": "缺陷 ，瑕疵"
+  },
+  {
+   "w": "coach",
+   "mean": "教练 ，长途汽车couch 长沙发"
+  },
+  {
+   "w": "coal",
+   "mean": "煤炭"
+  },
+  {
+   "w": "coil",
+   "mean": "盘绕"
+  },
+  {
+   "w": "roast",
+   "mean": "烤肉"
+  },
+  {
+   "w": "coin",
+   "mean": "硬币"
+  },
+  {
+   "w": "corn",
+   "mean": "玉米"
+  },
+  {
+   "w": "comic",
+   "mean": "滑稽的 ，喜剧的cosmic 宇宙的"
+  },
+  {
+   "w": "compete",
+   "mean": "竞争"
+  },
+  {
+   "w": "complete",
+   "mean": "完成"
+  },
+  {
+   "w": "conservation",
+   "mean": "保护"
+  },
+  {
+   "w": "conversation",
+   "mean": "对话  contact 联系 ，接触contract 合同 ，收缩"
+  },
+  {
+   "w": "contingent",
+   "mean": "依情况定的converge 趋于一致"
+  },
+  {
+   "w": "convert",
+   "mean": "转变 ，改变信仰"
+  },
+  {
+   "w": "crack",
+   "mean": "裂缝 ，破裂  track 轨道 ，追踪  crew 全体工作人员"
+  },
+  {
+   "w": "crow",
+   "mean": "乌鸦"
+  },
+  {
+   "w": "cube",
+   "mean": "立方体"
+  },
+  {
+   "w": "tube",
+   "mean": "管子"
+  },
+  {
+   "w": "cue",
+   "mean": "暗示 ，提示cure 治疗"
+  },
+  {
+   "w": "curb",
+   "mean": "抑制 ，控制"
+  },
+  {
+   "w": "curl",
+   "mean": "卷曲"
+  },
+  {
+   "w": "daughter",
+   "mean": "女儿"
+  },
+  {
+   "w": "deadline",
+   "mean": "最后期限headline 新闻标题"
+  },
+  {
+   "w": "death",
+   "mean": "死亡"
+  },
+  {
+   "w": "depth",
+   "mean": "深度"
+  },
+  {
+   "w": "debt",
+   "mean": "债务"
+  },
+  {
+   "w": "debut",
+   "mean": "首次亮相"
+  },
+  {
+   "w": "dock",
+   "mean": "码头"
+  },
+  {
+   "w": "deduct",
+   "mean": "扣除"
+  },
+  {
+   "w": "conduct",
+   "mean": "行为 ，指导defeat 打败 ，战胜 defect 缺点 ，缺陷  defer 推迟 ，延期"
+  },
+  {
+   "w": "refer",
+   "mean": "参考 ，提及prefer 更喜欢"
+  },
+  {
+   "w": "deny",
+   "mean": "否认 ，拒绝"
+  },
+  {
+   "w": "delete",
+   "mean": "删除"
+  },
+  {
+   "w": "deplete",
+   "mean": "耗尽 ，枯竭"
+  },
+  {
+   "w": "deprive",
+   "mean": "剥夺 ，使丧失derive 获得 ，得到"
+  },
+  {
+   "w": "disguise",
+   "mean": "伪装 ，掩饰despise 鄙视 ，蔑视"
+  },
+  {
+   "w": "dew",
+   "mean": "露水  sew 缝纫  dial 拨号盘"
+  },
+  {
+   "w": "dual",
+   "mean": "双重的 ，双向的dive 潜水"
+  },
+  {
+   "w": "dove",
+   "mean": "鸽子（过去式） die 死亡"
+  },
+  {
+   "w": "diet",
+   "mean": "饮食 ，节食dip 浸泡 ，蘸"
+  },
+  {
+   "w": "tip",
+   "mean": "尖端 ，小费rip 撕裂"
+  },
+  {
+   "w": "lip",
+   "mean": "嘴唇"
+  },
+  {
+   "w": "sip",
+   "mean": "小口喝"
+  },
+  {
+   "w": "discreet",
+   "mean": "谨慎的，小心的discrete 离散的，分离的distract 分散注意力"
+  },
+  {
+   "w": "roll",
+   "mean": "滚动 ，卷起"
+  },
+  {
+   "w": "toll",
+   "mean": "过路费"
+  },
+  {
+   "w": "dull",
+   "mean": "钝的 ，乏味的"
+  },
+  {
+   "w": "dose",
+   "mean": "剂量 ，一剂hose 水管 ，软管dot 点 ，小圆点"
+  },
+  {
+   "w": "rot",
+   "mean": "腐烂 ，腐朽"
+  },
+  {
+   "w": "down",
+   "mean": "向下 ，下降gown 长袍 ，礼服town 小镇"
+  },
+  {
+   "w": "drag",
+   "mean": "拖 ，拉"
+  },
+  {
+   "w": "drug",
+   "mean": "药物 ，毒品"
+  },
+  {
+   "w": "drone",
+   "mean": "无人机"
+  },
+  {
+   "w": "prone",
+   "mean": "易于 ，俯卧的dumb  哑的 ，无言的numb 麻木的"
+  },
+  {
+   "w": "dust",
+   "mean": "灰尘"
+  },
+  {
+   "w": "rust",
+   "mean": "生锈"
+  },
+  {
+   "w": "eye",
+   "mean": "眼睛"
+  },
+  {
+   "w": "ease",
+   "mean": "缓解 ，容易erase 擦掉 ，抹去"
+  },
+  {
+   "w": "employee",
+   "mean": "雇员"
+  },
+  {
+   "w": "employer",
+   "mean": "雇主"
+  },
+  {
+   "w": "enquire",
+   "mean": "询问 ，打听  require 需要 ，要求  evacuate 疏散 ，撤离evaluate 评估 ，评价even 平坦的 ，偶数的oven 烤箱"
+  },
+  {
+   "w": "excel",
+   "mean": "优秀 ，胜过"
+  },
+  {
+   "w": "exist",
+   "mean": "存在"
+  },
+  {
+   "w": "exit",
+   "mean": "退出 ，离开"
+  },
+  {
+   "w": "explore",
+   "mean": "探索 ，探险extend 扩展 ，延伸extent 程度 ，范围"
+  },
+  {
+   "w": "fate",
+   "mean": "命运"
+  },
+  {
+   "w": "fade",
+   "mean": "褪色 ，逐渐消失fake 假的 ，伪造的"
+  },
+  {
+   "w": "paint",
+   "mean": "涂漆 ，绘画"
+  },
+  {
+   "w": "fill",
+   "mean": "填满 ，充实"
+  },
+  {
+   "w": "full",
+   "mean": "满的"
+  },
+  {
+   "w": "farmer",
+   "mean": "农民"
+  },
+  {
+   "w": "former",
+   "mean": "以前的 ，前者farther 更远的"
+  },
+  {
+   "w": "father",
+   "mean": "父亲"
+  },
+  {
+   "w": "further",
+   "mean": "更远的"
+  },
+  {
+   "w": "fax",
+   "mean": "传真"
+  },
+  {
+   "w": "rear",
+   "mean": "后面 ，后部gear 齿轮"
+  },
+  {
+   "w": "Shark",
+   "mean": "鲨鱼"
+  },
+  {
+   "w": "Sharp",
+   "mean": "锋利"
+  },
+  {
+   "w": "Stimulation",
+   "mean": "刺激"
+  },
+  {
+   "w": "Simulation",
+   "mean": "模拟"
+  },
+  {
+   "w": "Hate",
+   "mean": "伤害，憎恨"
+  },
+  {
+   "w": "Hat",
+   "mean": "帽子"
+  }
+ ]
+}

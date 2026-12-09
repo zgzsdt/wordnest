@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}登录 · 词巢 WordNest{% endblock %}
+{% block content %}
+<div class="auth">
+  <div class="auth-brand">
+    <span class="logo">W</span>
+    <h1>词巢 WordNest</h1>
+    <p>考研词汇 · 词群学习系统<br>一词多义拆到义项，一义多词挂到义项，词根词缀预先算好关联。</p>
+    <div class="auth-points">
+      <div><i>5.6k</i>词条 / 5.7k 义项，全部落在 SQLite 外键上</div>
+      <div><i>A-Z</i>服务端分页，接口按页取数不再整库下发</div>
+      <div><i>6</i>类关联：义项 · 近义 · 搭配 · 词根 · 形近 · 文章</div>
+    </div>
+  </div>
+  <div class="auth-form">
+    <h2>登录</h2>
+    <p class="sub">进入你的单词本与学习记录</p>
+    {% with msgs = get_flashed_messages(with_categories=true) %}
+      {% for cat, msg in msgs %}
+        <div class="flash flash-{{ 'ok' if cat == 'ok' else ('warn' if cat == 'warn' else 'err') }}">{{ msg }}</div>
+      {% endfor %}
+    {% endwith %}
+    <form method="post" action="{{ url_for('login') }}">
+      <div class="field">
+        <label>用户名 / 学号</label>
+        <input type="text" name="username" placeholder="请输入用户名" required autofocus>
+      </div>
+      <div class="field">
+        <label>密码</label>
+        <input type="password" name="password" placeholder="请输入密码" required>
+      </div>
+      <button type="submit" class="btn primary">登 录</button>
+    </form>
+    <p class="switch">还没有账号？<a href="{{ url_for('register') }}">立即注册</a></p>
+    <div class="demo-hint">演示账号：<b>26101720725</b> / <b>26101720725</b>（王一然）<br>其他账号：wangyiran、wangrui、tianyuan… 密码均为 <b>123456</b></div>
+    <a class="btn" style="margin-top:10px" href="{{ url_for('demo_login') }}">一键进入演示账号</a>
+  </div>
+</div>
+{% endblock %}

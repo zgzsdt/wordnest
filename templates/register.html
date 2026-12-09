@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}注册 · 词巢 WordNest{% endblock %}
+{% block content %}
+<div class="auth">
+  <div class="auth-brand">
+    <span class="logo">W</span>
+    <h1>创建账号</h1>
+    <p>注册后即拥有一份独立的单词本、学习流水与训练记录，每个人的数据通过 user_id 关联，互不影响。</p>
+    <div class="auth-points">
+      <div><i>1</i>账号体系：users → user_words → study_logs</div>
+      <div><i>2</i>学习记录按天聚合，自动生成打卡热力图</div>
+      <div><i>3</i>密码使用 Werkzeug 加盐哈希存储</div>
+    </div>
+  </div>
+  <div class="auth-form">
+    <h2>注册</h2>
+    <p class="sub">用户名 2~20 位，密码至少 6 位</p>
+    {% with msgs = get_flashed_messages(with_categories=true) %}
+      {% for cat, msg in msgs %}
+        <div class="flash flash-{{ 'ok' if cat == 'ok' else ('warn' if cat == 'warn' else 'err') }}">{{ msg }}</div>
+      {% endfor %}
+    {% endwith %}
+    <form method="post" action="{{ url_for('register') }}">
+      <div class="field">
+        <label>用户名</label>
+        <input type="text" name="username" placeholder="2~20 个字符" required autofocus>
+      </div>
+      <div class="field">
+        <label>昵称（可选）</label>
+        <input type="text" name="nickname" placeholder="在一起背排行榜里显示">
+      </div>
+      <div class="field">
+        <label>密码</label>
+        <input type="password" name="password" placeholder="至少 6 位" required>
+      </div>
+      <div class="field">
+        <label>确认密码</label>
+        <input type="password" name="confirm" placeholder="再输一遍密码" required>
+      </div>
+      <button type="submit" class="btn primary">注 册</button>
+    </form>
+    <p class="switch">已有账号？<a href="{{ url_for('login') }}">去登录</a></p>
+  </div>
+</div>
+{% endblock %}

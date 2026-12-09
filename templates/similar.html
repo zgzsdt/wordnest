@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}形近易混词 · 英语单词学习系统{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h2>形近易混词</h2>
+    <p class="sub">共 {{ groups|length }} 组形近词{% if q %}（搜索“{{ q }}”命中）{% else %}；另有 {{ n_extra_total }} 条补充词条，搜索可查{% endif %}</p>
+  </div>
+  <form class="search" method="get" action="{{ url_for('similar') }}">
+    <input type="text" name="q" value="{{ q }}" placeholder="搜词 / 释义，如 principal">
+    <button class="btn btn-primary" type="submit">搜索</button>
+    {% if q %}<a class="btn btn-ghost" href="{{ url_for('similar') }}">清空</a>{% endif %}
+  </form>
+</div>
+
+{% if groups %}
+<div class="sim-grid">
+  {% for g in groups %}
+  <div class="sim-card">
+    <div class="sim-head">
+      {% for w in words[g['id']] %}
+      <span class="sim-word">{{ w['word'] }}</span>
+      {% endfor %}
+    </div>
+    <div class="sim-body">
+      {% for w in words[g['id']] %}
+      <div class="sim-row">
+        <span class="sim-w">{{ w['word'] }}</span>
+        <span class="sim-phon">{{ w['phonetic'] }}</span>
+        {% if w['pos'] %}<span class="pos-tag">{{ w['pos'] }}</span>{% endif %}
+        <span class="sim-mean">{{ w['meaning'] }}</span>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% else %}
+<div class="empty"><p>📭 没有匹配的形近词组</p></div>
+{% endif %}
+
+{% if q and extras %}
+<div class="extra-block">
+  <h3>补充词条（匹配 {{ extras|length }} 条）</h3>
+  <div class="extra-grid">
+    {% for e in extras %}
+    <div class="extra-card"><span class="sim-w">{{ e['word'] }}</span><span class="sim-mean">{{ e['meaning'] }}</span></div>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+{% endblock %}

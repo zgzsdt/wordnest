@@ -1,0 +1,26 @@
+# 虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 数据库备份与 WAL 残留（运行时生成）
+words.db.before-*.bak
+words.db.before-*.bak-*
+*-wal
+*-shm
+*.bak
+
+# 安卓词典包解包中间产物（61 MB，仅供离线挖词使用）
+tools/_lw_extracted/
+
+# 临时测试页
+static/__overlap_test.html
+static/__dom_test.html
+
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
