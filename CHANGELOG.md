@@ -6,6 +6,7 @@
 
 | 提交 | 内容 | 验证 |
 | --- | --- | --- |
+| `bd958b7` | 前端补 `unhandledrejection` 兜底提示（漏 catch 也弹 toast，401 不重复弹）；`tools/dump_routes.py` 自动生成 `docs/api.md`（47 条路由、方法/鉴权/说明） | `node --check` 通过；37 passed |
 | `e3ed151` | 只读接口全量冒烟（21 个 GET 逐个断言 200 + `ok:true`）；`tools/install_backup_task.ps1` 注册每日备份并能 `-Check/-Remove`；部署文档补用法 | 37 passed；PS 5.1 下备份实测 14.6 MB |
 | `a79fcdc` | 回归扩到 36 条：义项近义新增→查库→删除、学习/训练写日志；`.dockerignore` 排除真 `.env`，避免密钥烤进镜像 | 36 passed；镜像层不再含 `.env` |
 | `9ccb06a` | README 目录结构/运行说明按现状重写；两个 15 MB 备份库移出版本库 | `git ls-files` 复查 |
