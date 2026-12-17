@@ -112,7 +112,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 
 ## 质量保障（pytest 回归 + GitHub Actions）
 
-- **36 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 9 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_env.py` 2 条。
+- **37 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 9 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_smoke.py` 1 条（21 个只读接口逐个断言 200 + `ok:true`）、`tests/test_env.py` 2 条。
 - **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
@@ -483,7 +483,7 @@ set PORT=5001
 
 浏览器打开 http://127.0.0.1:5001（或 5000）。配置可以写进 `.env`（模板 `.env.example`，真文件已被 git 忽略），启动时自动读取；也可以用环境变量覆盖。
 
-跑测试：`.venv\Scripts\python.exe -m pytest` → **36 passed**。
+跑测试：`.venv\Scripts\python.exe -m pytest` → **37 passed**。
 
 ## 目录结构
 
@@ -511,19 +511,20 @@ set PORT=5001
 ├── LICENSE                 # MIT
 ├── pytest.ini              # 只收 tests/，不误收 tools/ 里的老脚本
 ├── start.bat / 打开词巢.bat # 两个启动器（5000 / 5001）
-├── tests/                  # 34 条回归，全跑在 VACUUM INTO 出来的副本库上
+├── tests/                  # 37 条回归，全跑在 VACUUM INTO 出来的副本库上
 │   ├── conftest.py         # 副本库夹具 + 已登录/未登录客户端
 │   ├── test_api.py         # 概览、分页、详情、图谱、404/405 分流
 │   ├── test_search.py      # 中文释义 / 义项 / 替换 / 拼写纠错 / 鉴权
 │   ├── test_security.py    # 响应头、Cookie、跨站写拦截、限速、参数边界
-│   ├── test_crud.py        # 单词 / 单词本 / 句式 / 替换 / 话题 增删闭环
+│   ├── test_crud.py        # 单词 / 义项近义 / 单词本 / 句式 / 替换 / 话题 / 学习记录 写入闭环
+│   ├── test_smoke.py       # 21 个只读 GET 全量冒烟（少一个 500 都能当场抓到）
 │   └── test_env.py         # .env 读取规则 + .env 是否被忽略
 ├── docs/deploy.md          # 本机 / Docker / 免费平台 + 上线检查表 + 回滚与备份
 ├── templates/              # index.html（SPA 外壳）、base.html、login.html、register.html
 ├── static/                 # app.js（3,945 行）、style.css（1,045 行）
 ├── screenshots/            # 401 张过程与验收截图
 ├── data/                   # 建库原始素材（形近词、考研词表、词库导出）
-├── tools/                  # 一次性导入/清洗脚本 + backup_db.ps1（在线备份）
+├── tools/                  # 一次性导入/清洗脚本 + backup_db.ps1（在线备份）+ install_backup_task.ps1（注册每日备份）
 └── .github/workflows/ci.yml # push/PR：pytest + 构建镜像并在容器里探活
 ```
 

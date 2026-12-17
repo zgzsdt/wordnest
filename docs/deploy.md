@@ -121,3 +121,13 @@ pwsh -File tools\backup_db.ps1 -Keep 3
 ```
 
 副本可直接 `PRAGMA integrity_check`（实测 `ok`）与 `SELECT COUNT(*) FROM words` 核对，是完整可用库。
+
+想让它每天自动跑，注册一个 Windows 计划任务（不需要一直开着手动点）：
+
+```powershell
+pwsh -File tools\install_backup_task.ps1 -Check          # 先看会注册成什么
+pwsh -File tools\install_backup_task.ps1                 # 注册：每天 03:30，留 7 份
+pwsh -File tools\install_backup_task.ps1 -Remove         # 不想要了删掉
+```
+
+脚本会自动挑本机真实存在的 PowerShell（`Program Files\PowerShell\7\pwsh.exe` → 系统自带 `WindowsPowerShell\v1.0\powershell.exe`），不会把只存在于当前会话里的便携版写进任务；任务带 `StartWhenAvailable`，电脑 03:30 没开机也会在开机后补跑。`-Time` / `-Keep` 可改时间与保留份数。
