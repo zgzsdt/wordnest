@@ -15,6 +15,9 @@ words.db.before-*.bak-*
 # 在线备份（tools/backup_db.ps1 生成的副本，别进仓库）
 backups/
 
+# 本地环境变量（含会话密钥，绝不能进仓库；模板见 .env.example）
+.env
+
 # 安卓词典包解包中间产物（61 MB，仅供离线挖词使用）
 tools/_lw_extracted/
 

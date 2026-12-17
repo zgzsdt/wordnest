@@ -6,6 +6,13 @@
 bootstrap() 是幂等的：建表 / 迁移 / 种子数据，重复执行不会重复写入。
 """
 import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from env_local import load_env
+
+load_env()                  # 容器里用 -e 传更好；没传就读挂进来的 .env
 
 from app import app, bootstrap
 
