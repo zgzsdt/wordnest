@@ -6,6 +6,7 @@
 
 | 提交 | 内容 | 验证 |
 | --- | --- | --- |
+| `e3ed151` | 只读接口全量冒烟（21 个 GET 逐个断言 200 + `ok:true`）；`tools/install_backup_task.ps1` 注册每日备份并能 `-Check/-Remove`；部署文档补用法 | 37 passed；PS 5.1 下备份实测 14.6 MB |
 | `a79fcdc` | 回归扩到 36 条：义项近义新增→查库→删除、学习/训练写日志；`.dockerignore` 排除真 `.env`，避免密钥烤进镜像 | 36 passed；镜像层不再含 `.env` |
 | `9ccb06a` | README 目录结构/运行说明按现状重写；两个 15 MB 备份库移出版本库 | `git ls-files` 复查 |
 | `2326691` | `.env` 自动读取（`env_local.py`）、`.gitignore` 排除 `.env`；干净 venv 验证 requirements 可装 | 全新 venv 装出 Flask 3.1.3 / Werkzeug 3.1.9 |
