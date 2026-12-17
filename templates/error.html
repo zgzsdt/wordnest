@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ code }} · 词巢 WordNest{% endblock %}
+{% block content %}
+<div class="auth">
+  <div class="auth-brand">
+    <span class="logo">W</span>
+    <h1>词巢 WordNest</h1>
+    <p>页面走丢了，也可能是这个地址本来就不存在。<br>接口路径出错时返回的是 JSON，这里只负责页面。</p>
+    <div class="auth-points">
+      <div><i>{{ code }}</i>{{ msg }}</div>
+    </div>
+  </div>
+  <div class="auth-form">
+    <h2>{{ code }}</h2>
+    <p class="sub">{{ msg }}</p>
+    <a class="btn primary" href="{{ url_for('index') }}">回首页</a>
+    <p class="switch"><a href="{{ url_for('login') }}">重新登录</a> · <a href="/api/health">看看服务是否还活着</a></p>
+  </div>
+</div>
+{% endblock %}

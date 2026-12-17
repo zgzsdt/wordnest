@@ -75,3 +75,18 @@ def test_html_404_is_html(client):
     r = client.get("/definitely-not-a-page")
     assert r.status_code == 404
     assert "text/html" in r.headers.get("Content-Type", "")
+    # 不是 Flask 默认那行灰字，而是带品牌与导航的错误页
+    body = r.get_data(as_text=True)
+    assert "词巢" in body and "回首页" in body
+
+
+def test_book_csv_export(client):
+    r = client.get("/api/book.csv")
+    assert r.status_code == 200
+    assert "text/csv" in r.headers["Content-Type"]
+    assert "attachment" in r.headers["Content-Disposition"]
+    raw = r.get_data()
+    assert raw.startswith(b"\xef\xbb\xbf")          # UTF-8 BOM，Excel 不乱码
+    lines = raw.decode("utf-8-sig").splitlines()
+    assert lines[0].startswith("单词,音标,词性,释义,状态,收藏")
+    assert len(lines) > 1                            # 演示账号单词本不是空表

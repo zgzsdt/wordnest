@@ -1,6 +1,6 @@
 # 接口清单（由 `tools/dump_routes.py` 生成，勿手改）
 
-共 47 条路由；`/api/*` 共 41 条（其中写方法 18 条）。
+共 48 条路由；`/api/*` 共 42 条（其中写方法 18 条）。
 
 | 方法 | 路径 | 处理函数 | 鉴权 | 说明 |
 | --- | --- | --- | --- | --- |
@@ -10,6 +10,7 @@
 | GET | `/api/audio/<path:word>` | `api_audio` | 登录 | 单词发音（英音 accent=uk / 美音 accent=us，默认美音）。 |
 | GET | `/api/book` | `api_book` | 登录 | 我的单词本 |
 | POST | `/api/book` | `api_book_op` | 登录 | 单词本增删（action=add/remove） |
+| GET | `/api/book.csv` | `api_book_csv` | 登录 | 导出单词本 CSV（带 BOM，Excel 直接打开） |
 | GET | `/api/contain` | `api_contain` | 登录 | 字面包含拆解（如 abandon = a + band + on） |
 | GET | `/api/def/<path:word>` | `api_def` | 登录 | 英文释义（优先本地缓存，缺了才取词典） |
 | GET | `/api/graph` | `api_graph` | 登录 | 全库形近骨架图（nodes/edges） |

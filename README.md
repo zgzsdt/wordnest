@@ -1,6 +1,6 @@
 # 英语单词学习系统 WordNest（全栈版 · 求职项目）
 
-Flask + SQLite 的英语单词学习系统：后端 46 个路由（41 个 `/api` 接口 + 5 个页面/账号路由），前端是原生 JS 单页应用（11 个视图 + 详情抽屉 + 编辑弹窗 + 极坐标词群图），所有列表、统计、增删改都真实落库，没有一处假数据。
+Flask + SQLite 的英语单词学习系统：后端 48 个路由（42 个 `/api` 接口 + 5 个页面/账号路由 + 静态资源），前端是原生 JS 单页应用（11 个视图 + 详情抽屉 + 编辑弹窗 + 极坐标词群图），所有列表、统计、增删改都真实落库，没有一处假数据。
 
 - 演示账号：`26101720725` / `26101720725`（王一然，佳木斯大学 计算机科学与技术）
 - 其它演示账号：`wangyiran`、`wangrui`、`tianyuan`、`liwenjing`、`sunhaiming`、`zhaoyinuo`，密码均为 `123456`
@@ -106,6 +106,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 | 会话 Cookie | `HttpOnly` + `SameSite=Lax`；上 HTTPS 时设 `WORDNEST_HTTPS=1` 自动带 `Secure` | `test_session_cookie_flags` |
 | 跨站写请求 | 改数据的接口必须带 `X-Requested-With: XMLHttpRequest`，或 Origin/Referer 与本机同源；前端 `api()` 已统一加这个头 | 跨站 `Origin: evil.example` → 403；同源头 → 200 |
 | 登录撞库 | 同一 IP 5 分钟内失败 8 次即锁，返回 429（窗口与阈值可用环境变量调） | `test_login_throttle` |
+| 注册灌号 | 同一 IP 1 小时最多注册 5 个号；用户名限中英文/数字/下划线/点/横线，密码 6~128 位 | `test_register_rate_limited`、`test_register_rejects_bad_username` |
 | 路径参数 | `/api/def/<word>`、`/api/audio/<word>` 只放行英文词条字符，`../etc/passwd` 直接 400 | `test_def_rejects_non_word` |
 | 超大整数 | 20 位 id 先判范围，不让 SQLite 抛 `OverflowError` | `test_word_detail_huge_id` |
 | 页码越界 | 末页之后统一钳到最后一页，不再回一屏空列表 | `test_page_is_clamped` |
@@ -113,15 +114,15 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 
 ## 质量保障（pytest 回归 + GitHub Actions）
 
-- **38 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 10 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_smoke.py` 1 条（21 个只读接口逐个断言 200 + `ok:true`）、`tests/test_env.py` 2 条。
+- **41 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 13 条、`tests/test_security.py` 12 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_smoke.py` 1 条（21 个只读接口逐个断言 200 + `ok:true`）、`tests/test_env.py` 2 条。
 - **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
 - **CI**：`.github/workflows/ci.yml`，push / PR 触发，Ubuntu + Python 3.13 安装依赖后跑 pytest；另一个 job 构建镜像并在容器里打 `/api/health`。
-- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **38 passed / 1.4 s**。
+- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **41 passed / 1.8 s**。
 - **许可**：MIT（`LICENSE`）。
 
-## 接口一览（41 个 `/api` 接口）
+## 接口一览（42 个 `/api` 接口）
 
 > 约定：读接口只认 GET；写接口（POST / PUT / DELETE）必须带 `X-Requested-With: XMLHttpRequest`（前端 `api()` 统一加，脚本调用请自行补上）。所有响应都是 `{"ok": true/false, …}`，失败时额外带 `code`。
 
@@ -138,7 +139,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 | 话题网络 | `GET /api/themes`（94 个话题：大类 + 细分 + 词数）、`GET /api/theme/<name>`（某话题全部词，按字母序） |
 | 作文句式 | `GET /api/writing`（7 类分组，组内字母序）、`POST /api/writing`、`PUT /api/writing/<id>`、`DELETE /api/writing/<id>` |
 | 阅读替换 | `GET /api/reading-syn`（按中文义项分组，组内字母序）、`POST /api/reading-syn`、`PUT /api/reading-syn/<id>`、`DELETE /api/reading-syn/<id>` |
-| 单词本 | `GET /api/book`、`POST /api/book`（添加/移除） |
+| 单词本 | `GET /api/book`、`POST /api/book`（添加/移除）；`GET /api/book.csv` 导出 CSV（带 BOM，Excel 直接打开） |
 | 学习 | `GET /api/study`（学习队列）、`POST /api/study/log`（认识/模糊/不认识） |
 | 训练 | `GET /api/quiz`（四选一，干扰项同词性）、`POST /api/quiz/log` |
 | 词典 | `GET /api/def/<word>`（朗文英英释义，带本地缓存）、`GET /api/audio/<word>?accent=us\|uk`（发音，取一次落盘） |
@@ -484,13 +485,13 @@ set PORT=5001
 
 浏览器打开 http://127.0.0.1:5001（或 5000）。配置可以写进 `.env`（模板 `.env.example`，真文件已被 git 忽略），启动时自动读取；也可以用环境变量覆盖。
 
-跑测试：`.venv\Scripts\python.exe -m pytest` → **38 passed**。
+跑测试：`.venv\Scripts\python.exe -m pytest` → **41 passed**。
 
 ## 目录结构
 
 ```
 第一个项目——英语单词/
-├── app.py                  # 后端入口：2,279 行，46 个路由（41 个 /api + 5 个页面/账号）
+├── app.py                  # 后端入口：2,355 行，48 个路由（42 个 /api + 5 个页面/账号 + static）
 │                           #   统一错误出口、安全响应头、写请求来源校验、登录限速
 ├── db.py                   # 建表 / 迁移 / 24 个索引 / WAL 连接（DB 路径可被 WORDS_DB 覆盖）
 ├── seed_data.py            # 种子数据（词缀、精讲词、演示账号）
@@ -509,20 +510,21 @@ set PORT=5001
 ├── .dockerignore           # 构建时排除 .venv / 截图 / 语料
 ├── .env.example            # 环境变量模板（真 .env 被 git 忽略）
 ├── .gitattributes          # 换行归一 + 二进制标记（消掉 CRLF 警告）
+├── .editorconfig           # 编辑器统一：UTF-8、LF、缩进（bat/ps1 用 CRLF）
 ├── LICENSE                 # MIT
 ├── pytest.ini              # 只收 tests/，不误收 tools/ 里的老脚本
 ├── start.bat / 打开词巢.bat # 两个启动器（5000 / 5001）
-├── tests/                  # 38 条回归，全跑在 VACUUM INTO 出来的副本库上
+├── tests/                  # 41 条回归，全跑在 VACUUM INTO 出来的副本库上
 │   ├── conftest.py         # 副本库夹具 + 已登录/未登录客户端
-│   ├── test_api.py         # 概览、分页、详情、图谱、404/405 分流
+│   ├── test_api.py         # 概览、分页、详情、图谱、404/405 分流、错误页、CSV 导出
 │   ├── test_search.py      # 中文释义 / 义项 / 替换 / 拼写纠错 / 鉴权
-│   ├── test_security.py    # 响应头、Cookie、跨站写拦截、限速、参数边界
+│   ├── test_security.py    # 响应头、Cookie、跨站写拦截、登录/注册限速、参数边界
 │   ├── test_crud.py        # 单词 / 义项近义 / 单词本 / 句式 / 替换 / 话题 / 学习记录 写入闭环
 │   ├── test_smoke.py       # 21 个只读 GET 全量冒烟（少一个 500 都能当场抓到）
 │   └── test_env.py         # .env 读取规则 + .env 是否被忽略
 ├── docs/deploy.md          # 本机 / Docker / 免费平台 + 上线检查表 + 回滚与备份
-├── templates/              # index.html（SPA 外壳）、base.html、login.html、register.html
-├── static/                 # app.js（3,945 行）、style.css（1,045 行）
+├── templates/              # index.html（SPA 外壳）、base.html、login.html、register.html、error.html（404/405/500）
+├── static/                 # app.js（3,954 行）、style.css（1,045 行）
 ├── screenshots/            # 401 张过程与验收截图
 ├── data/                   # 建库原始素材（形近词、考研词表、词库导出）
 ├── tools/                  # 一次性导入/清洗脚本 + backup_db.ps1（在线备份）+ install_backup_task.ps1（注册每日备份）

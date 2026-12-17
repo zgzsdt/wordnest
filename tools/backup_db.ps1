@@ -30,6 +30,14 @@ if (-not (Test-Path -LiteralPath $out)) { throw "backup failed: $out not created
 $mb = (Get-Item -LiteralPath $out).Length / 1MB
 Write-Output ("backup ok: {0}  ({1:N1} MB)" -f $out, $mb)
 
+# Verify the copy instead of trusting the file size: integrity + row count
+$env:WN_DST = $out
+$verify = & $py -c "import os,sqlite3;c=sqlite3.connect(os.environ['WN_DST']);print(c.execute('PRAGMA integrity_check').fetchone()[0]);print(c.execute('SELECT COUNT(*) FROM words').fetchone()[0]);c.close()"
+$verify = @($verify)
+if ($verify.Count -lt 2) { throw "verify failed: no output" }
+if ($verify[0].Trim() -ne 'ok') { throw ("integrity_check failed: " + $verify[0]) }
+Write-Output ("verify  : integrity_check={0}, words={1}" -f $verify[0].Trim(), $verify[1].Trim())
+
 # Keep only the newest $Keep files
 $old = Get-ChildItem -LiteralPath $dir -Filter 'words-*.db' |
        Sort-Object LastWriteTime -Descending |

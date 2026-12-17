@@ -77,3 +77,32 @@ def test_login_throttle(app):
         assert r.status_code == 429
     finally:
         appmod.reset_login_throttle()
+
+
+def test_register_rejects_bad_username(app):
+    import app as appmod
+    appmod.reset_register_throttle()
+    c = app.test_client()
+    r = c.post("/register", data={"username": "<script>alert(1)</script>",
+                                  "password": "abcdef", "confirm": "abcdef"})
+    assert r.status_code == 200                      # 回注册页带错误提示，不是 500
+    import os, sqlite3
+    conn = sqlite3.connect(os.environ["WORDS_DB"])
+    assert not conn.execute("SELECT 1 FROM users WHERE username LIKE '%script%'").fetchone()
+    conn.close()
+
+
+def test_register_rate_limited(app):
+    import app as appmod
+    appmod.reset_register_throttle()
+    try:
+        c = app.test_client()
+        for i in range(appmod.REGISTER_MAX):
+            r = c.post("/register", data={"username": "zreg%d" % i,
+                                          "password": "abcdef", "confirm": "abcdef"})
+            assert r.status_code == 302          # 注册成功跳登录
+        r = c.post("/register", data={"username": "zreg_over",
+                                      "password": "abcdef", "confirm": "abcdef"})
+        assert r.status_code == 429
+    finally:
+        appmod.reset_register_throttle()

@@ -50,6 +50,7 @@ DESC = {
     "api_contain": "字面包含拆解（如 abandon = a + band + on）",
     "api_graph": "全库形近骨架图（nodes/edges）",
     "api_book": "我的单词本",
+    "api_book_csv": "导出单词本 CSV（带 BOM，Excel 直接打开）",
     "api_book_op": "单词本增删（action=add/remove）",
     "api_study": "学习记录分页",
     "api_study_log": "提交一次学习结果（known/unknown）",

@@ -514,6 +514,7 @@
           '<div class="field-inline"><svg class="ico"><use href="#i-search"/></svg>' +
             '<input id="bookQ" placeholder="搜索单词或释义" value="' + esc(S.book.q) + '"></div>' : "") +
         '<div class="spacer"></div>' +
+        (all ? "" : '<a class="btn" href="/api/book.csv" download title="导出为 CSV，Excel 可直接打开">导出 CSV</a>') +
         '<button class="btn primary" onclick="openEdit(null)"><svg class="ico" style="width:15px;height:15px"><use href="#i-plus"/></svg>新增单词</button>' +
       "</div>" +
       (all ? '<div class="az" id="az"></div>' : "") +

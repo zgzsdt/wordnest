@@ -36,6 +36,8 @@ POST   /api/quiz/log              记一次答题
 GET    /api/def/<word>            朗文英英释义（缓存优先）
 GET    /api/audio/<word>?accent=  单词发音（英/美），取一次落盘到 data/audio/
 """
+import csv
+import io
 import json
 import os
 import random
@@ -117,8 +119,11 @@ def _csrf_guard():
 def _err(exc, code, msg):
     if request.path.startswith("/api/"):
         return jsonify({"ok": False, "msg": msg, "code": code}), code
-    return ("<!doctype html><meta charset='utf-8'><title>%d</title>"
-            "<h1>%d</h1><p>%s</p><p><a href='/'>回首页</a></p>" % (code, code, msg)), code
+    try:
+        return render_template("error.html", code=code, msg=msg), code
+    except Exception:       # 模板本身坏了也不能把错误页变成 500
+        return ("<!doctype html><meta charset='utf-8'><title>%d</title>"
+                "<h1>%d</h1><p>%s</p><p><a href='/'>回首页</a></p>" % (code, code, msg)), code
 
 
 @app.errorhandler(404)
@@ -406,6 +411,39 @@ def reset_login_throttle():
     _login_fails.clear()
 
 
+# ---------------------------------------------------------------------
+# 注册限速：同一 IP 1 小时内最多注册 N 个号（默认 5），防脚本灌用户表
+# ---------------------------------------------------------------------
+REGISTER_MAX = int(os.environ.get("WORDNEST_REGISTER_MAX", "5"))
+REGISTER_WINDOW = int(os.environ.get("WORDNEST_REGISTER_WINDOW", "3600"))
+_register_hits = {}        # ip -> [次数, 第一次的 ts]
+
+
+def register_throttled(ip):
+    rec = _register_hits.get(ip)
+    if not rec:
+        return False
+    n, first = rec
+    if time.time() - first > REGISTER_WINDOW:
+        _register_hits.pop(ip, None)
+        return False
+    return n >= REGISTER_MAX
+
+
+def register_mark(ip):
+    now = time.time()
+    rec = _register_hits.get(ip)
+    if not rec or now - rec[1] > REGISTER_WINDOW:
+        _register_hits[ip] = [1, now]
+    else:
+        rec[0] += 1
+
+
+def reset_register_throttle():
+    """测试/运维手动解锁用"""
+    _register_hits.clear()
+
+
 @app.route("/login", methods=["GET", "POST"])#登录
 def login():
     if request.method == "POST":
@@ -432,14 +470,20 @@ def login():
 @app.route("/register", methods=["GET", "POST"])#注册
 def register():
     if request.method == "POST":
+        ip = request.remote_addr or "?"
+        if register_throttled(ip):
+            flash("注册太频繁，请 1 小时后再试", "err")
+            return render_template("register.html"), 429
         username = request.form.get("username", "").strip()
         password = request.form.get("password", "")
         confirm = request.form.get("confirm", "")
-        nickname = request.form.get("nickname", "").strip() or username
+        nickname = request.form.get("nickname", "").strip()[:20] or username
         if not (2 <= len(username) <= 20):
             flash("用户名长度需在 2~20 个字符", "err")
-        elif len(password) < 6:
-            flash("密码至少 6 位", "err")
+        elif not re.fullmatch(r"[A-Za-z0-9_\u4e00-\u9fa5.\-]{2,20}", username):
+            flash("用户名只能用中英文、数字、下划线、点、横线", "err")
+        elif not (6 <= len(password) <= 128):
+            flash("密码长度需在 6~128 位", "err")
         elif password != confirm:
             flash("两次输入的密码不一致", "err")
         elif one("SELECT 1 FROM users WHERE username=?", (username,)):
@@ -449,6 +493,7 @@ def register():
             db.execute("INSERT INTO users(username, password_hash, nickname) VALUES (?,?,?)",
                        (username, generate_password_hash(password), nickname))
             db.commit()
+            register_mark(ip)
             flash("注册成功，请登录", "ok")
             return redirect(url_for("login"))
     return render_template("register.html")
@@ -2043,6 +2088,31 @@ def api_book():
         "SELECT status, COUNT(*) AS c FROM user_words WHERE user_id=? GROUP BY status", (uid,))}
     counts["all"] = sum(counts.values())
     return jsonify({"ok": True, "items": items, "counts": counts})
+
+
+@app.route("/api/book.csv")
+@login_required
+def api_book_csv():
+    """把「我的单词本」导成 CSV：Excel 直接双击打开，带 BOM 防中文乱码。"""
+    uid = current_user_id()
+    rows = all_rows(
+        "SELECT w.word, w.phonetic, w.pos, w.meaning, uw.status, uw.starred, uw.added_at "
+        "FROM user_words uw JOIN words w ON w.id=uw.word_id "
+        "WHERE uw.user_id=? ORDER BY w.word COLLATE NOCASE", (uid,))
+    label = {"new": "新词", "learning": "学习中", "mastered": "已掌握"}
+    buf = io.StringIO()
+    writer = csv.writer(buf)
+    writer.writerow(["单词", "音标", "词性", "释义", "状态", "收藏", "加入时间"])
+    for r in rows:
+        writer.writerow([r["word"], r["phonetic"] or "", r["pos"] or "", r["meaning"] or "",
+                         label.get(r["status"], r["status"] or ""),
+                         "是" if r["starred"] else "否", r["added_at"] or ""])
+    data = ("\ufeff" + buf.getvalue()).encode("utf-8")      # BOM：Excel 打开不乱码
+    resp = make_response(data)
+    resp.headers["Content-Type"] = "text/csv; charset=utf-8"
+    resp.headers["Content-Disposition"] = "attachment; filename=wordnest-book.csv"
+    resp.headers["Cache-Control"] = "no-store"
+    return resp
 
 
 @app.route("/api/book", methods=["POST"])
