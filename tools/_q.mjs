@@ -1,0 +1,25 @@
+import fs from "node:fs";
+const PORT = process.env.CDP_PORT || "9336";
+const word = process.env.WORD || "fade";
+const res = await fetch(`http://127.0.0.1:${PORT}/json/list`);
+const page = (await res.json()).find((t) => t.type === "page");
+const ws = new WebSocket(page.webSocketDebuggerUrl);
+let id = 0; const pending = new Map();
+const send = (m, p = {}) => new Promise((r) => { const i = ++id; pending.set(i, r); ws.send(JSON.stringify({ id: i, method: m, params: p })); });
+ws.onmessage = (ev) => { const m = JSON.parse(ev.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m.result); pending.delete(m.id); } };
+await new Promise((r) => (ws.onopen = r));
+await send("Runtime.enable"); await send("Page.enable");
+await send("Emulation.setDeviceMetricsOverride", { width: 1500, height: 1000, deviceScaleFactor: 1, mobile: false });
+await send("Page.navigate", { url: `http://127.0.0.1:5001/?_=${Date.now()}#/atlas/${word}` });
+await new Promise((r) => setTimeout(r, 3500));
+const info = await send("Runtime.evaluate", { expression: `(function(){
+  var gs = Array.prototype.slice.call(document.querySelectorAll('#atlasCard .tg-node'));
+  var sims = gs.filter(function(g){ return String(g.dataset.key||'').indexOf('sm')===0; });
+  var names = sims.map(function(g){ return (g.querySelector('text')||{}).textContent; });
+  var ver = (document.querySelector('script[src*="app.js"]')||{}).src || '';
+  return JSON.stringify({ names: names, ver: ver.split('?')[1] || '' });
+})()`, returnByValue: true });
+console.log(word, "→", info.result?.value);
+const shot = await send("Page.captureScreenshot", { format: "png" });
+fs.writeFileSync(`screenshots/_q-${word}.png`, Buffer.from(shot.data, "base64"));
+process.exit(0);

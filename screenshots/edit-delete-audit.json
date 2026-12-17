@@ -1,0 +1,57 @@
+[
+ {
+  "name": "删近义保存后真的没有 susceptible",
+  "ok": true,
+  "detail": "还在=false 点击=ok"
+ },
+ {
+  "name": "删搭配保存后真的没有 be subject to",
+  "ok": true,
+  "detail": "点击=ok"
+ },
+ {
+  "name": "删义项保存后真的少一个",
+  "ok": true,
+  "detail": "义项 2 → 1 点击=ok"
+ },
+ {
+  "name": "删形近保存后 work 侧没有 network",
+  "ok": true,
+  "detail": "点击=ok"
+ },
+ {
+  "name": "删形近后 network 侧也没有 work（双向）",
+  "ok": true,
+  "detail": "还在=false"
+ },
+ {
+  "name": "加回形近 work 侧有 network",
+  "ok": true,
+  "detail": "点击=ok"
+ },
+ {
+  "name": "加回形近 network 侧有 work",
+  "ok": true,
+  "detail": "点击=ok"
+ },
+ {
+  "name": "等级清空保存后真的是空",
+  "ok": true,
+  "detail": "原= 现=\"\" 点击=ok"
+ },
+ {
+  "name": "等级填回去保存后是考研",
+  "ok": true,
+  "detail": "现=\"考研\""
+ },
+ {
+  "name": "音标改完落库",
+  "ok": true,
+  "detail": "/ˈsʌbdʒɪkt/"
+ },
+ {
+  "name": "话题全部取消保存后不挂话题",
+  "ok": true,
+  "detail": "原=社会与发展 现=null 点击=ok"
+ }
+]

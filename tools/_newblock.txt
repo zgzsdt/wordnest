@@ -1,0 +1,117 @@
+// 形近是双向关系，数据里两头都写全（out / care / east 这种短词能到二十几个，
+    // over 更狠，34 个、个个 8–11 个字母）。以前写死只画 4 个，其余收进「＋N」。
+    // 现在沿下方几条弧一个词一个词往前铺：每个词按自己标签的实际宽度找落点，
+    // 撞了就往同侧滑一点，绕开枝节点、义项扇和主题球；一条弧铺满换里面一条；
+    // 几条基准方向各试一遍取画得最多的。这样还放不完，就把这一束整体缩小
+    // （12px → 10.1px → 8.6px）重排一遍，直到全部摊开，一个都不收。
+    var SIM_HUB_R = 238;
+    var simPlan = null;
+    if (simsAll.length) {
+      var simFill = function (arcs, hubDeg, placed, usedIdx, cnt, rw, k) {
+        arcs.forEach(function (rad) {
+          var sd = { R: hubDeg, L: hubDeg }, sw = { R: 26 * k, L: 26 * k };
+          var D2R = Math.PI * rad / 180;
+          simsAll.forEach(function (sx, si) {
+            if (usedIdx[si]) return;
+            var lab = sx.word, wNow = _tw(lab) * k;
+            var first = (cnt % 2 === 0) ? "R" : "L", second = first === "R" ? "L" : "R";
+            var deg = null;
+            [first, second].forEach(function (side) {
+              if (deg !== null) return;
+              var sgn = side === "R" ? 1 : -1;
+              var d = sd[side] + sgn * ((sw[side] + wNow) / 2 + 14 * k) / D2R;
+              for (var tr = 0; tr < 42; tr++) {
+                if (d > 171 || d < 9) return;
+                if (!_clash(d, rad, rw, lab, false, k)) { deg = d; sd[side] = d; sw[side] = wNow; return; }
+                d += sgn * 1.2;
+              }
+            });
+            if (deg === null) return;              // 这一圈这个位置放不下，留给后面的词 / 下一圈
+            _take(deg, rad, rw, lab, null, false, k);
+            placed.push({ sx: sx, si: si, deg: deg, rad: rad });
+            usedIdx[si] = 1;
+            cnt++;
+          });
+        });
+        return cnt;
+      };
+      var SIM_TIERS = [{ k: 1, rw: 10 }, { k: 0.84, rw: 8 }, { k: 0.72, rw: 7 }];
+      var best = null;
+      for (var ti = 0; ti < SIM_TIERS.length; ti++) {
+        var TK = SIM_TIERS[ti].k, TRW = SIM_TIERS[ti].rw, tBest = null;
+        [90, 84, 96, 78, 102, 72, 108].forEach(function (hb) {
+          if (_clash(hb, SIM_HUB_R, 13, "形近", false, TK)) return;
+          var before = occ.length;
+          _take(hb, SIM_HUB_R, 13, "形近", null, false, TK);
+          var placed = [], usedIdx = {};
+          simFill([300, 254, 210], hb, placed, usedIdx, 0, TRW, TK);
+          if (placed.length < simsAll.length) simFill([336, 296], hb, placed, usedIdx, placed.length, TRW, TK);
+          occ.length = before;                      // 试完先撤占位，只落实最后选中的那套
+          if (!tBest || placed.length > tBest.placed.length) tBest = { hub: hb, placed: placed };
+        });
+        if (!tBest) continue;
+        tBest.k = TK; tBest.rw = TRW;
+        best = tBest;
+        if (tBest.placed.length >= simsAll.length) break;   // 这一档就全放下了，不用再缩
+      }
+      if (best && best.placed.length) {
+        var simK = best.k, simRW = best.rw;
+        var simStart = occ.length;
+        var redo = function () {
+          occ.length = simStart;                    // 只重排形近这一层，前面的义项 / 近义占位不动
+          _take(best.hub, SIM_HUB_R, 13, "形近", null, false, simK);
+          best.placed.forEach(function (p) { _take(p.deg, p.rad, simRW, p.sx.word, null, false, simK); });
+        };
+        redo();
+        var restN = simsAll.length - best.placed.length;
+        // 缩到最小还剩下几个（极罕见），照旧收在「＋N」里，点它换下一批
+        var plusDeg = null, plusRad = 300;
+        for (var att = 0; att < 6 && restN > 0 && best.placed.length; att++) {
+          var lastP = best.placed[best.placed.length - 1];
+          var sgn2 = lastP.deg >= best.hub ? 1 : -1;
+          var D2Rl = Math.PI * lastP.rad / 180;
+          var pd = lastP.deg + sgn2 * ((_tw(lastP.sx.word) * simK + 30 * simK) / 2 + 12 * simK) / D2Rl;
+          if (pd >= 9 && pd <= 171 && !_clash(pd, lastP.rad, simRW, "＋" + restN, false, simK)) {
+            plusDeg = pd; plusRad = lastP.rad;
+            break;
+          }
+          best.placed.pop();
+          restN++;
+          redo();
+        }
+        if (restN > 0 && plusDeg === null) {
+          // 兜底：贴在枝节点正下方，那里通常还空着
+          [176, 150, 128].forEach(function (rr) {
+            if (plusDeg === null && !_clash(best.hub, rr, simRW, "＋" + restN, false, simK)) { plusDeg = best.hub; plusRad = rr; }
+          });
+        }
+        simPlan = { base: best.hub, placed: best.placed, n: best.placed.length, k: simK, rw: simRW,
+                    plus: restN, plusDeg: plusDeg, plusRad: plusRad };
+      }
+    }
+    if (simPlan) {
+      var simFS = Math.round(1200 * simPlan.k) / 100;   // 12 / 10.08 / 8.64
+      nodes.push({ key: "smHub", label: "形近", type: "similar", r: 13,
+                   deg: simPlan.base, rad: SIM_HUB_R });
+      edges.push({ a: "c", b: "smHub", type: "similar" });
+      simPlan.placed.forEach(function (p, i) {
+        var sx = p.sx;
+        drawn[String(sx.word).toLowerCase()] = 1;
+        var smKey = "sm" + i;
+        nodes.push({ key: smKey, label: sx.word, type: "similar", r: simPlan.rw,
+                     fs: simPlan.k < 1 ? simFS : 0,
+                     deg: p.deg, rad: p.rad, wid: sx.word_id || 0, word: sx.word,
+                     meta: sx.split ? sx.split.formula : (sx.meaning || ""),
+                     split: sx.split ? sx.split.formula : "" });
+        edges.push({ a: "smHub", b: smKey, type: "similar" });
+      });
+      if (simPlan.plus > 0 && simPlan.plusDeg !== null) {
+        nodes.push({ key: "smMore", label: "＋" + simPlan.plus, type: "similar", r: simPlan.rw,
+                     fs: simPlan.k < 1 ? simFS : 0,
+                     deg: simPlan.plusDeg, rad: simPlan.plusRad, wid: 0, word: "",
+                     more: simPlan.plus,
+                     meta: "点一下看下一批（共 " + simsAll.length + " 个形近词）" });
+        _take(simPlan.plusDeg, simPlan.plusRad, simPlan.rw, "＋" + simPlan.plus, null, false, simPlan.k);
+        edges.push({ a: "smHub", b: "smMore", type: "similar" });
+      }
+    }

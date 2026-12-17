@@ -126,29 +126,6 @@ def seed_similar(conn):
                  "WHERE reason IS NULL OR reason=''")
 
 
-def seed_articles(conn):
-    if conn.execute("SELECT COUNT(*) FROM articles").fetchone()[0]:
-        return
-    for art in sd.ARTICLES:
-        cur = conn.execute(
-            "INSERT INTO articles(title, subtitle, body, level) VALUES (?,?,?,?)",
-            (art["title"], art["subtitle"], art["body"], art["level"]))
-        aid = cur.lastrowid
-        seen = set()
-        tokens = art["body"].split("[[")
-        for t in tokens[1:]:
-            token = t.split("]]")[0].strip()
-            if not token or token.lower() in seen:
-                continue
-            seen.add(token.lower())
-            row = conn.execute("SELECT id FROM words WHERE word=? COLLATE NOCASE",
-                               (token,)).fetchone()
-            if row:
-                conn.execute(
-                    "INSERT OR IGNORE INTO article_words(article_id, word_id, token) "
-                    "VALUES (?,?,?)", (aid, row["id"], token))
-
-
 def seed_user_words(conn):
     """主账号单词本预置 24 词；其它演示账号也各放一批，让排行榜有区分度。"""
     main = conn.execute("SELECT id FROM users WHERE username='26101720725'").fetchone()
@@ -272,7 +249,6 @@ def run():
         seed_users(conn)
         seed_curated(conn)
         seed_similar(conn)
-        seed_articles(conn)
         seed_user_words(conn)
         seed_logs(conn)
         conn.commit()

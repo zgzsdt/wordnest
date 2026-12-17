@@ -1,0 +1,62 @@
+[
+ {
+  "name": "搭配下拉里有「不指定」",
+  "ok": true,
+  "detail": "\"|不指定（图上单独一束）\""
+ },
+ {
+  "name": "搭配改成不指定后落库为 NULL",
+  "ok": true,
+  "detail": "sense_id=null click=ok"
+ },
+ {
+  "name": "搭配挂回义项②",
+  "ok": true,
+  "detail": "sense_id=8198 期望=8198"
+ },
+ {
+  "name": "搭配行有例句翻译输入框",
+  "ok": true,
+  "detail": "true"
+ },
+ {
+  "name": "搭配译文改完落库",
+  "ok": true,
+  "detail": "体检译文ABC"
+ },
+ {
+  "name": "近义下拉没有「不指定」",
+  "ok": true,
+  "detail": "[\"1|① 科目\",\"2|② 易受…影响的；易遭受…的…\"]"
+ },
+ {
+  "name": "删义项①后搭配挪到新①",
+  "ok": true,
+  "detail": "义项数=1 搭配 sense_id=8201 新①=8201"
+ },
+ {
+  "name": "单词例句改完落库",
+  "ok": true,
+  "detail": "We worked through the night."
+ },
+ {
+  "name": "原样保存不改动任何字段",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "name": "新增搭配保存后出现（且是不指定）",
+  "ok": true,
+  "detail": "命中=true sense_id=null 点击=ok"
+ },
+ {
+  "name": "删掉搭配保存后真的消失",
+  "ok": true,
+  "detail": "还剩 1 条"
+ },
+ {
+  "name": "新增义项落库且原搭配没被挪走",
+  "ok": true,
+  "detail": "义项数=3 新义项=true"
+ }
+]

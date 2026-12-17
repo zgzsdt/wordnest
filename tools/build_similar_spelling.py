@@ -28,15 +28,41 @@ DB = os.path.join(ROOT, "words.db")
 MAX_GROUP = 8          # 组内成员上限：图上形近束最多画这么多，再多就挤成一团
 MAX_GROUPS_PER_WORD = 3
 MIN_LEN = 3            # 短于 3 个字母的子串关系全是噪音（in / of / an）
-MAX_LEN_DIFF = 3       # 子串关系的长度差上限
+MAX_LEN_DIFF = 3       # 长度差上限：只差一两个字母那几类用它
+MAX_CONTAIN_DIFF = 6   # 子串关系专用上限，比它宽 —— offspring 里那一整块 off 也该看得见
 
-# 纯功能词不拿来当种子：the ⊂ there、and ⊂ hand 这种连出来对背单词没帮助
+# 纯功能词不拿来当种子：the ⊂ there、and ⊂ hand 这种连出来对背单词没帮助。
+# off / out / over / under 不在此列：它们本身就是构词成分，offend 里的 off、
+# outside 里的 out、overcome 里的 over 正是背单词时该一眼看出来的东西。
 STOP = set("""a an the of to in on at by for with and or but is are was were be been
 it its this that these those he she they we you i me my your his her our their not no
 yes do does did have has had will would can could may might must shall should as if so
 than then there here when where which who whom whose what how why all any some each
 every both few many much more most other another such own same very just only also too
-once up down out off over under again further just""".split())
+once up down again further just per""".split())
+
+# 派生后缀：把短词从长词里挖掉，剩下这一坨要是后缀，说明是派生词（offer = off + er）
+DERIV = set("""er ing ion ence ance ment ness ful less able ible ive ous ly al ic ity ist ism
+ize ise ary ory ure ual ial ee ship hood ward wise dom ish age ate ant ent ed en th y""".split())
+
+# 单独看不出是后缀、拆进长词里全是巧合的那几个（man+age=manage、man+ual=manual）。
+# 三个字母的短词碰上它们只降到 5 分，不当「真构词」顶到最前面。
+WEAK_DERIV = set("""er ed en th y age ate ant ent ual ial ee""".split())
+
+# 这几个词在英语里不参与构词，跟谁「包含」纯属字母凑巧：
+# ten ⊂ often / rotten / tenant、ice ⊂ justice / notice、car ⊂ carpet / carrot。
+# 不排除的话它们的图上一片无关词。off / out / over / under / day / man / work 这些
+# 反过来是构词主力，不能进这张表。
+WEAK_SEED = {"car", "ear", "ten", "ice", "war", "per"}
+
+# 全库小写词集，contain_rel 判断「挖掉短词后剩下的那块是不是个词」要用。
+# 各入口调 load_words 之后再 set_word_universe() 注入，避免两条脚本各算一份。
+_WORDS = set()
+
+
+def set_word_universe(words):
+    global _WORDS
+    _WORDS = set(words)
 
 
 def lev1(a, b):
@@ -93,11 +119,60 @@ def anagram_close(a, b):
 
 
 def substr_rel(a, b):
-    """短的是长的子串（子串本身也要 ≥3 个字母）"""
+    """短的是长的子串（子串本身也要 ≥3 个字母）——老规则，长度差紧咬 3 个字母"""
     short, long = (a, b) if len(a) <= len(b) else (b, a)
     if len(short) < MIN_LEN or len(long) - len(short) > MAX_LEN_DIFF:
         return False
     return short in long
+
+
+def contain_rel(a, b):
+    """短的是长的子串时，判断这个「包含」值不值得算形近，值得就返回 5 或 6，不值得返回 0。
+
+    字母层面凑巧的重合到处都是（friend 尾巴上的 end、separate 尾巴上的 rate），
+    直接按「谁是子串」连，offend 会拉住 friend / legend，图的形近束就废了。
+    区分办法是把短词从长词里挖掉，看剩下的那块是什么：
+
+      · 剩下的是个词  —— offend = off+end、bedroom = bed+room、notebook = note+book
+                       —— 真构词，长度差放宽到 6 个字母，给 6 分
+      · 剩下的是派生后缀 —— offer = off+er、working = work+ing —— 同样 6 分
+      · 剩下的是复数/过去式标记 s / es / d / ed —— books = book+s
+      · 剩下的是「fri」「accu」「leg」这种碎块 —— 巧合，只有长度差 ≤3 才勉强认，给 5 分
+
+    分两档是为了排序：out 的邻居里 outside / outline / outcome 必须排在
+    mouth / south / youth 前面 —— 前者是真构词，后者只是碰巧夹着一个 out。
+    短词夹在中间的情况（coffee 里的 off、mouth 里的 out）一律 5 分。
+    """
+    short, long = (a, b) if len(a) <= len(b) else (b, a)
+    if len(short) < MIN_LEN or short == long or short not in long:
+        return 0
+    if short in WEAK_SEED:
+        return 0
+    diff = len(long) - len(short)
+    if diff > MAX_CONTAIN_DIFF:
+        return 0
+    i = long.find(short)
+    if i == 0:                                  # 短词在开头：offer / offend / bedroom 里的 bed
+        rest = long[len(short):]
+        if rest in _WORDS and len(rest) >= MIN_LEN:
+            return 6
+        if rest in DERIV or rest in ("s", "es", "d", "ed"):
+            if len(short) == MIN_LEN and rest in WEAK_DERIV:
+                return 5                        # man+age=manage、man+ual=manual：巧合，不上前排
+            return 6
+        if rest in STOP:                        # overall = over + all，功能词也是构词的一部分
+            return 6
+        return 5 if diff <= MAX_LEN_DIFF else 0
+    if i + len(short) == len(long):             # 短词在结尾：bedroom 里的 room
+        rest = long[:i]
+        if rest in _WORDS and len(rest) >= MIN_LEN:
+            return 6
+        if rest in STOP:                        # today = to + day、everyday = every + day
+            return 6
+        if rest in DERIV and len(rest) >= 4:    # able / ment / ness / ship 这种长后缀
+            return 6
+        return 0                                # fri+end、accu+rate —— 不算
+    return 5 if diff <= MAX_LEN_DIFF else 0     # 夹在中间：coffee 里的 off
 
 
 def osa(a, b, cap=3):
@@ -160,15 +235,19 @@ def vowel_str(w):
 def relate(a, b):
     """返回相似度评分，0 表示不算形近。
 
-    4 = 一个词里包着另一个（abroad 里的 road / broad）、只差一个字母、字母完全打乱
+    6 = 一个词里实实在在包着另一个，挖掉短词剩下的是词/后缀（offend 里的 off 与 end、
+        bedroom 里的 room、offer 里的 off）—— 这类最该出现在图上，所以分最高
+    5 = 夹在中间或剩余是碎块的子串（coffee 里的 off、mouth 里的 out）
+    4 = 只差一个字母、字母完全打乱
     3 = 字母多重集只差一个（abroad 比 board 多一个 a）、辅音骨架相同（brd 家族）
     """
     if a == b:
         return 0
     if len(a) < MIN_LEN or len(b) < MIN_LEN:
         return 0
-    if substr_rel(a, b):
-        return 4                       # abroad 里的 road / broad
+    c = contain_rel(a, b)
+    if c:
+        return c                       # offend → off / end、bedroom → bed / room
     if lev1(a, b) or swap1(a, b):
         return 4                       # 少一个 / 多一个 / 换一个；form ↔ from
     if anagram_close(a, b):
@@ -267,6 +346,7 @@ def main():
 
     words = load_words(cur)
     word_of = {wid: w for wid, w in words}
+    set_word_universe(word_of.values())     # contain_rel 判「剩下的块是不是词」要用
     print(f"候选词 {len(words)} 个（跳过短语与功能词）")
 
     edges = build_edges(words)

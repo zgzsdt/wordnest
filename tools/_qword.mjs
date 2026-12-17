@@ -1,0 +1,28 @@
+import fs from "node:fs";
+const PORT = process.env.CDP_PORT || "9336";
+const wid = process.env.WID || "3165";
+const out = process.env.OUT || `screenshots/_q-word-${wid}.png`;
+const res = await fetch(`http://127.0.0.1:${PORT}/json/list`);
+const page = (await res.json()).find((t) => t.type === "page");
+const ws = new WebSocket(page.webSocketDebuggerUrl);
+let id = 0; const pending = new Map();
+const send = (m, p = {}) => new Promise((r) => { const i = ++id; pending.set(i, r); ws.send(JSON.stringify({ id: i, method: m, params: p })); });
+ws.onmessage = (ev) => { const m = JSON.parse(ev.data); if (m.id && pending.has(m.id)) { pending.get(m.id)(m.result); pending.delete(m.id); } };
+await new Promise((r) => (ws.onopen = r));
+await send("Runtime.enable"); await send("Page.enable");
+await send("Emulation.setDeviceMetricsOverride", { width: 1500, height: 1000, deviceScaleFactor: 1, mobile: false });
+await send("Page.navigate", { url: `http://127.0.0.1:5001/?_=${Date.now()}#/word/${wid}` });
+await new Promise((r) => setTimeout(r, 4000));
+const info = await send("Runtime.evaluate", { expression: `(function(){
+  var secs = Array.prototype.slice.call(document.querySelectorAll('.dw-sec'));
+  var target = null;
+  secs.forEach(function(s){ if (/形近词/.test(s.querySelector('h4') ? s.querySelector('h4').textContent : '')) target = s; });
+  if (!target) return JSON.stringify({found:false});
+  var chips = Array.prototype.slice.call(target.querySelectorAll('.chip'));
+  return JSON.stringify({found:true, n:chips.length, text: chips.slice(0,6).map(function(c){return c.textContent;})});
+})()`, returnByValue: true });
+console.log("形近区：", info.result?.value);
+const shot = await send("Page.captureScreenshot", { format: "png" });
+fs.writeFileSync(out, Buffer.from(shot.data, "base64"));
+console.log("截图 →", out);
+process.exit(0);

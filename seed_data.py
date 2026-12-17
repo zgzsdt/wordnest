@@ -530,39 +530,6 @@ CURATED = {
 }
 
 # ---------------------------------------------------------------------
-# 阅读文章：正文里用 [[word]] 标记可点词，入库时解析成 article_words
-# ---------------------------------------------------------------------
-ARTICLES = [
-    {
-        "title": "Why Reading Beats Rote Memorization",
-        "subtitle": "第 1 篇 · 考研阅读 · 120 词",
-        "level": "考研",
-        "body": (
-            "Learning English takes time, but a small step every day brings [[beneficial]] results. "
-            "Students who read widely build an [[abundant]] vocabulary without noticing it. "
-            "Never [[abandon]] your plan, and you will gain the [[ability]] to read, write and speak with confidence. "
-            "Every learner needs [[access]] to good materials and the [[capacity]] to [[absorb]] new words. "
-            "If you [[assume]] that memory alone is enough, you may [[accumulate]] very little. "
-            "A practical [[approach]] is to review each night what you met during the day, "
-            "because steady practice will [[contribute]] more than one long session."
-        ),
-    },
-    {
-        "title": "The Quiet Power of Daily Practice",
-        "subtitle": "第 2 篇 · 考研阅读 · 110 词",
-        "level": "考研",
-        "body": (
-            "Most progress is quiet. Ten minutes a day will [[accumulate]] into a real [[capacity]] to read. "
-            "Learners who [[acknowledge]] small gains keep going longer, and they stay [[aware]] of what still "
-            "[[concern]]s them. It is easy to [[assume]] that talent decides everything, but the [[consequence]] "
-            "of daily practice is [[considerable]]. Do not [[consume]] all your energy in one evening; "
-            "a steady [[approach]] will [[contribute]] more than a single long night. "
-            "When results seem [[ambiguous]], check the data before you change the plan."
-        ),
-    },
-]
-
-# ---------------------------------------------------------------------
 # 演示账号（密码统一 6 位以上；主账号与项目说明一致）
 # ---------------------------------------------------------------------
 DEMO_USERS = [
