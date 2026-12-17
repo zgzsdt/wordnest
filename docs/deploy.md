@@ -90,6 +90,7 @@ server {
 ## 4. 上线检查表
 
 - [ ] `WORDNEST_SECRET` 已设为随机串，日志里没有 `[warn] 未设置 WORDNEST_SECRET`
+- [ ] 公网部署已设 `WORDNEST_DEMO=0`，访问 `/demo` 返回 404（否则谁都能一键进演示账号）
 - [ ] `/api/health` 返回 `{"ok": true, ...}`，词数 > 6000
 - [ ] 未登录访问 `/api/words` 返回 401 JSON（不是登录页 HTML）
 - [ ] 跨站伪造写请求被拦：带 `Origin: https://evil.example` 的 POST 返回 403

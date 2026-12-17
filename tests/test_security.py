@@ -10,9 +10,17 @@ def test_security_headers(client):
     assert r.headers["X-Content-Type-Options"] == "nosniff"
     assert r.headers["X-Frame-Options"] == "SAMEORIGIN"
     assert "Referrer-Policy" in r.headers
+    assert "no-store" in r.headers["Cache-Control"]    # 学习记录不进浏览器缓存
     # 页面也带，不只是接口
     r2 = client.get("/")
     assert r2.headers["X-Content-Type-Options"] == "nosniff"
+
+
+def test_demo_login_can_be_disabled(client, monkeypatch):
+    monkeypatch.setenv("WORDNEST_DEMO", "0")
+    assert client.get("/demo").status_code == 404
+    monkeypatch.setenv("WORDNEST_DEMO", "1")
+    assert client.get("/demo").status_code == 302
 
 
 def test_session_cookie_flags(anon):

@@ -101,7 +101,8 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 
 | 措施 | 做法 | 验证 |
 | --- | --- | --- |
-| 响应头 | `X-Content-Type-Options: nosniff`、`X-Frame-Options: SAMEORIGIN`、`Referrer-Policy`、`Permissions-Policy` 统一在 `after_request` 里加 | `tests/test_security.py::test_security_headers` |
+| 响应头 | `X-Content-Type-Options: nosniff`、`X-Frame-Options: SAMEORIGIN`、`Referrer-Policy`、`Permissions-Policy` 统一在 `after_request` 里加；`/api/*` 另加 `Cache-Control: no-store` | `tests/test_security.py::test_security_headers` |
+| 演示账号 | `/demo` 一键登录默认开（本地演示用），公网部署设 `WORDNEST_DEMO=0` 直接 404 | `test_demo_login_can_be_disabled` |
 | 会话 Cookie | `HttpOnly` + `SameSite=Lax`；上 HTTPS 时设 `WORDNEST_HTTPS=1` 自动带 `Secure` | `test_session_cookie_flags` |
 | 跨站写请求 | 改数据的接口必须带 `X-Requested-With: XMLHttpRequest`，或 Origin/Referer 与本机同源；前端 `api()` 已统一加这个头 | 跨站 `Origin: evil.example` → 403；同源头 → 200 |
 | 登录撞库 | 同一 IP 5 分钟内失败 8 次即锁，返回 429（窗口与阈值可用环境变量调） | `test_login_throttle` |
@@ -112,7 +113,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 
 ## 质量保障（pytest 回归 + GitHub Actions）
 
-- **37 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 9 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_smoke.py` 1 条（21 个只读接口逐个断言 200 + `ok:true`）、`tests/test_env.py` 2 条。
+- **38 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 10 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_smoke.py` 1 条（21 个只读接口逐个断言 200 + `ok:true`）、`tests/test_env.py` 2 条。
 - **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
@@ -483,7 +484,7 @@ set PORT=5001
 
 浏览器打开 http://127.0.0.1:5001（或 5000）。配置可以写进 `.env`（模板 `.env.example`，真文件已被 git 忽略），启动时自动读取；也可以用环境变量覆盖。
 
-跑测试：`.venv\Scripts\python.exe -m pytest` → **37 passed**。
+跑测试：`.venv\Scripts\python.exe -m pytest` → **38 passed**。
 
 ## 目录结构
 
@@ -511,7 +512,7 @@ set PORT=5001
 ├── LICENSE                 # MIT
 ├── pytest.ini              # 只收 tests/，不误收 tools/ 里的老脚本
 ├── start.bat / 打开词巢.bat # 两个启动器（5000 / 5001）
-├── tests/                  # 37 条回归，全跑在 VACUUM INTO 出来的副本库上
+├── tests/                  # 38 条回归，全跑在 VACUUM INTO 出来的副本库上
 │   ├── conftest.py         # 副本库夹具 + 已登录/未登录客户端
 │   ├── test_api.py         # 概览、分页、详情、图谱、404/405 分流
 │   ├── test_search.py      # 中文释义 / 义项 / 替换 / 拼写纠错 / 鉴权

@@ -46,7 +46,7 @@ import urllib.request
 from datetime import date, timedelta
 
 from flask import (Flask, render_template, request, redirect, url_for,
-                   session, flash, g, jsonify, send_file, make_response)
+                   session, flash, g, jsonify, send_file, make_response, abort)
 from werkzeug.security import generate_password_hash, check_password_hash
 
 import db as dbm
@@ -80,6 +80,9 @@ def _security_headers(resp):
     resp.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
     resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
     resp.headers.setdefault("Permissions-Policy", "geolocation=(), microphone=(), camera=()")
+    # 接口里是登录用户的学习记录，不让浏览器 / 中间代理缓存
+    if request.path.startswith("/api/"):
+        resp.headers.setdefault("Cache-Control", "no-store")
     return resp
 
 
@@ -460,7 +463,10 @@ def logout():
 
 @app.route("/demo")#演示账号
 def demo_login():
-    """一键体验：直接用主演示账号登录（求职演示用，账号只用于本地展示）。"""
+    """一键体验：直接用主演示账号登录（求职演示用，账号只用于本地展示）。
+    公网部署时设 WORDNEST_DEMO=0 关掉，免得任何人都能一键进这个账号。"""
+    if os.environ.get("WORDNEST_DEMO", "1") not in ("1", "true", "yes"):
+        abort(404)
     row = one("SELECT * FROM users WHERE username=?", ("26101720725",))
     if not row:
         flash("演示账号不存在，请先运行 seed_db.py", "err")
