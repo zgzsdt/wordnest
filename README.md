@@ -49,7 +49,7 @@ Flask + SQLite 的英语单词学习系统：后端 46 个路由（41 个 `/api`
 
 | 接口 | 改造前 | 改造后 |
 | --- | --- | --- |
-| `GET /api/words` | 7,181 ms / 5.94 MB | ≈20 ms / 3.9 KB（`?page=1&size=20` 分页） |
+| `GET /api/words` | 7,181 ms / 5.94 MB | 9.8 ms / 4.4 KB（`?page=1&size=24` 分页） |
 | `GET /api/overview` | — | ≈28 ms / 2.5 KB（只回统计，不回明细） |
 | 单词详情 | 混在大包中 | ≈23 ms / 4.3 KB，按需拉取 |
 

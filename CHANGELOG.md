@@ -1,0 +1,22 @@
+# 变更记录（WordNest 词巢）
+
+按时间倒序，每条都对应仓库里的一个提交，方便面试时讲“改了什么、为什么改、怎么验证”。
+
+## 2026-12-17 工程化与安全收口
+
+| 提交 | 内容 | 验证 |
+| --- | --- | --- |
+| `9ccb06a` | README 目录结构/运行说明按现状重写；两个 15 MB 备份库移出版本库 | `git ls-files` 复查 |
+| `2326691` | `.env` 自动读取（`env_local.py`）、`.gitignore` 排除 `.env`；干净 venv 验证 requirements 可装 | 全新 venv 装出 Flask 3.1.3 / Werkzeug 3.1.9 |
+| `fcbdea7` | 安全与健壮性：响应头、Cookie SameSite、写接口来源校验、登录限速、词条/页码/超大整数边界 | 回归 32 条；跨站 POST 403 |
+| `b1cac6c` | README 实测基线表；`tools/backup_db.ps1` 在线备份（VACUUM INTO + 保留 N 份） | 备份库 `integrity_check=ok` |
+| `bc5024a` | `/api/health` 探活、`wsgi.py`、Dockerfile（单进程多线程配 WAL）、部署文档、CI 增加镜像构建 job | CI 两个 job 全绿 |
+| `0133a34` | 统一错误出口、依赖锁版本、MIT 许可、pytest 16 条、GitHub Actions、README 数字对齐真实库 | 16 passed |
+| `eef1bcb` | 搜索升级：6 层命中（词条/前缀/包含/主释义/义项/替换）+ 编辑距离 1 的拼写纠错 | 购买→11 条、suceptible→susceptible |
+| `cd336a2` | 词群图补「+N 还有没上图」角标（点它定位右侧清单）；会话密钥改走环境变量 | 8 个词实测最小净间距 14.2 px |
+
+## 2026-12-15 之前
+
+- 数据层：18 张表、24 个索引、WAL；一词多义 → 义项近义 → 反向近义 → 形近/同根 → 话题/阅读替换/作文句式 多层关系。
+- 性能：`/api/words` 从全量 7,181 ms / 5.94 MB 改成分页 9.8 ms / 4.4 KB，N+1 子表查询改 `IN` 批量 + 预计算关联。
+- 功能：话题网络自建增删改、词形拆解、熟词僻义分类、短语翻译、词群图互相跳转与页内编辑。
