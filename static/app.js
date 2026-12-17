@@ -62,6 +62,14 @@
     };
   }
 
+  // 兜底：漏写 catch 的 Promise 也弹提示，而不是只把错误留在控制台（401 已跳登录，不重复提示）
+  window.addEventListener("unhandledrejection", function (e) {
+    var msg = (e.reason && e.reason.message) || "操作失败";
+    if (msg === "未登录") return;
+    toast(msg);
+    e.preventDefault();
+  });
+
   async function api(path, opts) {
     var o = Object.assign({ headers: { "Content-Type": "application/json",
                                      "X-Requested-With": "XMLHttpRequest" } }, opts || {});

@@ -95,7 +95,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 - `WORDS_DB` 指向 `/data/words.db`，数据库放命名卷，重建镜像不丢数据；`gunicorn -w 1 --threads 4` 是照顾 SQLite + WAL 的写锁。
 - 本地也可以把配置写进 `.env`（模板见 `.env.example`，已被 git 忽略），`run_server.py` / `wsgi.py` 启动时自动读取；容器里优先用 `-e` 传环境变量。
 - 截图、`.venv`、原始语料工具都在 `.dockerignore` 里，镜像里不带，构建上下文约 20 MB。
-- 三种部署方式（本机 / Docker / 免费平台）、nginx 反代、上线检查表、回滚与在线备份见 [`docs/deploy.md`](docs/deploy.md)。
+- 三种部署方式（本机 / Docker / 免费平台）、nginx 反代、上线检查表、回滚与在线备份见 [`docs/deploy.md`](docs/deploy.md)；47 条路由的清单（方法/路径/鉴权/一句话说明）见 [`docs/api.md`](docs/api.md)，由 `tools/dump_routes.py` 生成，改路由后重跑即可。
 
 ## 安全边界（都有回归用例兜着）
 
