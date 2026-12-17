@@ -453,25 +453,95 @@ def api_words():
                     "items": [word_light(r, saved) for r in items]})
 
 
+def _lev1(a, b):
+    """编辑距离是否 ≤1（a 是用户输入，b 是词条）。只判是/否，扫描 6 千多词足够快。"""
+    if a == b:
+        return True
+    la, lb = len(a), len(b)
+    if abs(la - lb) > 1:
+        return False
+    if la > lb:
+        a, b, la, lb = b, a, lb, la
+    i = 0
+    while i < la and a[i] == b[i]:
+        i += 1
+    if la == lb:
+        return a[i + 1:] == b[i + 1:]
+    return a[i:] == b[i + 1:]
+
+
 @app.route("/api/search")
 @login_required
 def api_search():
+    """全库搜索：词条名 → 主释义 → 义项释义 → 近义/替换释义，都没命中再按拼写纠错兜底。
+
+    排序优先级（数字越小越前）：0 词条完全命中、1 词条前缀、2 词条包含、
+    3 主释义、4 义项释义、5 替换/近义释义、9 拼写纠错。
+    返回里带 hit / hit_text，前端能说清"为什么搜到它"。
+    """
     q = (request.args.get("q") or "").strip()
+    limit = min(60, max(1, request.args.get("limit", type=int) or 40))
     if not q:
-        return jsonify({"ok": True, "q": q, "total": 0, "items": []})
-    db = dbm.get_db()
+        return jsonify({"ok": True, "q": q, "total": 0, "items": [], "fuzzy": False})
+
     like = "%" + q + "%"
-    total = db.execute(
-        "SELECT COUNT(*) FROM words WHERE word LIKE ? OR meaning LIKE ?", (like, like)).fetchone()[0]
-    items = all_rows(
-        "SELECT id, word, phonetic, pos, meaning, freq, level FROM words "
-        "WHERE word LIKE ? OR meaning LIKE ? "
-        # 完全命中的词仍排第一，其余一律按字母序，避免联想到的词东一个西一个
-        "ORDER BY (word = ? COLLATE NOCASE) DESC, word COLLATE NOCASE LIMIT 40",
-        (like, like, q))
-    saved = saved_set(current_user_id(), [r["id"] for r in items])
-    return jsonify({"ok": True, "q": q, "total": total,
-                    "items": [word_light(r, saved) for r in items]})
+    hit_map = {}
+
+    def take(rows, rank, hit, text_fn):
+        for r in rows:
+            old = hit_map.get(r["id"])
+            if old is None or rank < old["rank"]:
+                hit_map[r["id"]] = {"rank": rank, "hit": hit, "hit_text": text_fn(r), "row": r}
+
+    base = "SELECT id, word, phonetic, pos, meaning, freq, level FROM words "
+    # ① 词条本身：完全命中 > 前缀 > 包含
+    take(all_rows(base + "WHERE word = ? COLLATE NOCASE LIMIT 5", (q,)),
+         0, "word", lambda r: r["word"])
+    take(all_rows(base + "WHERE word LIKE ? COLLATE NOCASE AND word <> ? COLLATE NOCASE "
+                        "ORDER BY length(word), word COLLATE NOCASE LIMIT 25", (q + "%", q)),
+         1, "word", lambda r: r["word"])
+    take(all_rows(base + "WHERE word LIKE ? AND word NOT LIKE ? "
+                        "ORDER BY length(word), word COLLATE NOCASE LIMIT 25", (like, q + "%")),
+         2, "word", lambda r: r["word"])
+    # ② 词条主释义
+    take(all_rows(base + "WHERE meaning LIKE ? ORDER BY freq DESC, word COLLATE NOCASE LIMIT 30", (like,)),
+         3, "meaning", lambda r: r["meaning"])
+    # ③ 义项释义：attain 的「②购买」只写在这一层，主释义里查不到
+    take(all_rows("SELECT w.id, w.word, w.phonetic, w.pos, w.meaning, w.freq, w.level, "
+                  "(s.meaning || '') AS hit_text "
+                  "FROM words w JOIN word_senses s ON s.word_id = w.id "
+                  "WHERE s.meaning LIKE ? ORDER BY w.freq DESC, w.word COLLATE NOCASE LIMIT 30", (like,)),
+         4, "sense", lambda r: r["hit_text"])
+    # ④ 近义 / 阅读替换的中文释义：搜「获得」也能找到 attain
+    take(all_rows("SELECT w.id, w.word, w.phonetic, w.pos, w.meaning, w.freq, w.level, "
+                  "(s.syn_word || ' ' || COALESCE(s.syn_meaning, '')) AS hit_text "
+                  "FROM words w JOIN word_synonyms s ON s.word_id = w.id "
+                  "WHERE s.syn_meaning LIKE ? ORDER BY w.freq DESC, w.word COLLATE NOCASE LIMIT 30", (like,)),
+         5, "synonym", lambda r: r["hit_text"])
+
+    # ⑤ 一个都没命中，且输入是英文单词：按编辑距离 1 找"是不是拼错了"
+    fuzzy = False
+    if not hit_map and re.fullmatch(r"[A-Za-z]{4,}", q):
+        low = q.lower()
+        n = 0
+        for r in all_rows(base):
+            if _lev1(low, r["word"].lower()):
+                hit_map[r["id"]] = {"rank": 9, "hit": "fuzzy", "hit_text": r["word"], "row": r}
+                n += 1
+                if n >= 10:
+                    break
+        fuzzy = n > 0
+
+    ordered = sorted(hit_map.values(),
+                     key=lambda x: (x["rank"], len(x["row"]["word"]), x["row"]["word"].lower()))[:limit]
+    saved = saved_set(current_user_id(), [x["row"]["id"] for x in ordered])
+    items = []
+    for x in ordered:
+        light = word_light(x["row"], saved)
+        light["hit"] = x["hit"]
+        light["hit_text"] = (x["hit_text"] or "").strip()
+        items.append(light)
+    return jsonify({"ok": True, "q": q, "total": len(hit_map), "items": items, "fuzzy": fuzzy})
 
 
 @app.route("/api/word/<int:wid>")

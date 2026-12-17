@@ -3849,9 +3849,16 @@
         if (!j.items.length) {
           box.innerHTML = '<div class="suggest-empty">没有匹配的词</div>';
         } else {
-          box.innerHTML = j.items.slice(0, 10).map(function (w) {
+          // 命中在哪一层就说清是哪一层：搜「购买」命中的是 attain 的第②个义项
+          var HITLABEL = { meaning: "释义", sense: "义项", synonym: "替换", fuzzy: "拼写相近" };
+          var head = j.fuzzy ? '<div class="suggest-empty">原词没找到，按拼写相近匹配</div>' : "";
+          box.innerHTML = head + j.items.slice(0, 10).map(function (w) {
+            var tag = HITLABEL[w.hit];
+            var sub = (tag && w.hit_text)
+              ? tag + "：" + cut(w.hit_text, 26)
+              : cut((shortPos(w.pos) ? shortPos(w.pos) + " " : "") + w.meaning, 30);
             return '<div class="suggest-item" data-id="' + w.id + '"><b>' + esc(w.word) + "</b>" +
-              "<span>" + esc(cut((shortPos(w.pos) ? shortPos(w.pos) + " " : "") + w.meaning, 30)) + "</span></div>";
+              "<span>" + esc(sub) + "</span></div>";
           }).join("");
         }
         box.classList.add("show");
