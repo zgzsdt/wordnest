@@ -61,6 +61,26 @@ Flask + SQLite 的英语单词学习系统：后端 46 个路由（41 个 `/api`
 4. **索引 + WAL**：`words.word`、`word_senses.word_id`、`word_affixes.affix_id`、`study_logs(user_id, day)` 等 24 个索引；`journal_mode=WAL`、`synchronous=NORMAL`，读写不互相阻塞。
 5. **前端只拉需要的**：切页才请求下一页，搜索走 `/api/search`（`LIMIT 20`），词群图只取骨架节点。
 
+## 实测基线（2026-12-17，127.0.0.1:5001，本机 Windows）
+
+登录态各跑 5 次取中位数（脚本：`%TEMP%\_bench3.py` 同款逻辑，服务为单进程 Werkzeug）：
+
+| 接口 | 中位耗时 | 响应体 |
+| --- | --- | --- |
+| `GET /api/health` | 11.1 ms | 0.1 KB |
+| `GET /api/words?page=1&size=24` | 9.8 ms | 4.4 KB |
+| `GET /api/words?page=200&size=24` | 11.9 ms | 5.0 KB |
+| `GET /api/overview` | 13.8 ms | 2.5 KB |
+| `GET /api/search?q=abandon` | 19.9 ms | 0.3 KB |
+| `GET /api/search?q=购买`（走义项表） | 24.9 ms | 2.8 KB |
+| `GET /api/search?q=suceptible`（拼写纠错，全表扫） | 37.0 ms | 0.4 KB |
+| `GET /api/word/<id>` | 15.9 ms | 1.5 KB |
+| `GET /api/graph?word=attain` | 26.6 ms | 10.2 KB |
+| `GET /api/themes`（94 个话题） | 13.6 ms | 12.4 KB |
+| `GET /api/reading-syn`（830 条全量） | 16.1 ms | 128.6 KB |
+
+对比改造前：`/api/words` 全量 6,590 词 7,181 ms / 5.94 MB → 现在 9.8 ms / 4.4 KB，两个数量级的差距来自分页 + 批量子表 + 预计算。
+
 ## 部署（Docker 一条命令）
 
 仓库里已经有 `Dockerfile` / `.dockerignore` / `requirements-deploy.txt` / `wsgi.py`，本机与云主机同一套：

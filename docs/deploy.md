@@ -109,3 +109,12 @@ docker run -d --name wordnest -p 8000:8000 \
 ```
 
 数据库备份：`docker exec wordnest python -c "import sqlite3;c=sqlite3.connect('/data/words.db');c.execute(\"VACUUM INTO '/data/backup.db'\")"`，再把 `backup.db` copy 出来即可（在线备份不需要停服务）。
+
+本机不想敲命令就用现成脚本（不停服务、自动只留最近 N 份）：
+
+```powershell
+pwsh -File tools\backup_db.ps1 -Keep 3
+# backup ok: ...\backups\words-20261217-135137.db  (14.7 MB)
+```
+
+副本可直接 `PRAGMA integrity_check`（实测 `ok`）与 `SELECT COUNT(*) FROM words` 核对，是完整可用库。

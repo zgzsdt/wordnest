@@ -12,6 +12,9 @@ words.db.before-*.bak-*
 *-shm
 *.bak
 
+# 在线备份（tools/backup_db.ps1 生成的副本，别进仓库）
+backups/
+
 # 安卓词典包解包中间产物（61 MB，仅供离线挖词使用）
 tools/_lw_extracted/
 
