@@ -96,17 +96,32 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 - 截图、`.venv`、原始语料工具都在 `.dockerignore` 里，镜像里不带，构建上下文约 20 MB。
 - 三种部署方式（本机 / Docker / 免费平台）、nginx 反代、上线检查表、回滚与在线备份见 [`docs/deploy.md`](docs/deploy.md)。
 
+## 安全边界（都有回归用例兜着）
+
+| 措施 | 做法 | 验证 |
+| --- | --- | --- |
+| 响应头 | `X-Content-Type-Options: nosniff`、`X-Frame-Options: SAMEORIGIN`、`Referrer-Policy`、`Permissions-Policy` 统一在 `after_request` 里加 | `tests/test_security.py::test_security_headers` |
+| 会话 Cookie | `HttpOnly` + `SameSite=Lax`；上 HTTPS 时设 `WORDNEST_HTTPS=1` 自动带 `Secure` | `test_session_cookie_flags` |
+| 跨站写请求 | 改数据的接口必须带 `X-Requested-With: XMLHttpRequest`，或 Origin/Referer 与本机同源；前端 `api()` 已统一加这个头 | 跨站 `Origin: evil.example` → 403；同源头 → 200 |
+| 登录撞库 | 同一 IP 5 分钟内失败 8 次即锁，返回 429（窗口与阈值可用环境变量调） | `test_login_throttle` |
+| 路径参数 | `/api/def/<word>`、`/api/audio/<word>` 只放行英文词条字符，`../etc/passwd` 直接 400 | `test_def_rejects_non_word` |
+| 超大整数 | 20 位 id 先判范围，不让 SQLite 抛 `OverflowError` | `test_word_detail_huge_id` |
+| 页码越界 | 末页之后统一钳到最后一页，不再回一屏空列表 | `test_page_is_clamped` |
+| 密钥 | 只从 `WORDNEST_SECRET` 读，仓库里不存真密钥；`.env.example` 给出模板 | 未设置时启动会 warn |
+
 ## 质量保障（pytest 回归 + GitHub Actions）
 
-- **17 条接口回归**：`tests/test_search.py` 6 条（中文释义 / 义项 / 阅读替换 / 拼写纠错 / 空结果 / 未登录鉴权），`tests/test_api.py` 11 条（健康检查 / 概览统计 / 词表分页 / 词详情 / 词群图 / 话题 / 404·405 错误出口 / HTML 与 JSON 分流）。
+- **32 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 9 条、`tests/test_crud.py` 5 条（新增→读回→改→删，含重名 409）。
 - **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
-- **CI**：`.github/workflows/ci.yml`，push / PR 触发，Ubuntu + Python 3.13 安装依赖后跑 pytest。
-- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **16 passed / 0.42 s**。
+- **CI**：`.github/workflows/ci.yml`，push / PR 触发，Ubuntu + Python 3.13 安装依赖后跑 pytest；另一个 job 构建镜像并在容器里打 `/api/health`。
+- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **32 passed / 1.3 s**。
 - **许可**：MIT（`LICENSE`）。
 
 ## 接口一览（41 个 `/api` 接口）
+
+> 约定：读接口只认 GET；写接口（POST / PUT / DELETE）必须带 `X-Requested-With: XMLHttpRequest`（前端 `api()` 统一加，脚本调用请自行补上）。所有响应都是 `{"ok": true/false, …}`，失败时额外带 `code`。
 
 | 分类 | 接口 |
 | --- | --- |

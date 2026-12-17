@@ -63,7 +63,8 @@
   }
 
   async function api(path, opts) {
-    var o = Object.assign({ headers: { "Content-Type": "application/json" } }, opts || {});
+    var o = Object.assign({ headers: { "Content-Type": "application/json",
+                                     "X-Requested-With": "XMLHttpRequest" } }, opts || {});
     var t0 = performance.now(), r;
     try {
       r = await fetch(path, o);

@@ -1,0 +1,21 @@
+# 统一换行符，消掉 Windows 上每次提交的 CRLF 警告
+* text=auto eol=lf
+
+# 批处理必须是 CRLF，否则 cmd 会出怪问题
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制：Git 不要当文本 diff，也不要尝试转换
+*.db binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.mp3 binary
+*.wav binary
+*.zip binary
+*.xlsx binary
+*.docx binary
+*.xls binary

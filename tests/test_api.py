@@ -47,6 +47,12 @@ def test_themes_exist(client):
     assert j["ok"] is True and j["total"] > 0
 
 
+def test_word_detail_huge_id(client):
+    # 20 位 id 超出 SQLite 整数范围，必须回 404 而不是 500
+    r = client.get("/api/word/99999999999999999999")
+    assert r.status_code == 404 and r.is_json
+
+
 def test_api_404_is_json(client):
     r = client.get("/api/word/999999")
     assert r.status_code == 404

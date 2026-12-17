@@ -92,6 +92,9 @@ server {
 - [ ] `WORDNEST_SECRET` 已设为随机串，日志里没有 `[warn] 未设置 WORDNEST_SECRET`
 - [ ] `/api/health` 返回 `{"ok": true, ...}`，词数 > 6000
 - [ ] 未登录访问 `/api/words` 返回 401 JSON（不是登录页 HTML）
+- [ ] 跨站伪造写请求被拦：带 `Origin: https://evil.example` 的 POST 返回 403
+- [ ] 响应头带 `X-Content-Type-Options` / `X-Frame-Options`；Cookie 带 `HttpOnly; SameSite=Lax`
+- [ ] 上 HTTPS 后 `WORDNEST_HTTPS=1`，确认 Set-Cookie 里有 `Secure`
 - [ ] `/api/nope` 返回 404 JSON，`/not-a-page` 返回 404 HTML
 - [ ] 演示账号能登录、能搜"购买"出结果、词群图能画
 - [ ] 数据库目录可写，容器重启后新加的词还在（`/api/health` 词数不变）

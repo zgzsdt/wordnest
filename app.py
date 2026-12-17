@@ -40,6 +40,7 @@ import json
 import os
 import random
 import re
+import time
 import urllib.parse
 import urllib.request
 from datetime import date, timedelta
@@ -60,7 +61,51 @@ if not os.environ.get("WORDNEST_SECRET"):
     print("[warn] 未设置 WORDNEST_SECRET，正在使用演示密钥；部署前请配置环境变量。")
 app.config["JSON_AS_ASCII"] = False
 app.config["PERMANENT_SESSION_LIFETIME"] = timedelta(days=7)   # 记住登录 7 天
+# Cookie 既不让 JS 读、也不随便跨站带：Lax 挡掉跨站 POST 携带会话
+app.config["SESSION_COOKIE_HTTPONLY"] = True
+app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
+app.config["SESSION_COOKIE_SECURE"] = os.environ.get("WORDNEST_HTTPS") == "1"   # 上 HTTPS 后设 1
 app.teardown_appcontext(dbm.close_db)
+
+
+# ---------------------------------------------------------------------
+# 安全：统一响应头 + 改数据必须证明「请求来自本站页面」
+# ---------------------------------------------------------------------
+SAFE_METHODS = ("GET", "HEAD", "OPTIONS")
+
+
+@app.after_request
+def _security_headers(resp):
+    resp.headers.setdefault("X-Content-Type-Options", "nosniff")
+    resp.headers.setdefault("X-Frame-Options", "SAMEORIGIN")
+    resp.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    resp.headers.setdefault("Permissions-Policy", "geolocation=(), microphone=(), camera=()")
+    return resp
+
+
+@app.before_request
+def _csrf_guard():
+    """改数据（POST/PUT/DELETE）必须带 X-Requested-With，或 Origin/Referer 同源。
+
+    浏览器跨站请求带不了自定义头，也伪造不了 Origin；curl 这类非浏览器客户端
+    本来就没有 cookie，放行不带 Origin 的请求不会引入 CSRF。
+    """
+    if request.method in SAFE_METHODS or not request.path.startswith("/api/"):
+        return None
+    if request.headers.get("X-Requested-With") == "XMLHttpRequest":
+        return None
+    origin = request.headers.get("Origin")
+    referer = request.headers.get("Referer")
+    host = request.host
+    if origin:
+        if urllib.parse.urlsplit(origin).netloc == host:
+            return None
+    elif referer:
+        if urllib.parse.urlsplit(referer).netloc == host:
+            return None
+    else:
+        return None                      # 非浏览器客户端（无 Origin 无 Referer）
+    return jsonify({"ok": False, "msg": "请求缺少来源标记，已拦截", "code": 403}), 403
 
 
 # ---------------------------------------------------------------------
@@ -86,6 +131,12 @@ def _h405(exc):
 @app.errorhandler(500)
 def _h500(exc):
     return _err(exc, 500, "服务器内部错误")
+
+
+@app.errorhandler(OverflowError)
+def _hoverflow(exc):
+    """URL / JSON 里的整数大到 SQLite 装不下时给 400，而不是炸成 500"""
+    return _err(exc, 400, "参数超出范围")
 
 
 # ---------------------------------------------------------------------
@@ -319,19 +370,58 @@ def _no_store_api(resp):
     return resp
 
 
+# ---------------------------------------------------------------------
+# 登录失败限速：同一 IP 5 分钟内最多失败 N 次（默认 8），防在线撞库
+# ---------------------------------------------------------------------
+LOGIN_MAX_FAILS = int(os.environ.get("WORDNEST_LOGIN_MAX_FAILS", "8"))
+LOGIN_WINDOW = int(os.environ.get("WORDNEST_LOGIN_WINDOW", "300"))
+_login_fails = {}          # ip -> [失败次数, 第一次失败的 ts]
+
+
+def login_throttled(ip):
+    rec = _login_fails.get(ip)
+    if not rec:
+        return False
+    n, first = rec
+    if time.time() - first > LOGIN_WINDOW:
+        _login_fails.pop(ip, None)
+        return False
+    return n >= LOGIN_MAX_FAILS
+
+
+def login_mark_fail(ip):
+    now = time.time()
+    rec = _login_fails.get(ip)
+    if not rec or now - rec[1] > LOGIN_WINDOW:
+        _login_fails[ip] = [1, now]
+    else:
+        rec[0] += 1
+
+
+def reset_login_throttle():
+    """测试/运维手动解锁用"""
+    _login_fails.clear()
+
+
 @app.route("/login", methods=["GET", "POST"])#登录
 def login():
     if request.method == "POST":
+        ip = request.remote_addr or "?"
+        if login_throttled(ip):
+            flash("尝试次数过多，请 5 分钟后再试", "err")
+            return render_template("login.html"), 429
         username = request.form.get("username", "").strip()
         password = request.form.get("password", "")
         row = one("SELECT * FROM users WHERE username=?", (username,))
         if row and check_password_hash(row["password_hash"], password):
+            _login_fails.pop(ip, None)
             session.clear()
             session.permanent = True
             session["user_id"] = row["id"]
             session["username"] = row["username"]
             session["nickname"] = row["nickname"] or row["username"]
             return redirect(url_for("index"))
+        login_mark_fail(ip)
         flash("用户名或密码错误", "err")
     return render_template("login.html")
 
@@ -478,12 +568,13 @@ def api_words():
     order = "word COLLATE NOCASE" if sort == "alpha" else "freq DESC, word COLLATE NOCASE"
 
     total = db.execute("SELECT COUNT(*) FROM words " + clause, args).fetchone()[0]
+    pages = max(1, (total + size - 1) // size)
+    page = min(page, pages)                 # 页码越界就落到最后一页，别回一屏空列表
     items = all_rows(
         "SELECT id, word, phonetic, pos, meaning, freq, level FROM words %s "
         "ORDER BY %s LIMIT ? OFFSET ?" % (clause, order),
         (*args, size, (page - 1) * size))
     saved = saved_set(current_user_id(), [r["id"] for r in items])
-    pages = max(1, (total + size - 1) // size)
     return jsonify({"ok": True, "total": total, "page": page, "size": size,
                     "pages": pages, "sort": sort,
                     "items": [word_light(r, saved) for r in items]})
@@ -584,6 +675,8 @@ def api_search():
 @login_required
 def api_word(wid):
     db = dbm.get_db()
+    if wid <= 0 or wid > 2 ** 63 - 1:      # 位数过长时 SQLite 会抛 OverflowError，先挡掉
+        return jsonify({"ok": False, "msg": "单词不存在"}), 404
     row = db.execute("SELECT * FROM words WHERE id=?", (wid,)).fetchone()
     if not row:
         return jsonify({"ok": False, "msg": "单词不存在"}), 404
@@ -2096,6 +2189,8 @@ def api_audio(word):
     text = (word or "").strip()
     if not text or len(text) > 80:
         return "", 404
+    if not re.fullmatch(r"[A-Za-z][A-Za-z' .\-]{0,79}", text):   # 只拿它去拼发音接口，别的字符直接拒
+        return "", 404
     accent = "uk" if (request.args.get("accent") or "").strip().lower() in (
         "uk", "gb", "英", "英音") else "us"
     safe = re.sub(r"[^a-z0-9\-]+", "_", text.lower()).strip("_") or "x"
@@ -2137,6 +2232,9 @@ def api_def(word):
     word = (word or "").strip().lower()
     if not word:
         return jsonify({"ok": False, "msg": "单词为空"}), 400
+    # 只放行像英文词条的东西：挡住 ../etc/passwd、引号、控制字符这类拼进来的路径
+    if not re.fullmatch(r"[a-z][a-z' .\-]{0,40}", word):
+        return jsonify({"ok": False, "msg": "不是合法的英文词条"}), 400
     db = dbm.get_db()
     # 本地词库里的音标做兜底，保证老缓存（没有音标字段）也能显示
     wrow = db.execute("SELECT id, phonetic FROM words WHERE word=? COLLATE NOCASE", (word,)).fetchone()
