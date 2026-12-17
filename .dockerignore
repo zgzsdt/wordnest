@@ -4,6 +4,11 @@ venv/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# 真 .env 里是会话密钥，绝不能烤进镜像（模板 .env.example 保留）
+.env
+.env.local
+.env.*.local
 .git/
 .github/
 screenshots/

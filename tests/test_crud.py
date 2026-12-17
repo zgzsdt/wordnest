@@ -54,3 +54,34 @@ def test_theme_create_delete(client):
     assert r.status_code == 200
     assert any(t["name"] == "ztest主题" for t in client.get("/api/themes").get_json()["themes"])
     assert client.delete("/api/theme/ztest%E4%B8%BB%E9%A2%98", headers=HDR).status_code == 200
+
+
+def test_synonym_add_then_delete(client):
+    import os, sqlite3
+    sid = client.get("/api/search", query_string={"q": "attain"}).get_json()["items"][0]["id"]
+    sense_id = client.get("/api/word/%d" % sid).get_json()["word"]["senses"][0]["id"]
+    r = client.post("/api/synonym", json={"sense_id": sense_id, "syn_word": "ztest-syn",
+                                          "syn_meaning": "测试近义", "kind": "synonym"}, headers=HDR)
+    assert r.status_code == 200
+    syn_id = r.get_json()["id"]
+
+    # 词库里没有 ztest-syn，详情页会按设计过滤掉它（图上也只画有词条的词），
+    # 所以直接查副本库确认这一行真的落库了。
+    conn = sqlite3.connect(os.environ["WORDS_DB"])
+    assert conn.execute("SELECT 1 FROM word_synonyms WHERE id=? AND syn_word='ztest-syn'",
+                        (syn_id,)).fetchone()
+    conn.close()
+
+    assert client.delete("/api/synonym/%d" % syn_id, headers=HDR).status_code == 200
+    conn = sqlite3.connect(os.environ["WORDS_DB"])
+    assert not conn.execute("SELECT 1 FROM word_synonyms WHERE id=?", (syn_id,)).fetchone()
+    conn.close()
+
+
+def test_study_and_quiz_log_write(client):
+    wid = client.get("/api/words", query_string={"size": 6}).get_json()["items"][0]["id"]
+    r = client.post("/api/study/log", json={"word_id": wid, "result": "known"}, headers=HDR)
+    assert r.status_code == 200 and r.get_json()["ok"] is True
+    assert "stats" in r.get_json()
+    r = client.post("/api/quiz/log", json={"word_id": wid, "correct": True}, headers=HDR)
+    assert r.status_code == 200 and r.get_json()["ok"] is True

@@ -112,7 +112,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 
 ## 质量保障（pytest 回归 + GitHub Actions）
 
-- **32 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 9 条、`tests/test_crud.py` 5 条（新增→读回→改→删，含重名 409）。
+- **36 条接口 / 安全 / 写闭环回归**：`tests/test_search.py` 6 条、`tests/test_api.py` 12 条、`tests/test_security.py` 9 条、`tests/test_crud.py` 7 条（单词/近义/单词本/句式/替换/话题新增→读回→改→删，含重名 409）、`tests/test_env.py` 2 条。
 - **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
@@ -483,7 +483,7 @@ set PORT=5001
 
 浏览器打开 http://127.0.0.1:5001（或 5000）。配置可以写进 `.env`（模板 `.env.example`，真文件已被 git 忽略），启动时自动读取；也可以用环境变量覆盖。
 
-跑测试：`.venv\Scripts\python.exe -m pytest` → **34 passed**。
+跑测试：`.venv\Scripts\python.exe -m pytest` → **36 passed**。
 
 ## 目录结构
 
