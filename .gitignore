@@ -3,6 +3,7 @@
 venv/
 __pycache__/
 *.pyc
+.pytest_cache/
 
 # 数据库备份与 WAL 残留（运行时生成）
 words.db.before-*.bak

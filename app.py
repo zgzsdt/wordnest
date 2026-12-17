@@ -64,6 +64,31 @@ app.teardown_appcontext(dbm.close_db)
 
 
 # ---------------------------------------------------------------------
+# 统一错误出口：/api/* 一律回 JSON，别让前端拿到一页 HTML
+# ---------------------------------------------------------------------
+def _err(exc, code, msg):
+    if request.path.startswith("/api/"):
+        return jsonify({"ok": False, "msg": msg, "code": code}), code
+    return ("<!doctype html><meta charset='utf-8'><title>%d</title>"
+            "<h1>%d</h1><p>%s</p><p><a href='/'>回首页</a></p>" % (code, code, msg)), code
+
+
+@app.errorhandler(404)
+def _h404(exc):
+    return _err(exc, 404, "页面或接口不存在")
+
+
+@app.errorhandler(405)
+def _h405(exc):
+    return _err(exc, 405, "请求方法不允许")
+
+
+@app.errorhandler(500)
+def _h500(exc):
+    return _err(exc, 500, "服务器内部错误")
+
+
+# ---------------------------------------------------------------------
 # 通用工具
 # ---------------------------------------------------------------------
 def today_str():

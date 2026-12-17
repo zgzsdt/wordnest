@@ -1,6 +1,6 @@
 # 英语单词学习系统 WordNest（全栈版 · 求职项目）
 
-Flask + SQLite 的英语单词学习系统：后端 41 个路由（36 个 REST 接口 + 5 个页面/登录路由），前端是原生 JS 单页应用（11 个视图 + 详情抽屉 + 编辑弹窗 + 极坐标词群图），所有列表、统计、增删改都真实落库，没有一处假数据。
+Flask + SQLite 的英语单词学习系统：后端 45 个路由（40 个 `/api` 接口 + 5 个页面/账号路由），前端是原生 JS 单页应用（11 个视图 + 详情抽屉 + 编辑弹窗 + 极坐标词群图），所有列表、统计、增删改都真实落库，没有一处假数据。
 
 - 演示账号：`26101720725` / `26101720725`（王一然，佳木斯大学 计算机科学与技术）
 - 其它演示账号：`wangyiran`、`wangrui`、`tianyuan`、`liwenjing`、`sunhaiming`、`zhaoyinuo`，密码均为 `123456`
@@ -16,26 +16,30 @@ Flask + SQLite 的英语单词学习系统：后端 41 个路由（36 个 REST �
 | 前端 | 原生 JS（fetch + hash 路由 + 手写 SVG）+ 原生 CSS 变量，零第三方库 |
 | 运行 | 单进程 `run_server.py`，双击 `start.bat` 一键启动 |
 
-## 数据库设计（16 张表，主外键串起来）
+## 数据库设计（18 张表，主外键串起来）
+
+> 下表规模为 2026-12-17 实际库的统计值（由 `sqlite_master` + 各表 `COUNT(*)` 直接量出）。
 
 | 表 | 规模 | 说明 | 关联 |
 | --- | --- | --- | --- |
-| `words` | 6,912 | 单词主表（拼写/音标/语义小类 `pos`/释义/难度/真题频次/**话题大类**） | 被下面 11 张表引用 |
-| `word_senses` | 7,789 | 一词多义：词性 + 释义 + 例句 + 例句翻译 | `word_id → words.id` 级联删除 |
-| `word_synonyms` | 18,362 | 一义多词：按 `sense_id` 挂在具体义项上，近义 + 阅读替换 + 同类共 18,362 条（其中阅读替换 6,294）；`kind` 分严格同义 / 阅读替换 / 同类词 | `word_id → words.id`、`sense_id → word_senses.id` |
-| `word_collocations` | 94 | 常见搭配：短语 + 释义 + 例句 | `word_id → words.id` |
+| `words` | 6,590 | 单词主表（拼写/音标/语义小类 `pos`/释义/难度/真题频次/**话题大类**） | 被下面 11 张表引用 |
+| `word_senses` | 7,486 | 一词多义：词性 + 释义 + 例句 + 例句翻译 | `word_id → words.id` 级联删除 |
+| `word_synonyms` | 17,374 | 一义多词：按 `sense_id` 挂在具体义项上，近义 + 阅读替换 + 同类；`kind` 分严格同义 / 阅读替换 / 同类词 | `word_id → words.id`、`sense_id → word_senses.id` |
+| `word_collocations` | 95 | 常见搭配：短语 + 释义 + 例句 | `word_id → words.id` |
+| `word_defs` | 5,108 | 朗文英英释义缓存 | `word_id` |
 | `affixes` | 140 | 前缀 / 词根 / 后缀，含含义与例词 | — |
-| `word_affixes` | 3,733 | 词—词缀关联（预计算，覆盖 2,668 词） | `word_id`、`affix_id` 双向索引 |
-| `similar_groups` | 1,070 | 形近词组（长得像、易混），带 `reason` 标注来源 | — |
-| `similar_words` | 2,557 | 形近组成员，`group_id` / `word_id` 全非空 | `group_id → similar_groups.id`、`word_id → words.id` |
-| `users` | 8 | 用户 + 昵称 | — |
-| `user_words` | 112 | 单词本：`learning` / `mastered` / 收藏 | `user_id`、`word_id` 唯一索引 |
-| `study_logs` | 1,471 | 学习流水（认识/模糊/不认识 + 日期） | `user_id`、`word_id`、`day` 索引 |
-| `quiz_records` | 210 | 训练答题记录 | `user_id`、`word_id` 索引 |
-| `theme_overrides` | 按需 | 手工改过话题的词（编辑弹窗里挑的那几个），`word_id` 主键 | `word_id → words.id` 级联删除；`build_themes.py` 重跑时按它回填 |
-| `writing_phrases` | 29 | 作文句式：分类 + 句式 + 中文 + 例句 + 备注 + 关联词（逗号串） | `created_by → users.id`；关联词不建成外键，词被删了只是标签不再可点 |
-| `reading_synonyms` | 786 | 阅读同义替换：中文义项 + 英文词/短语 + 在该义项下的中文 + 备注 + 语气（褒/中/贬/连），109 组 | `word_id → words.id ON DELETE SET NULL`；短语和词库未收的词留空，点了复制原文 |
-| `word_defs` | 5,316 | 朗文英英释义缓存 | `word_id` |
+| `word_affixes` | 3,611 | 词—词缀关联（预计算） | `word_id`、`affix_id` 双向索引 |
+| `similar_groups` | 1,107 | 形近词组（长得像、易混），带 `reason` 标注来源（含镜像词） | — |
+| `similar_words` | 2,604 | 形近组成员，`group_id` / `word_id` 全非空 | `group_id → similar_groups.id`、`word_id → words.id` |
+| `similar_hidden` | 45 | 用户手工隐藏的形近词，命中后不再显示 | `word_id` |
+| `themes` | 94 | 话题：大类 + 细分 + 词数，用户可自建 | — |
+| `theme_overrides` | 45 | 手工改过话题的词，`word_id` 主键 | `word_id → words.id` 级联删除 |
+| `users` | 8 | 用户 + 昵称 + 密码哈希 | — |
+| `user_words` | 99 | 单词本：`learning` / `mastered` / 收藏 | `user_id`、`word_id` 唯一索引 |
+| `study_logs` | 1,372 | 学习流水（认识/模糊/不认识 + 日期） | `user_id`、`word_id`、`day` 索引 |
+| `quiz_records` | 193 | 训练答题记录 | `user_id`、`word_id` 索引 |
+| `writing_phrases` | 30 | 作文句式：分类 + 句式 + 中文 + 例句 + 备注 + 关联词 | `created_by → users.id` |
+| `reading_synonyms` | 830 | 阅读同义替换：中文义项 + 英文词/短语 + 语气（褒/中/贬/连） | `word_id → words.id ON DELETE SET NULL` |
 
 关联链路：`words` 为中心，向下挂义项 → 义项挂近义词 → 词挂搭配 / 词缀 / 形近组；向上通过 `user_words`、`study_logs`、`quiz_records` 挂到 `users`，一个词能同时查到"它有哪些义项、每个义项的近义、哪些用户学过、在哪些文章里出现"。
 
@@ -57,7 +61,17 @@ Flask + SQLite 的英语单词学习系统：后端 41 个路由（36 个 REST �
 4. **索引 + WAL**：`words.word`、`word_senses.word_id`、`word_affixes.affix_id`、`study_logs(user_id, day)` 等 24 个索引；`journal_mode=WAL`、`synchronous=NORMAL`，读写不互相阻塞。
 5. **前端只拉需要的**：切页才请求下一页，搜索走 `/api/search`（`LIMIT 20`），词群图只取骨架节点。
 
-## 接口一览（28 个 REST）
+## 质量保障（pytest 回归 + GitHub Actions）
+
+- **16 条接口回归**：`tests/test_search.py` 6 条（中文释义 / 义项 / 阅读替换 / 拼写纠错 / 空结果 / 未登录鉴权），`tests/test_api.py` 10 条（概览统计 / 词表分页 / 词详情 / 词群图 / 话题 / 404·405 错误出口 / HTML 与 JSON 分流）。
+- **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
+- **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
+- **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
+- **CI**：`.github/workflows/ci.yml`，push / PR 触发，Ubuntu + Python 3.13 安装依赖后跑 pytest。
+- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **16 passed / 0.42 s**。
+- **许可**：MIT（`LICENSE`）。
+
+## 接口一览（40 个 `/api` 接口）
 
 | 分类 | 接口 |
 | --- | --- |
@@ -68,7 +82,7 @@ Flask + SQLite 的英语单词学习系统：后端 41 个路由（36 个 REST �
 | 词根词缀 | `GET /api/affixes`、`GET /api/affix/<id>` |
 | 形近 / 词群 | `GET /api/similar`（含「拼写里包着它」的拆法）、`GET /api/similar_groups`、`GET /api/graph` |
 | 词形拆解 | `GET /api/contain?short=&type=&q=`（1,043 个短词 / 1,960 对包含关系，按短词字母序） |
-| 话题网络 | `GET /api/themes`（16 个话题 + 词数）、`GET /api/theme/<name>`（某话题全部词，按字母序） |
+| 话题网络 | `GET /api/themes`（94 个话题：大类 + 细分 + 词数）、`GET /api/theme/<name>`（某话题全部词，按字母序） |
 | 作文句式 | `GET /api/writing`（7 类分组，组内字母序）、`POST /api/writing`、`PUT /api/writing/<id>`、`DELETE /api/writing/<id>` |
 | 阅读替换 | `GET /api/reading-syn`（按中文义项分组，组内字母序）、`POST /api/reading-syn`、`PUT /api/reading-syn/<id>`、`DELETE /api/reading-syn/<id>` |
 | 单词本 | `GET /api/book`、`POST /api/book`（添加/移除） |
