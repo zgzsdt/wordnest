@@ -6,6 +6,7 @@
 
 | 提交 | 内容 | 验证 |
 | --- | --- | --- |
+| `7b42849` | 注册限速（同 IP 1 小时 5 个号）+ 用户名白名单 + 密码 6~128 位；单词本 `GET /api/book.csv` 导出（BOM、前端「导出 CSV」按钮）；404/405/500 换成品牌错误页；备份脚本备份后自查 `integrity_check` 与词数；`.editorconfig` | 41 passed；实测 CSV 200 / 1,978 B；备份 `integrity_check=ok, words=6570` |
 | `ef0f52e` | `/demo` 一键演示登录默认开、公网可 `WORDNEST_DEMO=0` 关成 404；`/api/*` 加 `Cache-Control: no-store`；回归 38 条 | 38 passed；`/demo` 开关用例 |
 | `bd958b7` | 前端补 `unhandledrejection` 兜底提示（漏 catch 也弹 toast，401 不重复弹）；`tools/dump_routes.py` 自动生成 `docs/api.md`（47 条路由、方法/鉴权/说明） | `node --check` 通过；37 passed |
 | `e3ed151` | 只读接口全量冒烟（21 个 GET 逐个断言 200 + `ok:true`）；`tools/install_backup_task.ps1` 注册每日备份并能 `-Check/-Remove`；部署文档补用法 | 37 passed；PS 5.1 下备份实测 14.6 MB |
