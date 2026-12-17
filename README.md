@@ -474,12 +474,58 @@ $env:CDP_PORT='9334'; $env:PORT='5002'; node tools\edit_change_audit.mjs
 ## 运行
 
 ```bat
-:: 方式一：双击 start.bat（自动开浏览器）
-:: 方式二：
+:: 方式一：双击「打开词巢.bat」——固定 5001，已在跑就直接开页面
+:: 方式二：双击 start.bat——端口 5000，自动开浏览器
+:: 方式三：命令行
+set PORT=5001
 .venv\Scripts\python.exe run_server.py
 ```
 
-浏览器打开 http://127.0.0.1:5000
+浏览器打开 http://127.0.0.1:5001（或 5000）。配置可以写进 `.env`（模板 `.env.example`，真文件已被 git 忽略），启动时自动读取；也可以用环境变量覆盖。
+
+跑测试：`.venv\Scripts\python.exe -m pytest` → **34 passed**。
+
+## 目录结构
+
+```
+第一个项目——英语单词/
+├── app.py                  # 后端入口：2,279 行，46 个路由（41 个 /api + 5 个页面/账号）
+│                           #   统一错误出口、安全响应头、写请求来源校验、登录限速
+├── db.py                   # 建表 / 迁移 / 24 个索引 / WAL 连接（DB 路径可被 WORDS_DB 覆盖）
+├── seed_data.py            # 种子数据（词缀、精讲词、演示账号）
+├── seed_db.py              # 幂等入库（可重复执行，不重复写）
+├── ldoce.py                # 朗文英英释义抓取 + 本地缓存
+├── zh_syn.py               # 中文近义簇匹配（给义项推荐近义）
+├── build_affix_links.py    # 预计算「词—词缀」关联
+├── env_local.py            # 极简 .env 读取（不引入 python-dotenv）
+├── run_server.py           # 本地启动（先读 .env，再起服务）
+├── wsgi.py                 # gunicorn / 平台入口（bootstrap + application）
+├── words.db                # SQLite：约 6.6k 词 / 18 张业务表 / WAL（16 MB）
+├── requirements.txt        # 运行时依赖，锁到小版本
+├── requirements-dev.txt    # 测试依赖（pytest）
+├── requirements-deploy.txt # 部署依赖（gunicorn）
+├── Dockerfile              # 单进程 4 线程 gunicorn + 健康检查
+├── .dockerignore           # 构建时排除 .venv / 截图 / 语料
+├── .env.example            # 环境变量模板（真 .env 被 git 忽略）
+├── .gitattributes          # 换行归一 + 二进制标记（消掉 CRLF 警告）
+├── LICENSE                 # MIT
+├── pytest.ini              # 只收 tests/，不误收 tools/ 里的老脚本
+├── start.bat / 打开词巢.bat # 两个启动器（5000 / 5001）
+├── tests/                  # 34 条回归，全跑在 VACUUM INTO 出来的副本库上
+│   ├── conftest.py         # 副本库夹具 + 已登录/未登录客户端
+│   ├── test_api.py         # 概览、分页、详情、图谱、404/405 分流
+│   ├── test_search.py      # 中文释义 / 义项 / 替换 / 拼写纠错 / 鉴权
+│   ├── test_security.py    # 响应头、Cookie、跨站写拦截、限速、参数边界
+│   ├── test_crud.py        # 单词 / 单词本 / 句式 / 替换 / 话题 增删闭环
+│   └── test_env.py         # .env 读取规则 + .env 是否被忽略
+├── docs/deploy.md          # 本机 / Docker / 免费平台 + 上线检查表 + 回滚与备份
+├── templates/              # index.html（SPA 外壳）、base.html、login.html、register.html
+├── static/                 # app.js（3,945 行）、style.css（1,045 行）
+├── screenshots/            # 401 张过程与验收截图
+├── data/                   # 建库原始素材（形近词、考研词表、词库导出）
+├── tools/                  # 一次性导入/清洗脚本 + backup_db.ps1（在线备份）
+└── .github/workflows/ci.yml # push/PR：pytest + 构建镜像并在容器里探活
+```
 
 ## 保存了却没生效的几处（2026-12-10 修）
 
@@ -500,50 +546,9 @@ $env:CDP_PORT='9334'; $env:PORT='5002'; node tools\edit_change_audit.mjs
 体检脚本：`tools/edit_delete_audit.mjs`（删近义 / 搭配 / 义项 / 形近、加回形近、等级清空与回填、
 音标、话题清空，共 11 项，跑副本库 5002）、`tools/_delword.mjs`（删除此词后义项/形近邻居不留残）。
 
-## 目录结构
-
-```
-第一个项目——英语单词/
-├── app.py                 # 后端：页面路由 + 40 个路由（REST 接口为主）
-├── db.py                  # 建表 / 迁移 / 索引 / 连接池（WAL）
-├── seed_data.py           # 词缀、精讲词、演示账号等种子数据
-├── seed_db.py             # 幂等入库（可重复执行）
-├── build_affix_links.py   # 预计算「词—词缀」关联
-├── ldoce.py               # 朗文英英释义抓取 + 本地缓存
-├── run_server.py          # 启动入口
-├── words.db               # SQLite 数据库（含 -wal / -shm）
-├── words.db.bak           # 改造前备份
-├── start.bat              # 一键启动
-├── requirements.txt
-├── templates/             # index.html（SPA 外壳）、base/login/register
-├── static/                # style.css（约 700 行）、app.js（约 1,200 行）
-├── screenshots/           # 98 张运行截图
-├── data/                  # 建库用原始数据（形近词、考研词表、词库导出）
-└── tools/                 # 一次性数据导入/清洗脚本（不参与运行）
-    ├── merge_similar.py        # 形近词组核查重建：保留人工组 + 拆噪声组 + 两份文档补组
-    ├── add_missing_words.py    # 把形近组里缺词条的词用朗文补齐入库（17 个）
-    ├── fix_new_word_meanings.py # 补进来的词改中文释义、砍掉多余义项、换成语义主题分类
-    ├── restore_deleted_words.py # 词被误删后从备份搬回（连义项、词缀关联、形近外键）
-    ├── build_synonyms.py       # 第一版近义：按中文释义 + 近义簇（133 → 5,413 条）
-    ├── ldoce_thes.py           # 朗文词条页的 SYN / THESAURUS 同义组解析（带本地缓存）
-    ├── build_synonyms_ldoce.py # 用朗文同义组遍历全库实词补近义（2,986 词）
-    ├── link_syn_reverse.py     # 把近义补成双向，两个词的图能互相走过去
-    ├── add_agriculture.py      # yield 拆义项 + 补 8 个农业词 + 把农业词连成一片
-    ├── build_themes.py         # 语义小类归并成 8 个考研话题 + 天文与自然细分 8 类 + 按词补副主题
-    ├── add_theme_words.py      # 话题核心词缺失时用朗文补齐（27 个：emission / pandemic / merger…）
-    ├── fix_theme_meanings.py   # 新补话题词的英英释义换中文、删边缘义项
-    ├── import_writing.py       # 作文句式入库（29 条 / 7 类，关联词每次重新跟词库比对）
-    ├── import_reading_syn.py   # 阅读同义替换入库（756 条 / 105 组，word_id 每次重新跟词库比对）
-    ├── link_reading_syn.py     # 给替换表里新补的词在图上补近义枝（只碰零边的词，625 条 / 155 词）
-    ├── add_suspend_family.py   # 按手写表补 suspend：加悬挂义项 + defer/postpone/delay/hang + sus- 前缀
-    ├── add_suspect_family.py   # 按手写表补 suspect：义项改「怀疑；猜想」+ suspicious/doubtful + 7 个 spect 同族
-├── add_develop_family.py   # 按手写表把 develop/cultivate/raise/promote 互连（raise 新开「提高；培养」义项）
-    └── enrich_similar.py       # 早期版本（只读四六级表格 + 中心式自动归组），留作对照
-```
-
 ## 面试讲点
 
-1. **慢在哪**：先用 `curl` 计时定位到 `/api/words` 7.18 秒、5.94 MB，读代码发现 `_word_dict()` 对每个词查 3 次子表 → 1.7 万次 SQL。改造后 ≈20 ms，是**先量化再优化**的过程，不是凭感觉改。
+1. **慢在哪**：先用 `curl` 计时定位到 `/api/words` 7.18 秒、5.94 MB，读代码发现 `_word_dict()` 对每个词查 3 次子表 → 1.7 万次 SQL。改造后分页 24 条 **9.8 ms / 4.4 KB**（见上面实测基线），是**先量化再优化**的过程，不是凭感觉改。
 2. **为什么不用 ORM / 不上 Vue**：数据是"一词多义 + 一义多词"的多层结构，手写 SQL 更好控制 `IN` 批量取数和索引；前端只有 15 个视图，原生 fetch + hash 路由足够，还能少 200 KB 打包体积。
 3. **一致性**：外键 + `ON DELETE CASCADE` 之外，删除接口里显式再删子表（双保险）；单词本、学习流水都用唯一索引避免重复写入。
 4. **可迁移**：数据访问集中在 `db.py`，换 MySQL 只需替换连接串与占位符。
