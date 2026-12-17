@@ -118,7 +118,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
 - **CI**：`.github/workflows/ci.yml`，push / PR 触发，Ubuntu + Python 3.13 安装依赖后跑 pytest；另一个 job 构建镜像并在容器里打 `/api/health`。
-- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **32 passed / 1.3 s**。
+- **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **38 passed / 1.4 s**。
 - **许可**：MIT（`LICENSE`）。
 
 ## 接口一览（41 个 `/api` 接口）
