@@ -1,0 +1,19 @@
+# 构建镜像时排除的东西：本地环境、截图、原始语料工具、备份
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.github/
+screenshots/
+tools/_lw_extracted/
+reports/
+tests/
+docs/
+*.bak
+*.bak-*
+*-wal
+*-shm
+Thumbs.db
+desktop.ini

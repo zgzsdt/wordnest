@@ -1,6 +1,6 @@
 # 英语单词学习系统 WordNest（全栈版 · 求职项目）
 
-Flask + SQLite 的英语单词学习系统：后端 45 个路由（40 个 `/api` 接口 + 5 个页面/账号路由），前端是原生 JS 单页应用（11 个视图 + 详情抽屉 + 编辑弹窗 + 极坐标词群图），所有列表、统计、增删改都真实落库，没有一处假数据。
+Flask + SQLite 的英语单词学习系统：后端 46 个路由（41 个 `/api` 接口 + 5 个页面/账号路由），前端是原生 JS 单页应用（11 个视图 + 详情抽屉 + 编辑弹窗 + 极坐标词群图），所有列表、统计、增删改都真实落库，没有一处假数据。
 
 - 演示账号：`26101720725` / `26101720725`（王一然，佳木斯大学 计算机科学与技术）
 - 其它演示账号：`wangyiran`、`wangrui`、`tianyuan`、`liwenjing`、`sunhaiming`、`zhaoyinuo`，密码均为 `123456`
@@ -61,9 +61,24 @@ Flask + SQLite 的英语单词学习系统：后端 45 个路由（40 个 `/api`
 4. **索引 + WAL**：`words.word`、`word_senses.word_id`、`word_affixes.affix_id`、`study_logs(user_id, day)` 等 24 个索引；`journal_mode=WAL`、`synchronous=NORMAL`，读写不互相阻塞。
 5. **前端只拉需要的**：切页才请求下一页，搜索走 `/api/search`（`LIMIT 20`），词群图只取骨架节点。
 
+## 部署（Docker 一条命令）
+
+仓库里已经有 `Dockerfile` / `.dockerignore` / `requirements-deploy.txt` / `wsgi.py`，本机与云主机同一套：
+
+```bash
+docker build -t wordnest .
+docker run -d --name wordnest -p 8000:8000 \
+  -e WORDNEST_SECRET=<随机串> -v wordnest_data:/data wordnest
+curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590}
+```
+
+- `WORDS_DB` 指向 `/data/words.db`，数据库放命名卷，重建镜像不丢数据；`gunicorn -w 1 --threads 4` 是照顾 SQLite + WAL 的写锁。
+- 截图、`.venv`、原始语料工具都在 `.dockerignore` 里，镜像里不带，构建上下文约 20 MB。
+- 三种部署方式（本机 / Docker / 免费平台）、nginx 反代、上线检查表、回滚与在线备份见 [`docs/deploy.md`](docs/deploy.md)。
+
 ## 质量保障（pytest 回归 + GitHub Actions）
 
-- **16 条接口回归**：`tests/test_search.py` 6 条（中文释义 / 义项 / 阅读替换 / 拼写纠错 / 空结果 / 未登录鉴权），`tests/test_api.py` 10 条（概览统计 / 词表分页 / 词详情 / 词群图 / 话题 / 404·405 错误出口 / HTML 与 JSON 分流）。
+- **17 条接口回归**：`tests/test_search.py` 6 条（中文释义 / 义项 / 阅读替换 / 拼写纠错 / 空结果 / 未登录鉴权），`tests/test_api.py` 11 条（健康检查 / 概览统计 / 词表分页 / 词详情 / 词群图 / 话题 / 404·405 错误出口 / HTML 与 JSON 分流）。
 - **不碰生产库**：`tests/conftest.py` 用 `VACUUM INTO` 把 `words.db` 复制到临时目录，再通过 `WORDS_DB` 环境变量指过去，跑完即弃。
 - **统一错误出口**：`/api/*` 一律回 JSON（`{"code": 404, "msg": "…", "ok": false}`），页面路由回 HTML；接口层不再回一段 HTML 让 `fetch` 解析失败。
 - **依赖锁版本**：`requirements.txt` 精确到小版本（Flask 3.1.3 / Werkzeug 3.1.9 / Jinja2 3.1.6 …），开发依赖单独放 `requirements-dev.txt`（pytest 8.3.4）。
@@ -71,10 +86,11 @@ Flask + SQLite 的英语单词学习系统：后端 45 个路由（40 个 `/api`
 - **本地跑法**：项目根执行 `.venv\Scripts\python.exe -m pytest`，实测 **16 passed / 0.42 s**。
 - **许可**：MIT（`LICENSE`）。
 
-## 接口一览（40 个 `/api` 接口）
+## 接口一览（41 个 `/api` 接口）
 
 | 分类 | 接口 |
 | --- | --- |
+| 健康检查 | `GET /api/health`（只回词数与库状态，探活用，不需要登录） |
 | 概览 | `GET /api/overview`（词数/义项/词缀/关联/今日/连续天数/正确率/A-Z 分布） |
 | 词库 | `GET /api/words`（分页、按字母、按频次、搜索，`size` 上限 600）、`GET /api/search`、`GET /api/word/<id>`、`GET /api/letters`（A-Z 各首字母词数，给索引条用） |
 | 词条维护 | `POST /api/word`、`PUT /api/word/<id>`、`DELETE /api/word/<id>`（级联删义项/近义/搭配/关联） |

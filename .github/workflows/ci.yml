@@ -17,3 +17,19 @@ jobs:
         run: pip install -r requirements-dev.txt
       - name: 跑接口回归
         run: python -m pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 构建镜像（验证 Dockerfile 与 .dockerignore 可用）
+        run: docker build -t wordnest:ci .
+      - name: 容器里探活
+        run: |
+          docker run -d --name wn -p 8000:8000 -e WORDNEST_SECRET=ci-only-secret wordnest:ci
+          for i in $(seq 1 30); do
+            sleep 2
+            if curl -sf http://127.0.0.1:8000/api/health; then echo; break; fi
+          done
+          docker logs wn
+          docker rm -f wn

@@ -386,6 +386,17 @@ def demo_login():
 # ---------------------------------------------------------------------
 # 统计 / 词表
 # ---------------------------------------------------------------------
+@app.route("/api/health")
+def api_health():
+    """健康检查：给容器 / 反向代理 / CI 用，只读一次词数，不暴露用户数据"""
+    try:
+        db = dbm.get_db()
+        n = db.execute("SELECT COUNT(*) FROM words").fetchone()[0]
+        return jsonify({"ok": True, "db": "ok", "words": n})
+    except Exception as exc:          # 库坏了要能一眼看出来，而不是 200
+        return jsonify({"ok": False, "db": "error", "msg": str(exc)}), 503
+
+
 @app.route("/api/overview")
 @login_required
 def api_overview():

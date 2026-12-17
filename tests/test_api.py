@@ -2,6 +2,11 @@
 """核心接口回归：统计、词表、词详情、图谱、错误出口。"""
 
 
+def test_health(client):
+    j = client.get("/api/health").get_json()
+    assert j["ok"] is True and j["db"] == "ok" and j["words"] > 6000
+
+
 def test_overview_counts(client):
     j = client.get("/api/overview").get_json()
     assert j["ok"] is True
