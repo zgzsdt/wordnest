@@ -2108,6 +2108,7 @@
         // 间距随数量自适应，跨度上限 110°，再多就只在侧栏列（图上不硬塞，免得字叠字）
         var KIND_TYPE = { synonym: "syn", replace: "replace", category: "category" };
         var KIND_RANK = { synonym: 0, replace: 1, category: 2 };
+        var synTotalN = (s.synonyms || []).length;   // 这一义项的近义/替换总量（截断前）
         var syns = (s.synonyms || []).slice().sort(function (a, b) {
           return (KIND_RANK[a.kind] === undefined ? 9 : KIND_RANK[a.kind]) -
                  (KIND_RANK[b.kind] === undefined ? 9 : KIND_RANK[b.kind]);
@@ -2165,6 +2166,39 @@
                        meta: ySyn.syn_meaning || "", senseIdx: i });
           _take(yDeg, yR, 11, yLabels[yj], null, false);
           edges.push({ a: key, b: yKey, type: yType });
+        }
+        /* 没摆上图的近义/替换要给个「＋N」角标：原来 12 个截到 4 个也不吭声，
+           用户会以为 attest 的「购买」只有 purchase 一个说法。角标挂在义项射线上，
+           点它等于点义项 —— 右侧「关系清单」里本来就是全量，不用另开弹窗。 */
+        var shownLow = {};
+        for (var ys = 0; ys < yKeep; ys++) shownLow[String(drawList[ys].syn_word || "").toLowerCase()] = 1;
+        var hidSyns = (s.synonyms || []).filter(function (sy) {
+          var low = String(sy.syn_word || "").toLowerCase();
+          return low && !shownLow[low];
+        });
+        if (hidSyns.length) {
+          var hidTip = hidSyns.slice(0, 5).map(function (x) { return x.syn_word; }).join("、") +
+                       (hidSyns.length > 5 ? "…" : "");
+          var moreDeg = null, moreRad = 0;
+          var tailOff = yKeep ? (yOff[yKeep - 1] - yMid) : 0;
+          var moreCands = [
+            [deg + tailOff + 12, yR], [deg - tailOff - 12, yR],
+            [deg + fanSpan / 2 + 14, 240], [deg - fanSpan / 2 - 14, 240]
+          ];
+          for (var mc = 0; mc < moreCands.length; mc++) {
+            if (!_clash(moreCands[mc][0], moreCands[mc][1], 11, "＋" + hidSyns.length, false, 1)) {
+              moreDeg = moreCands[mc][0]; moreRad = moreCands[mc][1]; break;
+            }
+          }
+          if (moreDeg !== null) {
+            var moreKey = "yMore" + i;
+            nodes.push({ key: moreKey, label: "＋" + hidSyns.length, type: "sense", r: 11,
+                         deg: moreDeg, rad: moreRad, wid: 0, word: "", senseIdx: i,
+                         more: hidSyns.length,
+                         meta: "还有 " + hidSyns.length + " 个没上图：" + hidTip + "（点此定位右侧清单看全部）" });
+            _take(moreDeg, moreRad, 11, "＋" + hidSyns.length, null, false);
+            edges.push({ a: key, b: moreKey, type: KIND_TYPE[hidSyns[0].kind] || "syn" });
+          }
         }
         // 这条义项下没画出来的近义（含替换、同类）也算"已出现"，
         // 免得它们在后面的反向近义里以粉色重复出现、把关系类型显示错

@@ -54,7 +54,10 @@ import seed_db
 import zh_syn
 
 app = Flask(__name__)
-app.secret_key = "english-words-demo-2026"
+# 密钥只从环境变量读；本地没配就退回固定串（并在控制台提醒一句），避免把真密钥写进公开仓库
+app.secret_key = os.environ.get("WORDNEST_SECRET") or "english-words-demo-2026"
+if not os.environ.get("WORDNEST_SECRET"):
+    print("[warn] 未设置 WORDNEST_SECRET，正在使用演示密钥；部署前请配置环境变量。")
 app.config["JSON_AS_ASCII"] = False
 app.config["PERMANENT_SESSION_LIFETIME"] = timedelta(days=7)   # 记住登录 7 天
 app.teardown_appcontext(dbm.close_db)
