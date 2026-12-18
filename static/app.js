@@ -14,7 +14,8 @@
 
   var S = {
     overview: null,
-    book: { page: 1, letter: "all", q: "", sort: "alpha", size: 20, total: 0, pages: 1, scope: "all" },
+    book: { page: 1, letter: "all", q: "", sort: "alpha", size: 20, total: 0, pages: 1, scope: "all",
+          done: false, loading: false, token: 0, obs: null },
     affixes: null,
     affixTab: "prefix",
     affixId: null,
@@ -548,58 +549,94 @@
     az.innerHTML = html;
   }
 
-  async function loadBook() {
+  function bookRowHtml(w) {
+    return '<tr onclick="openWord(' + w.id + ')">' +
+      '<td><div class="wcell"><b>' + esc(w.word) + "</b>" +
+        (w.saved ? '<span class="tag teal">已存</span>' : "") +
+        '<span class="ph">' + esc(w.phonetic) + "</span>" +
+        playBtn(w.word, "us", "", "美式发音", "sm", true) + "</div></td>" +
+      '<td><div class="mcell">' + esc((shortPos(w.pos) ? shortPos(w.pos) + " " : "") + w.meaning) + "</div></td>" +
+      '<td class="fcell">' + (w.freq ? fmt(w.freq) : "—") + "</td>" +
+      '<td><div class="ops">' +
+        '<button class="icon-btn" data-id="' + w.id + '" onclick="event.stopPropagation();openEdit(' + w.id + ')" title="编辑">' +
+          '<svg class="ico" style="width:15px;height:15px"><use href="#i-edit"/></svg></button>' +
+        '<button class="icon-btn" data-id="' + w.id + '" data-w="' + esc(w.word) + '" ' +
+          'onclick="event.stopPropagation();delWord(this.dataset.id,this.dataset.w)" title="删除">' +
+          '<svg class="ico" style="width:15px;height:15px"><use href="#i-trash"/></svg></button>' +
+      "</div></td></tr>";
+  }
+
+  /* 词表改成滚动加载：一次 20 条，滚到底自动续，不再有「上一页 / 下一页」 */
+  async function loadBook() { return fetchBook(true); }
+  async function loadMoreBook() { return fetchBook(false); }
+
+  async function fetchBook(reset) {
     var b = S.book;
     var card = document.getElementById("bookCard");
     if (!card) return;
     if (b.scope === "mine") { await renderMine(card); return; }
-    var qs = new URLSearchParams({ q: b.q, letter: b.letter, page: b.page, size: b.size, sort: b.sort });
-    var j = await api("/api/words?" + qs.toString());
-    b.total = j.total; b.pages = j.pages; b.page = j.page;
-    renderAz();
-    var card = document.getElementById("bookCard");
-    if (!card) return;
-    var rows = j.items.map(function (w) {
-      return '<tr onclick="openWord(' + w.id + ')">' +
-        '<td><div class="wcell"><b>' + esc(w.word) + "</b>" +
-          (w.saved ? '<span class="tag teal">已存</span>' : "") +
-          '<span class="ph">' + esc(w.phonetic) + "</span>" +
-          playBtn(w.word, "us", "", "美式发音", "sm", true) + "</div></td>" +
-        '<td><div class="mcell">' + esc((shortPos(w.pos) ? shortPos(w.pos) + " " : "") + w.meaning) + "</div></td>" +
-        '<td class="fcell">' + (w.freq ? fmt(w.freq) : "—") + "</td>" +
-        '<td><div class="ops">' +
-          '<button class="icon-btn" data-id="' + w.id + '" onclick="event.stopPropagation();openEdit(' + w.id + ')" title="编辑">' +
-            '<svg class="ico" style="width:15px;height:15px"><use href="#i-edit"/></svg></button>' +
-          '<button class="icon-btn" data-id="' + w.id + '" data-w="' + esc(w.word) + '" ' +
-            'onclick="event.stopPropagation();delWord(this.dataset.id,this.dataset.w)" title="删除">' +
-            '<svg class="ico" style="width:15px;height:15px"><use href="#i-trash"/></svg></button>' +
-        "</div></td></tr>";
-    }).join("");
-    card.innerHTML =
-      '<table class="tbl"><thead><tr><th style="width:38%">单词 / 音标</th><th>释义</th>' +
-      '<th style="width:110px">真题频次</th><th style="width:90px"></th></tr></thead>' +
-      "<tbody>" + (rows || '<tr><td colspan="4"><div class="empty-line">没有符合条件的单词</div></td></tr>') + "</tbody></table>" +
-      '<div class="table-foot"><span class="count">共 ' + fmt(j.total) + " 词 · 第 " + j.page + " / " + j.pages + " 页</span>" +
-        '<div class="pager">' + pagerHtml(j.page, j.pages) + "</div></div>";
-  }
-
-  function pagerHtml(cur, total) {
-    var html = '<button onclick="goBookPage(' + (cur - 1) + ')"' + (cur <= 1 ? " disabled" : "") + ">上一页</button>";
-    var start = Math.max(1, cur - 2), end = Math.min(total, start + 4);
-    start = Math.max(1, end - 4);
-    for (var i = start; i <= end; i++) {
-      html += '<button class="' + (i === cur ? "on" : "") + '" onclick="goBookPage(' + i + ')">' + i + "</button>";
+    if (!reset && (b.loading || b.done)) return;
+    var token = b.token = (b.token || 0) + 1;      // 条件一变，旧请求的响应直接丢掉
+    b.loading = true;
+    var page = reset ? 1 : (b.page || 1) + 1;
+    try {
+      var qs = new URLSearchParams({ q: b.q, letter: b.letter, page: page, size: b.size, sort: b.sort });
+      var j = await api("/api/words?" + qs.toString());
+      if (token !== b.token) return;
+      b.page = j.page; b.total = j.total; b.pages = j.pages;
+      b.done = j.page >= j.pages;
+      renderAz();
+      var rows = j.items.map(bookRowHtml).join("");
+      if (reset) {
+        card.innerHTML =
+          '<table class="tbl"><thead><tr><th style="width:38%">单词 / 音标</th><th>释义</th>' +
+          '<th style="width:110px">真题频次</th><th style="width:90px"></th></tr></thead>' +
+          '<tbody id="bookBody">' +
+          (rows || '<tr><td colspan="4"><div class="empty-line">没有符合条件的单词</div></td></tr>') +
+          "</tbody></table>" +
+          '<div class="table-foot"><span class="count" id="bookCount"></span>' +
+          '<div class="pager" id="bookMore"></div></div>';
+      } else {
+        var tb = document.getElementById("bookBody");
+        if (tb) tb.insertAdjacentHTML("beforeend", rows);
+      }
+      updateBookFoot();
+      watchBookBottom();
+    } finally {
+      if (token === b.token) b.loading = false;
     }
-    html += '<button onclick="goBookPage(' + (cur + 1) + ')"' + (cur >= total ? " disabled" : "") + ">下一页</button>";
-    return html;
   }
 
-  function pickLetter(l) { S.book.letter = l; S.book.page = 1; loadBook(); }
-  function goBookPage(p) {
-    if (p < 1 || p > S.book.pages) return;
-    S.book.page = p; loadBook();
+  function updateBookFoot() {
+    var b = S.book;
+    var c = document.getElementById("bookCount");
+    if (c) {
+      c.textContent = "共 " + fmt(b.total) + " 词 · 已加载 " +
+        fmt(Math.min(b.page * b.size, b.total)) + " 词";
+    }
+    var more = document.getElementById("bookMore");
+    if (more) {
+      more.innerHTML = b.done
+        ? '<span class="more-end">已经到底了</span>'
+        : '<button onclick="loadMoreBook()">加载更多</button>';
+    }
   }
-  function setSort(s) { S.book.sort = s; S.book.page = 1; pageBook(); }
+
+  function watchBookBottom() {
+    var b = S.book;
+    if (b.obs) { b.obs.disconnect(); b.obs = null; }
+    var more = document.getElementById("bookMore");
+    if (!more || b.done || !("IntersectionObserver" in window)) return;
+    b.obs = new IntersectionObserver(function (entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) { loadMoreBook(); return; }
+      }
+    }, { rootMargin: "400px 0px" });
+    b.obs.observe(more);
+  }
+
+  function pickLetter(l) { S.book.letter = l; loadBook(); }
+  function setSort(s) { S.book.sort = s; pageBook(); }
 
   async function renderMine(card) {
     var j = await api("/api/book");
@@ -3934,7 +3971,7 @@
   Object.assign(window, {
     openWord: openWord, openWordByName: openWordByName, closeDrawer: closeDrawer,
     openEdit: openEdit, closeModal: closeModal, saveEdit: saveEdit,
-    delWord: delWord, pickLetter: pickLetter, goBookPage: goBookPage, setSort: setSort,
+    delWord: delWord, pickLetter: pickLetter, loadMoreBook: loadMoreBook, setSort: setSort,
     loadAffix: loadAffix, setAffixTab: setAffixTab, searchSimilar: searchSimilar,
     loadSimilarGroups: loadSimilarGroups,
     goToBook: goToBook,

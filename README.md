@@ -59,7 +59,7 @@ Flask + SQLite 的英语单词学习系统：后端 48 个路由（42 个 `/api`
 2. **消灭 N+1**：所有子表查询改成 `WHERE word_id IN (...)` 批量取回，在 Python 里按 `word_id` 分组拼装，SQL 次数从 O(n) 降到 O(1)。
 3. **预计算关联**：词—词缀关系由 `build_affix_links.py` 离线算好写进 `word_affixes`，查询不再现场做字符串匹配。
 4. **索引 + WAL**：`words.word`、`word_senses.word_id`、`word_affixes.affix_id`、`study_logs(user_id, day)` 等 24 个索引；`journal_mode=WAL`、`synchronous=NORMAL`，读写不互相阻塞。
-5. **前端只拉需要的**：切页才请求下一页，搜索走 `/api/search`（`LIMIT 20`），词群图只取骨架节点。
+5. **前端只拉需要的**：词表滚到底才请求下一页（一次 20 条，`IntersectionObserver` 触底续拉，没有页码按钮），搜索走 `/api/search`（`LIMIT 20`），词群图只取骨架节点。
 
 ## 实测基线（2026-12-17，127.0.0.1:5001，本机 Windows）
 
@@ -130,7 +130,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 | --- | --- |
 | 健康检查 | `GET /api/health`（只回词数与库状态，探活用，不需要登录） |
 | 概览 | `GET /api/overview`（词数/义项/词缀/关联/今日/连续天数/正确率/A-Z 分布） |
-| 词库 | `GET /api/words`（分页、按字母、按频次、搜索，`size` 上限 600）、`GET /api/search`、`GET /api/word/<id>`、`GET /api/letters`（A-Z 各首字母词数，给索引条用） |
+| 词库 | `GET /api/words`（分页、按字母、按频次、搜索，`size` 上限 600；前端滚到底自动续拉，不翻页）、`GET /api/search`、`GET /api/word/<id>`、`GET /api/letters`（A-Z 各首字母词数，给索引条用） |
 | 词条维护 | `POST /api/word`、`PUT /api/word/<id>`、`DELETE /api/word/<id>`（级联删义项/近义/搭配/关联） |
 | 义项 / 近义 | `PUT /api/sense/<id>`、`POST /api/synonym`、`DELETE /api/synonym/<id>`、`GET /api/sense-suggest?meaning=&wid=`（按中文语义簇给这个义项找全库同义说法） |
 | 词根词缀 | `GET /api/affixes`、`GET /api/affix/<id>` |
