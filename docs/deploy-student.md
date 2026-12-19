@@ -41,6 +41,20 @@ cloudflared tunnel --url http://127.0.0.1:5001
 - 想固定域名：注册 Cloudflare 账号 + 一个域名（约 30 元/年），改用 named tunnel（`cloudflared tunnel create/login`），再把域名 CNAME 指过去。
 - 电脑休眠/断网 = 站点 404；面试演示前先自己打开确认一遍。
 
+### A2. cloudflared 报 429 时的备用隧道（tunnelmole）
+
+国内家宽 IP 申请 Quick Tunnel 有时会被 Cloudflare 限流：日志出现
+`quick tunnel provisioning failed with status 429`，重试几次也一样。这时换 tunnelmole（免费、免注册）：
+
+```powershell
+npm install -g tunnelmole
+.\tools\public_demo.ps1          # 起服务 + 隧道，直接打印 https 地址
+.\tools\public_demo.ps1 -Stop    # 演示完一起关掉
+```
+
+脚本会读项目根 `.env`（`WORDNEST_SECRET` / `WORDNEST_HTTPS=1` / `PORT`），等 `/api/health` 通过后再开隧道，地址写到 `.public_url.txt`（已 gitignore）。
+注意隧道的免费子域名会带上本机公网 IP（形如 `https://xxxx-ip-1-2-3-4.tunnelmole.net`），只适合临时演示，**不要写进简历**；要固定、干净的域名还是走路线 B。
+
 ---
 
 ## 路线 B：国内学生机（真服务器，7×24）

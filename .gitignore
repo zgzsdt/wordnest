@@ -35,3 +35,7 @@ desktop.ini
 tools/*.db
 tools/*.db-wal
 tools/*.db-shm
+
+# 本机公网演示（隧道日志、临时地址）
+*.log
+.public_url.txt
