@@ -95,7 +95,7 @@ curl -s http://127.0.0.1:8000/api/health     # {"ok":true,"db":"ok","words":6590
 - `WORDS_DB` 指向 `/data/words.db`，数据库放命名卷，重建镜像不丢数据；`gunicorn -w 1 --threads 4` 是照顾 SQLite + WAL 的写锁。
 - 本地也可以把配置写进 `.env`（模板见 `.env.example`，已被 git 忽略），`run_server.py` / `wsgi.py` 启动时自动读取；容器里优先用 `-e` 传环境变量。
 - 截图、`.venv`、原始语料工具都在 `.dockerignore` 里，镜像里不带，构建上下文约 20 MB。
-- 三种部署方式（本机 / Docker / 免费平台）、nginx 反代、上线检查表、回滚与在线备份见 [`docs/deploy.md`](docs/deploy.md)；47 条路由的清单（方法/路径/鉴权/一句话说明）见 [`docs/api.md`](docs/api.md)，由 `tools/dump_routes.py` 生成，改路由后重跑即可。
+- 三种部署方式（本机 / Docker / 免费平台）、nginx 反代、上线检查表、回滚与在线备份见 [`docs/deploy.md`](docs/deploy.md)；学生党「0 元先用隧道、再上学生机」的完整命令见 [`docs/deploy-student.md`](docs/deploy-student.md)；48 条路由的清单（方法/路径/鉴权/一句话说明）见 [`docs/api.md`](docs/api.md)，由 `tools/dump_routes.py` 生成，改路由后重跑即可。
 
 ## 安全边界（都有回归用例兜着）
 
@@ -523,6 +523,7 @@ set PORT=5001
 │   ├── test_smoke.py       # 21 个只读 GET 全量冒烟（少一个 500 都能当场抓到）
 │   └── test_env.py         # .env 读取规则 + .env 是否被忽略
 ├── docs/deploy.md          # 本机 / Docker / 免费平台 + 上线检查表 + 回滚与备份
+├── docs/deploy-student.md  # 学生上云三条路线（0 元隧道 / 学生机 / 免费 PaaS 的坑）
 ├── templates/              # index.html（SPA 外壳）、base.html、login.html、register.html、error.html（404/405/500）
 ├── static/                 # app.js（3,954 行）、style.css（1,045 行）
 ├── screenshots/            # 401 张过程与验收截图
